@@ -1,6 +1,169 @@
 {
- "updated": "2026-12-01T09:37:47+00:00",
+ "updated": "2026-12-01T17:42:28+00:00",
  "jobs": [
+  {
+   "id": "337ecbe4828d",
+   "company": "Wavestone",
+   "title": "CTO, CIO & IA - Consultant·e Junior en Transformation Digitale – CTO/CIO Advisory - CDI",
+   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164610400",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "junior / débutant",
+   "junior": true,
+   "published": "2026-12-01T17:01:34+00:00",
+   "seed": false,
+   "rv": 7,
+   "match": null,
+   "salary": null,
+   "first_seen": "2026-12-01T17:41:05+00:00",
+   "last_seen": "2026-12-01T17:41:05+00:00"
+  },
+  {
+   "id": "46428dcfb1d1",
+   "company": "Wavestone",
+   "title": "Accompagner les Tech Leaders à l'ère de l'IA - Consultant·e Junior en Transformation Digitale - CDI",
+   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164614379",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "junior / débutant",
+   "junior": true,
+   "published": "2026-12-01T17:01:49+00:00",
+   "seed": false,
+   "rv": 7,
+   "match": {
+    "score": 80,
+    "have": [
+     "aws",
+     "gouvernance",
+     "dashboard",
+     "pilotage"
+    ],
+    "missing": [
+     "gcp"
+    ]
+   },
+   "salary": null,
+   "first_seen": "2026-12-01T17:41:04+00:00",
+   "last_seen": "2026-12-01T17:41:04+00:00"
+  },
+  {
+   "id": "5acad9f1dd64",
+   "company": "Wavestone",
+   "title": "Cloud & IA - Consultant·e Junior en Transformation Digitale – CDI",
+   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164614429",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "junior / débutant",
+   "junior": true,
+   "published": "2026-12-01T17:02:00+00:00",
+   "seed": false,
+   "rv": 7,
+   "match": {
+    "score": 100,
+    "have": [
+     "machine learning",
+     "intelligence artificielle",
+     "gouvernance",
+     "conformité"
+    ],
+    "missing": []
+   },
+   "salary": null,
+   "first_seen": "2026-12-01T17:40:45+00:00",
+   "last_seen": "2026-12-01T17:40:45+00:00"
+  },
+  {
+   "id": "dd89d3dd442e",
+   "company": "Wavestone",
+   "title": "Plateformes digitales & IA - Consultant·e Junior en Transformation Digitale – CTO Advisory - CDI",
+   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164613507",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "junior / débutant",
+   "junior": true,
+   "published": "2026-12-01T17:02:11+00:00",
+   "seed": false,
+   "rv": 7,
+   "match": {
+    "score": 50,
+    "have": [
+     "intelligence artificielle",
+     "gouvernance",
+     "pilotage"
+    ],
+    "missing": [
+     "azure",
+     "salesforce",
+     "dataiku"
+    ]
+   },
+   "salary": null,
+   "first_seen": "2026-12-01T17:40:44+00:00",
+   "last_seen": "2026-12-01T17:40:44+00:00"
+  },
+  {
+   "id": "33b90c46978e",
+   "company": "Wavestone",
+   "title": "IA & Digital Workplace - Consultant·e Junior en Transformation Digitale - CTO Advisory – CDI",
+   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164613604",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "junior / débutant",
+   "junior": true,
+   "published": "2026-12-01T17:02:28+00:00",
+   "seed": false,
+   "rv": 7,
+   "match": {
+    "score": 100,
+    "have": [
+     "machine learning",
+     "intelligence artificielle",
+     "pilotage"
+    ],
+    "missing": []
+   },
+   "salary": null,
+   "first_seen": "2026-12-01T17:40:31+00:00",
+   "last_seen": "2026-12-01T17:40:31+00:00"
+  },
+  {
+   "id": "fbe45eabf90d",
+   "company": "Wavestone",
+   "title": "IA & SI – Consultant·e Junior - CTO Advisory - CDI",
+   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164609254",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "junior / débutant",
+   "junior": true,
+   "published": "2026-12-01T17:02:52+00:00",
+   "seed": false,
+   "rv": 7,
+   "match": {
+    "score": 100,
+    "have": [
+     "intelligence artificielle",
+     "gouvernance",
+     "rgpd",
+     "ai act"
+    ],
+    "missing": []
+   },
+   "salary": null,
+   "first_seen": "2026-12-01T17:40:23+00:00",
+   "last_seen": "2026-12-01T17:40:23+00:00"
+  },
   {
    "id": "4e036602ee7b",
    "company": "Wavestone",
@@ -977,11 +1140,11 @@
    },
    "salary": null,
    "first_seen": "2026-11-22T00:47:13+00:00",
-   "last_seen": "2026-12-01T09:36:14+00:00",
+   "last_seen": "2026-12-01T17:39:53+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 2029 jours (depuis le 11/05/2021)"
+     "en ligne depuis 2030 jours (depuis le 11/05/2021)"
     ],
     "reposts": 0,
     "since": "2021-05-11"
@@ -1112,11 +1275,11 @@
    },
    "salary": null,
    "first_seen": "2026-11-21T22:59:54+00:00",
-   "last_seen": "2026-12-01T09:36:34+00:00",
+   "last_seen": "2026-12-01T17:41:05+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 356 jours (depuis le 09/12/2025)"
+     "en ligne depuis 357 jours (depuis le 09/12/2025)"
     ],
     "reposts": 0,
     "since": "2025-12-09"
@@ -1152,11 +1315,11 @@
    },
    "salary": null,
    "first_seen": "2026-11-21T22:59:42+00:00",
-   "last_seen": "2026-12-01T09:36:34+00:00",
+   "last_seen": "2026-12-01T17:41:05+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 290 jours (depuis le 13/02/2026)"
+     "en ligne depuis 291 jours (depuis le 13/02/2026)"
     ],
     "reposts": 0,
     "since": "2026-02-13"
@@ -1179,11 +1342,11 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-21T22:59:41+00:00",
-   "last_seen": "2026-12-01T09:36:34+00:00",
+   "last_seen": "2026-12-01T17:41:05+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 251 jours (depuis le 24/03/2026)"
+     "en ligne depuis 252 jours (depuis le 24/03/2026)"
     ],
     "reposts": 0,
     "since": "2026-03-24"
@@ -1206,7 +1369,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-21T22:59:32+00:00",
-   "last_seen": "2026-12-01T09:36:34+00:00",
+   "last_seen": "2026-12-01T17:41:05+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
@@ -1233,7 +1396,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-21T22:59:29+00:00",
-   "last_seen": "2026-12-01T09:36:34+00:00",
+   "last_seen": "2026-12-01T17:41:05+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
@@ -1268,7 +1431,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-21T22:59:14+00:00",
-   "last_seen": "2026-12-01T09:36:34+00:00"
+   "last_seen": "2026-12-01T17:41:05+00:00"
   },
   {
    "id": "e2a0f1985c3a",
@@ -1463,7 +1626,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-21T22:58:48+00:00",
-   "last_seen": "2026-12-01T09:36:34+00:00"
+   "last_seen": "2026-12-01T17:41:05+00:00"
   }
  ]
 }
