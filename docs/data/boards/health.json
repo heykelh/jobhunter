@@ -1,76 +1,76 @@
 {
- "updated": "2026-12-01T17:42:27+00:00",
+ "updated": "2026-12-02T07:01:03+00:00",
  "companies": {
   "APEC": {
-   "checked_at": "2026-12-01T17:39:42+00:00",
+   "checked_at": "2026-12-02T06:59:03+00:00",
    "status": "désactivée",
    "failures": 0,
    "warnings": [],
    "error": "désactivée dans la configuration"
   },
   "HelloWork": {
-   "checked_at": "2026-12-01T17:39:43+00:00",
+   "checked_at": "2026-12-02T06:59:03+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 409,
-   "keyword_matches": 349,
-   "kept_this_run": 5,
+   "links_found": 406,
+   "keyword_matches": 347,
+   "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-01T17:40:57+00:00",
+   "last_ok": "2026-12-02T06:59:34+00:00",
    "failures": 0
   },
   "jobs.ch": {
-   "checked_at": "2026-12-01T17:41:12+00:00",
+   "checked_at": "2026-12-02T06:59:50+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 277,
-   "keyword_matches": 120,
+   "links_found": 265,
+   "keyword_matches": 127,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-01T17:41:39+00:00",
+   "last_ok": "2026-12-02T07:00:17+00:00",
    "failures": 0
   },
   "jobup.ch": {
-   "checked_at": "2026-12-01T17:41:39+00:00",
+   "checked_at": "2026-12-02T07:00:17+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 250,
-   "keyword_matches": 96,
+   "links_found": 244,
+   "keyword_matches": 91,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-01T17:42:05+00:00",
+   "last_ok": "2026-12-02T07:00:41+00:00",
    "failures": 0
   },
   "Moovijob (Luxembourg)": {
-   "checked_at": "2026-12-01T17:42:05+00:00",
+   "checked_at": "2026-12-02T07:00:41+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "vide",
-   "failures": 50
+   "failures": 51
   },
   "HelloWork (Transavia, RATP, ADP)": {
-   "checked_at": "2026-12-01T17:40:57+00:00",
+   "checked_at": "2026-12-02T06:59:34+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 203,
-   "keyword_matches": 7,
+   "links_found": 194,
+   "keyword_matches": 6,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-01T17:41:12+00:00",
+   "last_ok": "2026-12-02T06:59:50+00:00",
    "failures": 0
   },
   "France Travail": {
-   "checked_at": "2026-12-01T17:39:42+00:00",
+   "checked_at": "2026-12-02T06:59:03+00:00",
    "status": "désactivée",
    "failures": 0,
    "warnings": [],
    "error": "désactivée dans la configuration"
   },
   "Welcome to the Jungle": {
-   "checked_at": "2026-12-01T17:39:42+00:00",
+   "checked_at": "2026-12-02T06:59:03+00:00",
    "error": "RuntimeError: Welcome to the Jungle → JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "warnings": [
     "Welcome to the Jungle → JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
@@ -78,7 +78,7 @@
    "links_found": 0,
    "keyword_matches": 0,
    "status": "erreur",
-   "failures": 11
+   "failures": 12
   }
  }
 }
