@@ -1,0 +1,22 @@
+{
+ "seeded": [
+  "Datadog",
+  "Databricks",
+  "Anthropic",
+  "Stripe",
+  "Airbnb",
+  "Pinterest",
+  "MongoDB",
+  "Cloudflare",
+  "Okta",
+  "Elastic",
+  "Algolia",
+  "OpenAI",
+  "Notion",
+  "Palantir",
+  "Amazon"
+ ],
+ "zones_sig": "Luxembourg,Suisse,Île-de-France",
+ "rules_version": 7,
+ "next_company": 0
+}

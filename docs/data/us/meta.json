@@ -1,0 +1,55 @@
+{
+ "updated": "2026-12-03T08:15:43+00:00",
+ "keywords": [
+  "data",
+  "analyst",
+  "analyste",
+  "product builder",
+  "revenue management",
+  "pricing",
+  "ai",
+  "ia"
+ ],
+ "contracts": [
+  "CDI",
+  "CDD"
+ ],
+ "zones": [
+  "Luxembourg",
+  "Suisse",
+  "Île-de-France"
+ ],
+ "max_experience_years": 2,
+ "companies": [
+  "Datadog",
+  "Databricks",
+  "Anthropic",
+  "Stripe",
+  "Airbnb",
+  "Pinterest",
+  "MongoDB",
+  "Cloudflare",
+  "Okta",
+  "Elastic",
+  "Algolia",
+  "OpenAI",
+  "Notion",
+  "Palantir",
+  "Amazon",
+  "Salesforce",
+  "NVIDIA",
+  "Adobe",
+  "Mastercard",
+  "PayPal",
+  "Morgan Stanley",
+  "BlackRock"
+ ],
+ "ai": {
+  "ok": 7,
+  "errors": 0,
+  "last_error": "",
+  "model": "openai/gpt-oss-20b",
+  "waits": 1,
+  "at": "2026-12-03T08:15:43+00:00"
+ }
+}
