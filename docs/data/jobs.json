@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-03T08:31:15+00:00",
+ "updated": "2026-12-03T12:20:40+00:00",
  "jobs": [
+  {
+   "id": "5a0ca3fae4a8",
+   "company": "BPCE",
+   "title": "Chef de projet Data - F/H",
+   "url": "https://recrutement.bpce.fr/job/chef-de-projet-data-f-h",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "junior / débutant",
+   "junior": true,
+   "published": "2026-12-02",
+   "seed": false,
+   "rv": 7,
+   "match": {
+    "score": 71,
+    "have": [
+     "python",
+     "sql",
+     "dax",
+     "tableaux de bord",
+     "pilotage"
+    ],
+    "missing": [
+     "gcp",
+     "alteryx"
+    ]
+   },
+   "salary": null,
+   "first_seen": "2026-12-03T12:12:36+00:00",
+   "last_seen": "2026-12-03T12:12:36+00:00"
+  },
   {
    "id": "dd24184b2ff6",
    "company": "BPCE",
@@ -18,7 +50,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-26T23:05:58+00:00",
-   "last_seen": "2026-12-03T08:21:55+00:00"
+   "last_seen": "2026-12-03T12:12:36+00:00"
   },
   {
    "id": "90de972876a6",
@@ -84,7 +116,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-25T23:25:31+00:00",
-   "last_seen": "2026-12-03T08:21:55+00:00"
+   "last_seen": "2026-12-03T12:12:36+00:00"
   },
   {
    "id": "828791575f90",
@@ -138,7 +170,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-23T14:44:21+00:00",
-   "last_seen": "2026-12-03T08:27:25+00:00"
+   "last_seen": "2026-12-03T12:16:57+00:00"
   },
   {
    "id": "f6657b237620",
@@ -170,7 +202,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-21T19:47:08+00:00",
-   "last_seen": "2026-12-03T08:29:06+00:00"
+   "last_seen": "2026-12-03T12:18:37+00:00"
   },
   {
    "id": "0ffed69ed881",
@@ -233,7 +265,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-20T13:03:59+00:00",
-   "last_seen": "2026-12-03T08:27:02+00:00"
+   "last_seen": "2026-12-03T12:16:33+00:00"
   },
   {
    "id": "48d982185dc9",
@@ -268,7 +300,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-19T19:02:50+00:00",
-   "last_seen": "2026-12-03T08:21:55+00:00"
+   "last_seen": "2026-12-03T12:12:36+00:00"
   },
   {
    "id": "4ba618558c99",
@@ -417,7 +449,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-09T21:36:35+00:00",
-   "last_seen": "2026-12-03T08:21:55+00:00"
+   "last_seen": "2026-12-03T12:12:36+00:00"
   },
   {
    "id": "78f165b6b23d",
@@ -796,7 +828,7 @@
    "rv": 7,
    "match": null,
    "first_seen": "2026-10-28T10:34:45+00:00",
-   "last_seen": "2026-12-03T08:21:55+00:00"
+   "last_seen": "2026-12-03T12:12:36+00:00"
   },
   {
    "id": "76bc150e9b01",
@@ -825,7 +857,7 @@
     "missing": []
    },
    "first_seen": "2026-10-28T10:34:36+00:00",
-   "last_seen": "2026-12-03T08:21:55+00:00"
+   "last_seen": "2026-12-03T12:12:36+00:00"
   },
   {
    "id": "4e80bd2f5d16",
@@ -1142,7 +1174,7 @@
    "published": "2026-10-08",
    "seed": false,
    "first_seen": "2026-10-20T13:58:07+00:00",
-   "last_seen": "2026-12-03T08:21:55+00:00",
+   "last_seen": "2026-12-03T12:12:36+00:00",
    "date_tries": 1,
    "country": "France",
    "rv": 7,
@@ -1171,7 +1203,7 @@
    "published": "2026-10-14",
    "seed": false,
    "first_seen": "2026-10-20T13:57:31+00:00",
-   "last_seen": "2026-12-03T08:21:55+00:00",
+   "last_seen": "2026-12-03T12:12:36+00:00",
    "date_tries": 1,
    "country": "France",
    "rv": 7,
@@ -1204,7 +1236,7 @@
    "published": "2026-10-18",
    "seed": false,
    "first_seen": "2026-10-20T13:56:45+00:00",
-   "last_seen": "2026-12-03T08:21:55+00:00",
+   "last_seen": "2026-12-03T12:12:36+00:00",
    "date_tries": 1,
    "country": "France",
    "rv": 7,
