@@ -1,0 +1,153 @@
+# ═══════════════════════════════════════════════════════════════════
+#  JobHunter — entreprises américaines qui recrutent en France (et en Suisse / au Luxembourg)
+#  Mêmes critères que config.yaml (mots-clés, contrats, expérience, zones…).
+#  Page du site : onglet « Entreprises US » · workflow GitHub : JobHunter entreprises US (toutes les 6 h)
+#
+#  La plupart publient sur Greenhouse, Lever, Ashby ou Workday, dont les API publiques donnent toutes
+#  leurs offres dans le monde : le robot ne garde que celles situées dans tes zones.
+#  Ajouter une entreprise : l'adresse d'une offre indique la plateforme et l'identifiant
+#    job-boards.greenhouse.io/<board>/…      → source: greenhouse, board: <board>
+#    jobs.lever.co/<board>/…                 → source: lever,      board: <board>
+#    jobs.ashbyhq.com/<board>/…              → source: ashby,      board: <board>
+#    <hôte>.myworkdayjobs.com/<site>/…       → source: workday (voir config_ats.yaml)
+#
+#  Contrat : Greenhouse n'indique pas le type de contrat ; une offre sans « CDI » / « permanent »
+#  dans son texte est écartée (règle unknown_contract de config.yaml). Lever et Ashby donnent
+#  « Full-time » (compté comme permanent) ou « Intern » (stage, écarté).
+# ═══════════════════════════════════════════════════════════════════
+extends: config.yaml
+
+max_details_per_company: 25
+experience_ai_per_run: 50
+time_budget_minutes: 40
+
+companies:
+
+  # ─── Greenhouse ─────────────────────────────────────────────────
+  - name: Datadog
+    source: greenhouse          # observabilité, gros bureau R&D à Paris
+    board: datadog
+
+  - name: Databricks
+    source: greenhouse
+    board: databricks
+
+  - name: Anthropic
+    source: greenhouse          # bureau à Paris
+    board: anthropic
+
+  - name: Stripe
+    source: greenhouse
+    board: stripe
+
+  - name: Airbnb
+    source: greenhouse
+    board: airbnb
+
+  - name: Pinterest
+    source: greenhouse
+    board: pinterest
+
+  - name: MongoDB
+    source: greenhouse
+    board: mongodb
+
+  - name: Cloudflare
+    source: greenhouse
+    board: cloudflare
+
+  - name: Okta
+    source: greenhouse
+    board: okta
+
+  - name: Elastic
+    source: greenhouse
+    board: elastic
+
+  - name: Algolia
+    source: greenhouse          # franco-américaine, Paris et San Francisco
+    board: algolia
+
+  # ─── Ashby ──────────────────────────────────────────────────────
+  - name: OpenAI
+    source: ashby               # bureau à Paris
+    board: openai
+
+  - name: Notion
+    source: ashby
+    board: notion
+
+  # ─── Lever ──────────────────────────────────────────────────────
+  - name: Palantir
+    source: lever               # bureau à Paris
+    board: palantir
+
+  # ─── Site maison ────────────────────────────────────────────────
+  - name: Amazon
+    source: amazon              # recherche officielle amazon.jobs, offres en France (AWS, Amazon France…)
+    country: FRA
+    search_terms: [data analyst, data, analyst, business intelligence, pricing]
+
+  # ─── Workday (filtré sur la France ; Workday freine vite, voir config_ats.yaml) ──
+  - name: Salesforce
+    source: workday
+    api: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs
+    public_url: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site
+    countries: [France]
+    search_terms: [data, analyst, pricing]
+    offsets: [0]
+    max_details: 6
+
+  - name: NVIDIA
+    source: workday
+    api: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
+    public_url: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
+    countries: [France]
+    search_terms: [data, analyst, pricing]
+    offsets: [0]
+    max_details: 6
+
+  - name: Adobe
+    source: workday
+    api: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
+    public_url: https://adobe.wd5.myworkdayjobs.com/external_experienced
+    countries: [France]
+    search_terms: [data, analyst, pricing]
+    offsets: [0]
+    max_details: 6
+
+  - name: Mastercard
+    source: workday
+    api: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs
+    public_url: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers
+    countries: [France]
+    search_terms: [data, analyst, pricing]
+    offsets: [0]
+    max_details: 6
+
+  - name: PayPal
+    source: workday
+    api: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs
+    public_url: https://paypal.wd1.myworkdayjobs.com/jobs
+    countries: [France]
+    search_terms: [data, analyst, pricing]
+    offsets: [0]
+    max_details: 6
+
+  - name: Morgan Stanley
+    source: workday
+    api: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs
+    public_url: https://ms.wd5.myworkdayjobs.com/External
+    countries: [France]
+    search_terms: [data, analyst, pricing]
+    offsets: [0]
+    max_details: 6
+
+  - name: BlackRock
+    source: workday
+    api: https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Professional/jobs
+    public_url: https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional
+    countries: [France]
+    search_terms: [data, analyst, pricing]
+    offsets: [0]
+    max_details: 6

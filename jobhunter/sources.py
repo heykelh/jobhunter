@@ -844,9 +844,20 @@ _wttj_env: dict = {}
 def _wttj_keys(fetcher: Fetcher) -> tuple[str, str]:
     """Identifiant et clé de recherche Algolia publics du site (ils changent : relus à chaque passage)."""
     if not _wttj_env:
-        r = fetcher.s.get(f"{WTTJ}/api/env", timeout=30, headers={"Accept": "application/json", "Referer": WTTJ + "/fr"})
+        r = fetcher.s.get(f"{WTTJ}/api/env", timeout=30, headers={"Accept": "*/*", "Referer": WTTJ + "/fr"})
         r.raise_for_status()
-        env = r.json() or {}
+        body = r.text or ""
+        # La page renvoie un script « window.env = {...} » (pas du JSON pur)
+        env = {}
+        m = re.search(r"window\.env\s*=\s*(\{.*\})\s*;?\s*$", body.strip(), re.S)
+        for cand in ([m.group(1)] if m else []) + [body]:
+            try:
+                env = json.loads(cand)
+                break
+            except Exception:
+                continue
+        if not env:                                           # repli : lecture des paires clé/valeur ALGOLIA
+            env = {k: v for k, v in re.findall(r"['\"]?([A-Z0-9_]*ALGOLIA[A-Z0-9_]*)['\"]?\s*:\s*['\"]([^'\"]+)['\"]", body)}
         flat = {}
 
         def walk(d):
@@ -943,6 +954,111 @@ def fetch_wttj_detail(fetcher: Fetcher, url: str) -> Detail:
         except Exception:
             pass
     return fetch_detail(fetcher, url)
+
+
+# ------------------------------------------------------------- Greenhouse / Lever / Ashby / Amazon
+# API publiques des plateformes de recrutement des entreprises américaines : la liste donne déjà la
+# description complète (aucune fiche à rouvrir). On ne garde que les postes situés dans tes zones.
+WANTED_PLACES = re.compile(r"france|paris|ile[\s\-]de[\s\-]france|la defense|switzerland|suisse|schweiz|zurich|zuerich|geneva|geneve"
+                           r"|lausanne|luxembourg|new zealand|auckland|wellington")
+JOB_TYPES = {"fulltime": "permanent", "full-time": "permanent", "full time": "permanent", "permanent": "permanent",
+             "cdi": "CDI", "contract": "fixed term contrat temporaire", "temporary": "CDD", "cdd": "CDD",
+             "intern": "stage internship", "internship": "stage internship", "parttime": "part time", "part-time": "part time"}
+
+
+def _place_ok(comp: dict, where: str) -> bool:
+    from .filters import norm
+    rx = re.compile(comp["places"], re.I) if comp.get("places") else WANTED_PLACES
+    return bool(rx.search(norm(where or "")))
+
+
+def _api_listing(comp, out, url, title, where, kind, published, text, employer, keyword_hit):
+    title = clean_title(title or "")
+    if not title or not url or (keyword_hit and not keyword_hit(title)) or not _place_ok(comp, where):
+        return
+    k = JOB_TYPES.get(norm_kind(kind), kind or "")
+    ctx = squash(" · ".join(filter(None, [where, str(kind or ""), k])))
+    d = Detail(text=squash(text or ""), structured=ctx, title=title, published=published, employer=employer)
+    out.setdefault(url, Listing(url=url, title=title, context=ctx, published=published, employer=employer, detail=d))
+
+
+def norm_kind(kind) -> str:
+    return re.sub(r"\s+", " ", str(kind or "").strip().lower())
+
+
+def _get_json(fetcher, url, params=None):
+    fetcher._polite(url)
+    r = fetcher.s.get(url, params=params, timeout=40, headers={"Accept": "application/json"})
+    if r.status_code == 404:
+        raise RuntimeError("tableau d'offres introuvable (404) : identifiant à vérifier dans la config")
+    r.raise_for_status()
+    return r.json()
+
+
+def collect_greenhouse(comp, fetcher, keyword_hit=None):
+    """boards-api.greenhouse.io/v1/boards/<board>/jobs?content=true"""
+    out = {}
+    js = _get_json(fetcher, f"https://boards-api.greenhouse.io/v1/boards/{comp['board']}/jobs", {"content": "true"})
+    import html as _h
+    for j in js.get("jobs") or []:
+        where = " ; ".join(filter(None, [(j.get("location") or {}).get("name")] +
+                                  [o.get("location") or o.get("name") for o in j.get("offices") or []]))
+        text = _html_to_text(_h.unescape(_h.unescape(j.get("content") or "")))
+        kind = next((str(m.get("value")) for m in j.get("metadata") or []
+                     if re.search(r"employment|contract|type", str(m.get("name") or ""), re.I) and m.get("value")), "")
+        _api_listing(comp, out, j.get("absolute_url"), j.get("title"), where, kind,
+                     parse_date(j.get("first_published") or j.get("updated_at")), text, comp.get("employer"), keyword_hit)
+    return list(out.values())
+
+
+def collect_lever(comp, fetcher, keyword_hit=None):
+    """api.lever.co/v0/postings/<company>?mode=json"""
+    out = {}
+    host = "api.eu.lever.co" if comp.get("eu") else "api.lever.co"
+    for j in _get_json(fetcher, f"https://{host}/v0/postings/{comp['board']}", {"mode": "json"}) or []:
+        cat = j.get("categories") or {}
+        where = " ; ".join(filter(None, [cat.get("location")] + list(cat.get("allLocations") or []) + [j.get("country") or ""]))
+        text = " ".join(filter(None, [j.get("descriptionPlain"), " ".join((l.get("text") or "") + " " + _html_to_text(l.get("content"))
+                                                                          for l in j.get("lists") or []), j.get("additionalPlain")]))
+        _api_listing(comp, out, j.get("hostedUrl"), j.get("text"), where, cat.get("commitment"),
+                     parse_date(j.get("createdAt")), text, comp.get("employer"), keyword_hit)
+    return list(out.values())
+
+
+def collect_ashby(comp, fetcher, keyword_hit=None):
+    """api.ashbyhq.com/posting-api/job-board/<org>"""
+    out = {}
+    js = _get_json(fetcher, f"https://api.ashbyhq.com/posting-api/job-board/{comp['board']}", {"includeCompensation": "true"})
+    for j in js.get("jobs") or []:
+        if j.get("isListed") is False:
+            continue
+        addr = ((j.get("address") or {}).get("postalAddress") or {})
+        where = " ; ".join(filter(None, [j.get("location")] + [s.get("location") for s in j.get("secondaryLocations") or []]
+                                  + [addr.get("addressLocality"), addr.get("addressCountry")]))
+        _api_listing(comp, out, j.get("jobUrl"), j.get("title"), where, j.get("employmentType"),
+                     parse_date(j.get("publishedAt")), j.get("descriptionPlain") or _html_to_text(j.get("descriptionHtml")),
+                     comp.get("employer"), keyword_hit)
+    return list(out.values())
+
+
+def collect_amazon(comp, fetcher, keywords, keyword_hit=None):
+    """amazon.jobs/en/search.json : recherche officielle du site d'Amazon (France)."""
+    out = {}
+    for q in comp.get("search_terms") or keywords:
+        js = _get_json(fetcher, "https://www.amazon.jobs/en/search.json",
+                       {"base_query": q, "country": comp.get("country", "FRA"), "result_limit": 100,
+                        "sort": "recent", "offset": 0})
+        for j in js.get("jobs") or []:
+            where = " ; ".join(filter(None, [j.get("normalized_location") or j.get("location"), j.get("city"), j.get("country_code")]))
+            text = " ".join(_html_to_text(j.get(k)) for k in ("description", "basic_qualifications", "preferred_qualifications") if j.get(k))
+            url = "https://www.amazon.jobs" + j["job_path"] if j.get("job_path") else None
+            _api_listing(comp, out, url, j.get("title"), where + " France", j.get("job_schedule_type"),
+                         parse_date(j.get("posted_date")), text, "Amazon" + (f" ({j['company_name']})" if j.get("company_name") else ""),
+                         keyword_hit)
+    return list(out.values())
+
+
+API_BOARDS = {"greenhouse": collect_greenhouse, "lever": collect_lever, "ashby": collect_ashby}
 
 
 # ------------------------------------------------------------- SEEK (Nouvelle-Zélande / Australie)
@@ -1261,10 +1377,17 @@ def collect(comp: dict, fetcher: Fetcher, keywords: list[str], keyword_hit,
             state: dict | None = None) -> tuple[list[Listing], list[str]]:
     """Renvoie (offres trouvées, erreurs par URL)."""
     src = comp.get("source", "html")
-    if src in ("workday", "sequence", "reed", "smartrecruiters", "francetravail", "seek", "wttj"):
+    if src in ("workday", "sequence", "reed", "smartrecruiters", "francetravail", "seek", "wttj",
+               "greenhouse", "lever", "ashby", "amazon"):
         fetcher.diag = []
         if src == "smartrecruiters":
             return collect_smartrecruiters(comp, fetcher, keyword_hit)
+        if src in API_BOARDS or src == "amazon":
+            ls = API_BOARDS[src](comp, fetcher, keyword_hit) if src in API_BOARDS else collect_amazon(comp, fetcher, keywords, keyword_hit)
+            fetcher.diag.append(f"[{src}] {len(ls)} offres dans tes zones avec mots-clés")
+            if not ls:
+                fetcher.empty_ok = True        # l'API a répondu : rien pour toi en ce moment
+            return ls, []
         if src == "wttj":
             return collect_wttj(comp, fetcher, keywords, keyword_hit)
         if src == "seek":

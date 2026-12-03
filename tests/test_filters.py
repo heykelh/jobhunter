@@ -531,7 +531,7 @@ def test_wttj_collect_and_detail():
     posts = []
     def get(url, timeout=0, headers=None, params=None):
         if url.endswith("/api/env"):
-            return _R({"ALGOLIA_APPLICATION_ID": "CSEKHVMS53", "ALGOLIA_API_KEY_CLIENT": "abc"})
+            return _R(text='window.env = {"ALGOLIA_APPLICATION_ID":"CSEKHVMS53","ALGOLIA_API_KEY_CLIENT":"abc"};')
         assert "api.welcometothejungle.com/api/v1/organizations/acme/jobs/data-analyst_paris" in url
         return _R({"job": {"name": "Data Analyst", "description": "<p>" + "Analyse des données de vente. " * 10 + "</p>",
                            "profile": "<p>Première expérience appréciée</p>", "contract_type": "full_time",
@@ -553,3 +553,41 @@ def test_wttj_collect_and_detail():
     assert posts[0][2]["Referer"].startswith("https://www.welcometothejungle.com") and "published_at_timestamp" in posts[0][1]["params"]
     d = src.detail_for(comp, f, ls[0].url)
     assert "Analyse des données" in d.text and "CDI" in d.structured and "Paris" in d.structured
+
+
+def test_us_api_boards():
+    import jobhunter.sources as src
+    from jobhunter.filters import Criteria
+    def get(url, params=None, timeout=0, headers=None):
+        if "greenhouse" in url:
+            return _R({"jobs": [
+                {"title": "Data Analyst", "absolute_url": "https://job-boards.greenhouse.io/datadog/jobs/1",
+                 "location": {"name": "Paris, France"}, "first_published": "2026-11-30T10:00:00Z",
+                 "content": "&amp;lt;p&amp;gt;CDI basé à Paris. SQL, Python.&amp;lt;/p&amp;gt;"},
+                {"title": "Data Analyst", "absolute_url": "https://job-boards.greenhouse.io/datadog/jobs/2",
+                 "location": {"name": "New York, USA"}}]})
+        if "lever" in url:
+            return [{"text": "Data Analyst Intern", "hostedUrl": "https://jobs.lever.co/palantir/a", "categories": {"location": "Paris", "commitment": "Intern"}},
+                    {"text": "Business Analyst", "hostedUrl": "https://jobs.lever.co/palantir/b", "categories": {"location": "Paris", "commitment": "Full-time"},
+                     "descriptionPlain": "Analyse", "createdAt": 1795000000000}]
+        if "ashby" in url:
+            return _R({"jobs": [{"title": "Data Analyst", "jobUrl": "https://jobs.ashbyhq.com/openai/x", "location": "Paris, France",
+                                 "employmentType": "FullTime", "descriptionPlain": "Junior welcome", "publishedAt": "2026-11-29T00:00:00Z"}]})
+        if "amazon.jobs" in url:
+            assert params["country"] == "FRA"
+            return _R({"jobs": [{"title": "Business Intelligence Engineer", "job_path": "/en/jobs/123/bie", "normalized_location": "Paris, IDF, FRA",
+                                 "job_schedule_type": "full-time", "description": "x", "posted_date": "November 28, 2026"}]})
+    class F:
+        pass
+    f = _fetcher(get=lambda url, params=None, timeout=0, headers=None: (lambda r: r if isinstance(r, _R) else _R(r))(get(url, params)))
+    kh = lambda t: "analyst" in t.lower() or "intelligence" in t.lower()
+    gh, _ = src.collect({"name": "Datadog", "source": "greenhouse", "board": "datadog"}, f, ["data"], kh)
+    assert [l.url[-1] for l in gh] == ["1"] and "CDI" in gh[0].detail.text
+    lv, _ = src.collect({"name": "Palantir", "source": "lever", "board": "palantir"}, f, ["data"], kh)
+    assert len(lv) == 2 and "permanent" in lv[1].context and "stage" in lv[0].context
+    ab, _ = src.collect({"name": "OpenAI", "source": "ashby", "board": "openai"}, f, ["data"], kh)
+    am, _ = src.collect({"name": "Amazon", "source": "amazon", "search_terms": ["data"]}, f, ["data"], kh)
+    c = Criteria.from_config({"keywords": ["data", "analyst", "intelligence"], "unknown_contract": "drop", "zones": ["ile-de-france"]})
+    assert c.evaluate(ab[0].title, ab[0].context, ab[0].detail.text).contract == "CDI"
+    assert am[0].url == "https://www.amazon.jobs/en/jobs/123/bie" and c.evaluate(am[0].title, am[0].context, "").country == "France"
+    assert not c.evaluate(lv[0].title, lv[0].context, "").ok        # stage écarté

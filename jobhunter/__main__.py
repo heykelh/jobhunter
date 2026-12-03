@@ -31,8 +31,8 @@ log = logging.getLogger("jobwatch")
 # À augmenter quand les règles de tri changent : les offres déjà affichées sont alors
 # revérifiées (fiche rouverte) et retirées si elles ne passent plus.
 RULES_VERSION = 7   # v7 : contrat lu dans l'intitulé, communes d'Île-de-France ajoutées, fiches Workday non lues (21/11/2026)
-LISTS = ["main", "boards", "ats", "nz"]   # sites carrière · sites d'emploi · Workday / SmartRecruiters · Nouvelle-Zélande
-CONFIGS = {"main": "config.yaml", "boards": "config_boards.yaml", "ats": "config_ats.yaml", "nz": "config_nz.yaml"}
+LISTS = ["main", "boards", "ats", "nz", "us"]   # sites carrière · sites d'emploi · Workday / SmartRecruiters · Nouvelle-Zélande
+CONFIGS = {"main": "config.yaml", "boards": "config_boards.yaml", "ats": "config_ats.yaml", "nz": "config_nz.yaml", "us": "config_us.yaml"}
 LATER = "__later__"  # pas de verdict possible ce passage (budget IA épuisé ou IA en panne) : on réessaiera
 
 

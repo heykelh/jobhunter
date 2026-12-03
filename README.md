@@ -50,7 +50,7 @@ Un passage s'arrête de lui-même après 38 minutes (`time_budget_minutes`). Le 
 
 ---
 
-### Quatre listes : sites carrière, sites d'emploi, Workday · SmartRecruiters, Nouvelle-Zélande
+### Cinq listes : sites carrière, sites d'emploi, Workday · SmartRecruiters, Nouvelle-Zélande, entreprises US
 
 | Liste | Sources | Réglages | Robot (GitHub Actions) | Données |
 |---|---|---|---|---|
@@ -58,8 +58,9 @@ Un passage s'arrête de lui-même après 38 minutes (`time_budget_minutes`). Le 
 | Sites d'emploi (`?p=boards`) | Welcome to the Jungle, HelloWork, jobs.ch, jobup.ch, Moovijob, France Travail (si clés ajoutées) ; APEC désactivé : anti-robot | `config_boards.yaml` (reprend les critères de `config.yaml`) | **JobHunter sites d'emploi**, toutes les 2 h | `docs/data/boards/` |
 | Workday · SmartRecruiters (`?p=ats`) | API publiques Workday et SmartRecruiters d'une quarantaine d'employeurs (Banque de France, Sanofi, Chanel, Renault, Publicis, Free, Talan…) | `config_ats.yaml` (reprend les critères de `config.yaml`) | **JobHunter Workday SmartRecruiters**, toutes les 4 h | `docs/data/ats/` |
 | Nouvelle-Zélande (`?p=nz`) | SEEK (n°1 en NZ) + employeurs sur place (Accor Pacific, Pernod Ricard Winemakers, Deloitte NZ, PwC, Contact Energy…) ; offres réservées aux personnes ayant déjà le droit de travailler en NZ écartées | `config_nz.yaml` (reprend les critères de `config.yaml`, zone NZ) | **JobHunter Nouvelle-Zelande**, toutes les 6 h | `docs/data/nz/` |
+| Entreprises US (`?p=us`) | API publiques Greenhouse, Lever, Ashby, Amazon et Workday de 22 entreprises américaines (Datadog, Databricks, Stripe, Airbnb, OpenAI, Anthropic, Palantir, Amazon, Salesforce, NVIDIA…) ; seuls leurs postes en France / Suisse / Luxembourg sont gardés | `config_us.yaml` (reprend les critères de `config.yaml`) | **JobHunter entreprises US**, toutes les 6 h | `docs/data/us/` |
 
-On passe de l'une à l'autre avec le sélecteur en haut du site. Chaque page a son bouton « Lancer une recherche ». Une offre déjà présente dans une liste n'est pas ajoutée aux autres. Le suivi des candidatures et les CV sont communs aux quatre.
+On passe de l'une à l'autre avec le sélecteur en haut du site. Chaque page a son bouton « Lancer une recherche ». Une offre déjà présente dans une liste n'est pas ajoutée aux autres. Le suivi des candidatures et les CV sont communs aux cinq listes.
 
 ## 2. Le tri des offres
 
@@ -274,11 +275,13 @@ jobhunter/                     ← racine du dépôt
 ├─ config_boards.yaml          sites d'emploi FR/CH/LU (mêmes critères)
 ├─ config_ats.yaml             employeurs sur Workday et SmartRecruiters (mêmes critères)
 ├─ config_nz.yaml              Nouvelle-Zélande : SEEK et employeurs sur place
+├─ config_us.yaml              entreprises américaines qui recrutent en France
 ├─ requirements.txt
 ├─ .github/workflows/jobhunter.yml   robot des sites carrière
 ├─ .github/workflows/boards.yml      robot des sites d'emploi
 ├─ .github/workflows/ats.yml         robot Workday et SmartRecruiters
 ├─ .github/workflows/nz.yml          robot Nouvelle-Zélande
+├─ .github/workflows/us.yml          robot entreprises US
 ├─ .github/workflows/cv.yml          CV d'une offre, à la demande
 ├─ jobhunter/                  le robot (Python)
 │  ├─ __main__.py              déroulé d'un passage (tri, revérification, notifs)

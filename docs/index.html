@@ -304,6 +304,7 @@
         <a href="./?p=boards" data-list="boards">Sites d'emploi</a>
         <a href="./?p=ats" data-list="ats" title="Offres lues directement sur les plateformes Workday et SmartRecruiters">Workday · <span class="sr-long">SmartRecruiters</span><span class="sr-short">SR</span></a>
         <a href="./?p=nz" data-list="nz" title="Offres en Nouvelle-Zélande (SEEK et employeurs qui parrainent)"><span class="sr-long">Nouvelle-Zélande</span><span class="sr-short">NZ</span></a>
+        <a href="./?p=us" data-list="us" title="Entreprises américaines qui recrutent en France"><span class="sr-long">Entreprises US</span><span class="sr-short">US</span></a>
       </nav>
       <div class="right">
         <button class="btn-board" id="install" hidden>Installer l'appli</button>
@@ -316,7 +317,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
         <span id="go-label">Lancer une recherche maintenant</span>
       </button>
-      <p class="what" id="run-what" data-nz="Le robot va lire <strong>SEEK</strong>, le premier site d'emploi néo-zélandais, et les recrutements d'employeurs sur place (Accor Pacific, Pernod Ricard Winemakers, Deloitte NZ, PwC, Contact Energy…) avec tes mots-clés en anglais. Il écarte les offres réservées aux personnes qui ont déjà le droit de travailler en Nouvelle-Zélande. Compte <strong>10 à 20 minutes</strong>. Tu peux fermer la page, il continue sans toi." data-ats="Le robot va interroger <strong>Workday et SmartRecruiters</strong>, les plateformes de recrutement d'une quarantaine d'employeurs (Banque de France, Sanofi, Chanel, Renault, Publicis, Free, Talan…), avec tes mots-clés. Il garde les offres qui collent à tes critères et t'envoie une notif par nouvelle offre. Une offre déjà vue dans une autre liste n'est pas ajoutée deux fois. Compte <strong>10 à 20 minutes</strong>. Tu peux fermer la page, il continue sans toi." data-boards="Le robot va lire <strong>les grands sites d'emploi</strong> (Welcome to the Jungle, HelloWork, jobs.ch, jobup.ch, Moovijob) avec tes mots-clés. Il ouvre chaque fiche, garde celles qui collent à tes critères et t'envoie une notif par nouvelle offre. Une offre déjà vue sur un site carrière n'est pas ajoutée deux fois. Compte <strong>10 à 25 minutes</strong>. Tu peux fermer la page, il continue sans toi.">Le robot va visiter <strong>tous les sites carrière que tu suis</strong>, un par un. Il garde les offres qui collent à tes critères et t'envoie une notif par nouvelle offre. Le CV adapté se fait ensuite à la demande, depuis chaque offre. Compte <strong>10 à 25 minutes</strong>. Tu peux fermer la page, il continue sans toi.</p>
+      <p class="what" id="run-what" data-us="Le robot va interroger les plateformes de recrutement d'<strong>entreprises américaines qui recrutent en France</strong> (Datadog, Databricks, Stripe, Airbnb, OpenAI, Anthropic, Palantir, Amazon, Salesforce, NVIDIA, Adobe, Mastercard, PayPal, Morgan Stanley…) et ne garder que leurs postes data en France, en Suisse et au Luxembourg. Compte <strong>5 à 20 minutes</strong>. Tu peux fermer la page, il continue sans toi." data-nz="Le robot va lire <strong>SEEK</strong>, le premier site d'emploi néo-zélandais, et les recrutements d'employeurs sur place (Accor Pacific, Pernod Ricard Winemakers, Deloitte NZ, PwC, Contact Energy…) avec tes mots-clés en anglais. Il écarte les offres réservées aux personnes qui ont déjà le droit de travailler en Nouvelle-Zélande. Compte <strong>10 à 20 minutes</strong>. Tu peux fermer la page, il continue sans toi." data-ats="Le robot va interroger <strong>Workday et SmartRecruiters</strong>, les plateformes de recrutement d'une quarantaine d'employeurs (Banque de France, Sanofi, Chanel, Renault, Publicis, Free, Talan…), avec tes mots-clés. Il garde les offres qui collent à tes critères et t'envoie une notif par nouvelle offre. Une offre déjà vue dans une autre liste n'est pas ajoutée deux fois. Compte <strong>10 à 20 minutes</strong>. Tu peux fermer la page, il continue sans toi." data-boards="Le robot va lire <strong>les grands sites d'emploi</strong> (Welcome to the Jungle, HelloWork, jobs.ch, jobup.ch, Moovijob) avec tes mots-clés. Il ouvre chaque fiche, garde celles qui collent à tes critères et t'envoie une notif par nouvelle offre. Une offre déjà vue sur un site carrière n'est pas ajoutée deux fois. Compte <strong>10 à 25 minutes</strong>. Tu peux fermer la page, il continue sans toi.">Le robot va visiter <strong>tous les sites carrière que tu suis</strong>, un par un. Il garde les offres qui collent à tes critères et t'envoie une notif par nouvelle offre. Le CV adapté se fait ensuite à la demande, depuis chaque offre. Compte <strong>10 à 25 minutes</strong>. Tu peux fermer la page, il continue sans toi.</p>
       <p class="last" id="run-last"></p>
       <div class="run-live" id="run-live" hidden></div>
     </section>
@@ -392,9 +393,9 @@
 <script>
 const $ = s => document.querySelector(s);
 // Deux listes sur la même page : sites carrière (data/) et sites d'emploi (data/boards/)
-// Quatre listes sur la même page : sites carrière (data/), sites d'emploi (data/boards/),
+// Cinq listes sur la même page : sites carrière (data/), sites d'emploi (data/boards/), entreprises US (data/us/),
 // Workday · SmartRecruiters (data/ats/), Nouvelle-Zélande (data/nz/)
-const LISTS = { main: "Sites carrière", boards: "Sites d'emploi", ats: "Workday · SmartRecruiters", nz: "Nouvelle-Zélande" };
+const LISTS = { main: "Sites carrière", boards: "Sites d'emploi", ats: "Workday · SmartRecruiters", nz: "Nouvelle-Zélande", us: "Entreprises US" };
 const LIST = (p => LISTS[p] && p !== "main" ? p : "main")(new URLSearchParams(location.search).get("p"));
 const DATA_DIR = LIST === "main" ? "data" : "data/" + LIST;
 const API_RUN = LIST === "main" ? "api/run" : "api/run?w=" + LIST;
@@ -520,7 +521,7 @@ async function init() {
   $("#updated").textContent = jobs.updated ? `Mis à jour ${ago(jobs.updated)}` : "Pas encore de données";
   if (meta.keywords) {
     const zones = (meta.zones || []).join(", ");
-    $("#criteria").innerHTML = `Tu suis <strong>${esc(meta.keywords.join(", "))}</strong> en ${esc(meta.contracts.join(" ou "))}, jusqu'à ${meta.max_experience_years} ans d'expérience, sur ${esc(zones)}, ${LIST === "boards" ? `sur ${esc(meta.companies.join(" et "))}` : LIST === "nz" ? `avec ${meta.companies.length} sources` : LIST === "ats" ? `chez ${meta.companies.length} employeurs sur Workday et SmartRecruiters` : `dans ${meta.companies.length} entreprises et sites d'annonces`}.`;
+    $("#criteria").innerHTML = `Tu suis <strong>${esc(meta.keywords.join(", "))}</strong> en ${esc(meta.contracts.join(" ou "))}, jusqu'à ${meta.max_experience_years} ans d'expérience, sur ${esc(zones)}, ${LIST === "boards" ? `sur ${esc(meta.companies.join(" et "))}` : LIST === "nz" ? `avec ${meta.companies.length} sources` : LIST === "us" ? `chez ${meta.companies.length} entreprises américaines` : LIST === "ats" ? `chez ${meta.companies.length} employeurs sur Workday et SmartRecruiters` : `dans ${meta.companies.length} entreprises et sites d'annonces`}.`;
   }
   const companies = [...new Set(DATA.jobs.map(j => j.company))].sort((a, b) => a.localeCompare(b, "fr"));
   $("#company").innerHTML += companies.map(c => `<option>${esc(c)}</option>`).join("");
