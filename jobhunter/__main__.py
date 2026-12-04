@@ -105,9 +105,9 @@ def run(argv=None) -> int:
     cfg = load_config(Path(args.config))
     crit = Criteria.from_config(cfg)
     fetcher = Fetcher(delay=float(cfg.get("delay_seconds", 1.5)))
+    store = Store(args.data)
     if args.diagnose:
         fetcher.dump_dir = store.dir / "diag"     # pages vides gardées pour comprendre pourquoi (commit avec les données)
-    store = Store(args.data)
     other_dirs = [SITE_DATA if n == "main" else SITE_DATA / n for n in LISTS if n != args.data]
     for d in other_dirs:
         store.see_also(d)                      # une offre déjà dans une autre liste n'est pas ajoutée deux fois
