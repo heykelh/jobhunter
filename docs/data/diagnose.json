@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T16:24:28+00:00",
+ "at": "2026-12-04T16:49:35+00:00",
  "companies": {
   "Air France": {
    "links_found": 20,
@@ -49,10 +49,16 @@
    ],
    "sample_matching": [],
    "json": [
-    "[json-offres] 215 offres dans (page) (ex. « Aiguilleur du rail (F/H) - CDI - MULHOUSE » → https://emploi.sncf.com/nos-offres/871142, publiée 2026-09-25T10:00:42+00:00)",
-    "[json-offres] 215 offres dans (page) (ex. « Aiguilleur du rail (F/H) - CDI - MULHOUSE » → https://emploi.sncf.com/nos-offres/871142, publiée 2026-09-25T10:00:42+00:00)",
-    "[json-offres] 215 offres dans (page) (ex. « Aiguilleur du rail (F/H) - CDI - MULHOUSE » → https://emploi.sncf.com/nos-offres/871142, publiée 2026-09-25T10:00:42+00:00)",
-    "[json-offres] 215 offres dans (page) (ex. « Aiguilleur du rail (F/H) - CDI - MULHOUSE » → https://emploi.sncf.com/nos-offres/871142, publiée 2026-09-25T10:00:42+00:00)"
+    "[json-offres] 215 offres dans (page) https://emploi.sncf.com/nos-offres?page=0 (ex. « Aiguilleur du rail (F/H) - CDI - MULHOUSE » → https://emploi.sncf.com/nos-offres/871142, publiée 2026-09-25T10:00:42+00:00)",
+    "[json-offres] 215 offres dans (page) https://emploi.sncf.com/nos-offres?page=1 (ex. « Aiguilleur du rail (F/H) - CDI - MULHOUSE » → https://emploi.sncf.com/nos-offres/871142, publiée 2026-09-25T10:00:42+00:00)",
+    "[json-offres] 215 offres dans (page) https://emploi.sncf.com/nos-offres?page=2 (ex. « Aiguilleur du rail (F/H) - CDI - MULHOUSE » → https://emploi.sncf.com/nos-offres/871142, publiée 2026-09-25T10:00:42+00:00)",
+    "[json-offres] 215 offres dans (page) https://emploi.sncf.com/nos-offres?page=3 (ex. « Aiguilleur du rail (F/H) - CDI - MULHOUSE » → https://emploi.sncf.com/nos-offres/871142, publiée 2026-09-25T10:00:42+00:00)",
+    "[json-offres] 215 offres dans (page) https://emploi.sncf.com/nos-offres?k=data (ex. « Aiguilleur du rail (F/H) - CDI - MULHOUSE » → https://emploi.sncf.com/nos-offres/871142, publiée 2026-09-25T10:00:42+00:00)",
+    "[json-offres] 215 offres dans (page) https://emploi.sncf.com/nos-offres?k=analyste (ex. « Aiguilleur du rail (F/H) - CDI - MULHOUSE » → https://emploi.sncf.com/nos-offres/871142, publiée 2026-09-25T10:00:42+00:00)",
+    "[json-offres] 215 offres dans (page) https://emploi.sncf.com/nos-offres?k=analyst (ex. « Aiguilleur du rail (F/H) - CDI - MULHOUSE » → https://emploi.sncf.com/nos-offres/871142, publiée 2026-09-25T10:00:42+00:00)",
+    "[json-offres] 215 offres dans (page) https://emploi.sncf.com/nos-offres?k=pricing (ex. « Aiguilleur du rail (F/H) - CDI - MULHOUSE » → https://emploi.sncf.com/nos-offres/871142, publiée 2026-09-25T10:00:42+00:00)",
+    "[json-offres] 215 offres dans (page) https://emploi.sncf.com/nos-offres?kw=data (ex. « Aiguilleur du rail (F/H) - CDI - MULHOUSE » → https://emploi.sncf.com/nos-offres/871142, publiée 2026-09-25T10:00:42+00:00)",
+    "[json-offres] 215 offres dans (page) https://emploi.sncf.com/nos-offres?kw=analyste (ex. « Aiguilleur du rail (F/H) - CDI - MULHOUSE » → https://emploi.sncf.com/nos-offres/871142, publiée 2026-09-25T10:00:42+00:00)"
    ]
   },
   "RATP Dev": {
@@ -77,16 +83,17 @@
     "[json-sans-lien] https://api.digitalrecruiters.com/public/v1/careers-site/job-ads?domainName=careers.ratpdev.com&limit=20&page=1&locale=f — clés : id, count, name — exemple : {\"id\": 34333, \"count\": 4, \"name\": \"Communication\"}",
     "[json-sans-lien] https://api.digitalrecruiters.com/public/v1/careers-site/job-ads?domainName=careers.ratpdev.com&limit=20&page=1&locale=f — clés : id, count, name — exemple : {\"id\": 34333, \"count\": 4, \"name\": \"Communication\"}"
    ],
-   "page_info": "titre « Tous les jobs chez RATP Dev », 63 liens <a>",
+   "page_info": "titre « Tous les jobs chez RATP Dev », 62 liens <a>",
    "json_calls": [
+    "GET 200 https://careers.ratpdev.com/dashboard/api/auth/session",
     "GET 200 https://careers.ratpdev.com/dashboard/api/auth/session",
     "POST 200 https://api.digitalrecruiters.com/public/v1/careers-site/map-pins?domainName=careers.ratpdev.com&zoom=6&locale=fr_FR",
     "POST 200 https://api.digitalrecruiters.com/public/v1/careers-site/job-ads?domainName=careers.ratpdev.com&limit=20&page=1&locale=fr_FR",
     "POST 200 https://api.digitalrecruiters.com/public/v1/careers-site/map-pins?domainName=careers.ratpdev.com&zoom=2&locale=fr_FR",
+    "POST 200 https://api.digitalrecruiters.com/public/v1/careers-site/job-ads?domainName=careers.ratpdev.com&limit=20&page=1&locale=fr_FR",
     "POST 200 https://api.digitalrecruiters.com/public/v1/careers-site/map-pins?domainName=careers.ratpdev.com&zoom=2&locale=fr_FR",
     "POST 200 https://api.digitalrecruiters.com/public/v1/careers-site/job-ads?domainName=careers.ratpdev.com&limit=20&page=1&locale=fr_FR",
-    "POST 200 https://api.digitalrecruiters.com/public/v1/careers-site/job-ads?domainName=careers.ratpdev.com&limit=20&page=1&locale=fr_FR",
-    "POST 200 https://api-eu.mixpanel.com/track/?verbose=1&ip=1&_=1796400507488"
+    "POST 200 https://api-eu.mixpanel.com/track/?verbose=1&ip=1&_=1796401977381"
    ]
   },
   "Groupe ADP": {
@@ -256,11 +263,11 @@
    "page_info": "titre « Postes à pourvoir actuellement - sncfl », 44 liens <a>",
    "json_calls": [
     "GET 200 https://sncfl.csod.com/services/x/localization/v1/localizations/ui?groups=CareerSite&culture=fr-FR",
-    "GET 200 https://sncfl.csod.com/services/x/corpsettings/v1/corpsettings/PostingDateInJobDetailsPage",
-    "GET 200 https://sncfl.csod.com/services/x/corpsettings/v1/corpsettings/EnableAllValuesForCustomFieldInMFC",
     "GET 200 https://sncfl.csod.com/services/x/corpsettings/v1/corpsettings/CareerSiteDisplayPostingEndDate",
-    "GET 200 https://sncfl.csod.com/services/x/corpsettings/v1/corpsettings/ExternalCareerSiteDisplayKilometerFilter",
     "GET 200 https://sncfl.csod.com/services/x/corpsettings/v1/corpsettings/EnableCountryStateCityFilterMFC",
+    "GET 200 https://sncfl.csod.com/services/x/corpsettings/v1/corpsettings/PostingDateInJobDetailsPage",
+    "GET 200 https://sncfl.csod.com/services/x/corpsettings/v1/corpsettings/ExternalCareerSiteDisplayKilometerFilter",
+    "GET 200 https://sncfl.csod.com/services/x/corpsettings/v1/corpsettings/EnableAllValuesForCustomFieldInMFC",
     "GET 200 https://sncfl.csod.com/services/x/career-site/v1/careersites/1?cultureId=13",
     "GET 200 https://sncfl.csod.com/services/x/localization/v1/localizations/ui?groups=CareerSite&culture=fr-FR",
     "GET 200 https://sncfl.csod.com/services/x/core-customfields-service/v1/CustomFields?fieldIds=157&fieldIds=158&fieldIds=159&fieldIds=287&fieldIds=236&respectAvailablity=false&cultureId=13",
@@ -382,16 +389,16 @@
    "keyword_matches": 6,
    "errors": [],
    "sample_all": [
+    "Conducteur SPL zone longue 73420 H/F",
+    "CHEF(FE) D'EQUIPE LOGISTIQUE H/F",
     "Conducteur SPL régional 73800 H/F",
     "CHEF-FE D'EQUIPE H/F",
     "Chargé de missions Comptabilités et Normes H/F",
-    "CHEF(FE) D'EQUIPE LOGISTIQUE H/F",
     "Sales Support Anayst. M/F",
     "Regional Recruitment & Talent Development Manager (m/f/x)",
     "MECCANICO M/F",
     "Conducteur SPL zone longue avec ADR H/F",
-    "Conducteur SPL Méry 73420 H/F",
-    "Conducteur SPL régional H/F"
+    "Conducteur SPL Méry 73420 H/F"
    ],
    "sample_matching": [
     {
@@ -469,6 +476,50 @@
     "GET 200 https://api.usercentrics.eu/settings/GXj83XOdm/latest/languages.json",
     "GET 200 https://api.usercentrics.eu/settings/GXj83XOdm/latest/fr.json",
     "GET 200 https://api.usercentrics.eu/translations/translations-fr.json"
+   ]
+  },
+  "Hitachi Rail": {
+   "links_found": 20,
+   "keyword_matches": 4,
+   "errors": [],
+   "sample_all": [
+    "STAGE – Ingénieur Data Scientist et Simulation H/F",
+    "STAGE – Ingénieur Data Scientist Agentic AI H/F",
+    "Head of Supply Chain Support & Logistics H/F",
+    "VIE - Quality Engineer - Italy",
+    "Global Business Development Lead",
+    "Responsable Commercial Services",
+    "Chef(fe) de Chantier / Field Service Engineer",
+    "VIE - Installation Supervisor",
+    "VIE - Installation Supervisor",
+    "VIE - Junior Site HSE Coordinator"
+   ],
+   "sample_matching": [
+    {
+     "title": "STAGE – Ingénieur Data Scientist et Simulation H/F",
+     "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Data-Scientist-et-Simulation-H-F_R0153228",
+     "context": "Vélizy-Villacoublay, Île-de-France, France R0153228"
+    },
+    {
+     "title": "STAGE – Ingénieur Data Scientist Agentic AI H/F",
+     "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Data-Scientist-Agentic-AI-H-F_R0153232",
+     "context": "Vélizy-Villacoublay, Île-de-France, France R0153232"
+    },
+    {
+     "title": "STAGE – Ingénieur Agentic AI Optimisation Trafic Ferroviaire H/F",
+     "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Agentic-AI-Optimisation-Trafic-Ferroviaire-H-F_R0153229",
+     "context": "Vélizy-Villacoublay, Île-de-France, France R0153229"
+    },
+    {
+     "title": "STAGE – Ingénieur IA / Computer Vision – Génération de données vidéos synthétiques H/F",
+     "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Computer-Vision-Simulation-H-F_R0153231",
+     "context": "Vélizy-Villacoublay, Île-de-France, France R0153231"
+    }
+   ],
+   "json": [
+    "[workday] filtre pays : {'locationCountry': ['54c5b6971ffb4bf0b116fe7651ec789a']}",
+    "[workday] 20 offres via l'API",
+    "[workday] limité (429) en cours de route : la suite au prochain passage"
    ]
   },
   "Systra": {
@@ -751,6 +802,7 @@
    "keyword_matches": 19,
    "errors": [],
    "sample_all": [
+    "Développeur Full Stack Senior Java 21 / Angular 20 & IA Générative (H/F)",
     "Expert Technique en Robotique, Vision, IA et Développement (H/F)",
     "Développeur Java Angular IA Senior (H/F)",
     "Développeur Python IA Senior (H/F)",
@@ -759,10 +811,14 @@
     "Business Analyst (H/F)",
     "IT Business Analyst",
     "Data engineer (H/F)",
-    "Data Analyst (H/F)",
-    "Lead Data Engineer - Plateforme Skywise (H/F)"
+    "Data Analyst (H/F)"
    ],
    "sample_matching": [
+    {
+     "title": "Développeur Full Stack Senior Java 21 / Angular 20 & IA Générative (H/F)",
+     "url": "https://jobs.smartrecruiters.com/ALTEN/744000165287580",
+     "context": "Boulogne-Billancourt, IDF, France · Temps plein · Confirmé"
+    },
     {
      "title": "Expert Technique en Robotique, Vision, IA et Développement (H/F)",
      "url": "https://jobs.smartrecruiters.com/ALTEN/744000165255810",
@@ -807,11 +863,6 @@
      "title": "Data Analyst (H/F)",
      "url": "https://jobs.smartrecruiters.com/ALTEN/744000164336419",
      "context": "Toulouse, Occitanie, France · Temps plein · Confirmé"
-    },
-    {
-     "title": "Lead Data Engineer - Plateforme Skywise (H/F)",
-     "url": "https://jobs.smartrecruiters.com/ALTEN/744000164063499",
-     "context": "Toulouse, Occitanie, France · Contrat · Confirmé"
     }
    ],
    "json": [
@@ -863,7 +914,7 @@
     {
      "title": "Analyste du crédit corporatif",
      "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-du-credit-corporatif-26000NY0-fr",
-     "context": "/ces_src_sgcareers/collection_sgcareers/ gWeb xmNxB5NLomjHjenlgdFH+A== htm analyste-du-credit-corporatif-26000NY0-fr c__NoConversion 84 ces_index_sgcareers 2026-11-25 01:30:13 0.846112 skins/_v10/form"
+     "context": "/ces_src_sgcareers/collection_sgcareers/ gWeb xmNxB5NLomjHjenlgdFH+A== htm analyste-du-credit-corporatif-26000NY0-fr c__NoConversion 84 ces_index_sgcareers 2026-11-25 01:30:13 0.84611 skins/_v10/forma"
     },
     {
      "title": "Analyste Reporting Reglementaire & Fiscalite Operationnelle - H/F",
@@ -873,7 +924,7 @@
     {
      "title": "Analyste principal du crédit corporatif",
      "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-principal-du-credit-corporatif-26000NXZ-fr",
-     "context": "/ces_src_sgcareers/collection_sgcareers/ gWeb 0KmJwsSpYOKUnbIt9337Fw== htm analyste-principal-du-credit-corporatif-26000NXZ-fr c__NoConversion 84 ces_index_sgcareers 2026-11-25 01:30:11 0.844954 skins"
+     "context": "/ces_src_sgcareers/collection_sgcareers/ gWeb 0KmJwsSpYOKUnbIt9337Fw== htm analyste-principal-du-credit-corporatif-26000NXZ-fr c__NoConversion 84 ces_index_sgcareers 2026-11-25 01:30:11 0.844952 skins"
     },
     {
      "title": "Analyste quantitatif risques de marché - périmètre fixed income",
@@ -907,14 +958,14 @@
     }
    ],
    "json": [
-    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 67, \"Url\": \"search?action=select&resultid=D97E4F9B552B4D3497B3095ECCF7E6CC&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
-    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 67, \"Url\": \"search?action=select&resultid=41602D362B0241EBA9F5440F88749A29&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
-    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 67, \"Url\": \"search?action=select&resultid=BA9E4E05859644A89B015E33B15F2282&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
-    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 67, \"Url\": \"search?action=select&resultid=552B3AA4EEDF4DAB80C9DE5DBBD81455&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
-    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 38, \"Url\": \"search?action=select&resultid=C9F7F4E51565472BB05C36C2FDE4666D&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
-    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 38, \"Url\": \"search?action=select&resultid=F1DA0FB5DEC94DE3A70683B18B319DB5&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
-    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 38, \"Url\": \"search?action=select&resultid=C158A8A2047448E1B477B0E469E0E6DF&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
-    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 38, \"Url\": \"search?action=select&resultid=E8F4BAF2AA1A4815ACFF262604332E6A&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
+    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 67, \"Url\": \"search?action=select&resultid=75B9FB63206D4CF3BF67C11C8369F1D2&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
+    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 67, \"Url\": \"search?action=select&resultid=225BD0499490407CBE7845417BD4860F&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
+    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 67, \"Url\": \"search?action=select&resultid=D6ABD4D8C996460A9DBE01F328BC682E&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
+    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 67, \"Url\": \"search?action=select&resultid=A9EAC716DD974120BDC80A3E4B69E3D5&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
+    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 38, \"Url\": \"search?action=select&resultid=B83226BD080C49F4A772ED7B842D2D43&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
+    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 38, \"Url\": \"search?action=select&resultid=25CFFED865134302877A7EDAEFA074AD&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
+    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 38, \"Url\": \"search?action=select&resultid=00640656C6B34DD18B1F7284F3D73FC4&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
+    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 38, \"Url\": \"search?action=select&resultid=168928CE6D314000A80700E4C017F215&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
     "[json-offres] 10 offres dans https://careers.societegenerale.com/search-proxy.php (ex. « Analyste environnemental et social » → https://careers.societegenerale.com/offres-d-emploi/analyste-environnemental-et-social-26000N59-fr, publiée ?)",
     "[json-offres] 10 offres dans https://careers.societegenerale.com/search-proxy.php (ex. « Analyste environnemental et social » → https://careers.societegenerale.com/offres-d-emploi/analyste-environnemental-et-social-26000N59-fr, publiée ?)"
    ]
@@ -973,35 +1024,40 @@
     }
    ],
    "json": [
-    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api, parentCode — exemple : {\"label\": \"Achat\", \"code_api\": 170460, \"parentCode\": 342}",
-    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api, parent_code — exemple : {\"label\": \"Afrique\", \"code_api\": 19, \"parent_code\": null}",
     "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api, parent_code — exemple : {\"label\": \"Antilles\", \"code_api\": 192426, \"parent_code\": 79}",
-    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api — exemple : {\"label\": \"Alternance / Apprentissage\", \"code_api\": 1292}",
-    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api — exemple : {\"label\": \"0 - 2 ans\", \"code_api\": 580}",
-    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api — exemple : {\"label\": \"Inférieur à Bac\", \"code_api\": 191976}",
     "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api, parentCode — exemple : {\"label\": \"Amundi\", \"code_api\": 124, \"parentCode\": null}",
     "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api, parent_code — exemple : {\"label\": \"Albanie\", \"code_api\": 27, \"parent_code\": 22}",
-    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api, parent_code — exemple : {\"label\": \"Antilles\", \"code_api\": 192426, \"parent_code\": 79}",
-    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api, parent_code — exemple : {\"label\": \"Afrique\", \"code_api\": 19, \"parent_code\": null}"
+    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api — exemple : {\"label\": \"0 - 2 ans\", \"code_api\": 580}",
+    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api — exemple : {\"label\": \"Inférieur à Bac\", \"code_api\": 191976}",
+    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api — exemple : {\"label\": \"Alternance / Apprentissage\", \"code_api\": 1292}",
+    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api, parentCode — exemple : {\"label\": \"Achat\", \"code_api\": 170460, \"parentCode\": 342}",
+    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api, parent_code — exemple : {\"label\": \"Afrique\", \"code_api\": 19, \"parent_code\": null}",
+    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api, parent_code — exemple : {\"label\": \"Afrique\", \"code_api\": 19, \"parent_code\": null}",
+    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api, parentCode — exemple : {\"label\": \"Achat\", \"code_api\": 170460, \"parentCode\": 342}"
    ]
   },
   "BPCE": {
-   "links_found": 1523,
-   "keyword_matches": 122,
+   "links_found": 1528,
+   "keyword_matches": 123,
    "errors": [],
    "sample_all": [
+    "Acheteur Market Data & Trading Fees (F/H)",
     "Inside Sales Representative – Industrial Equipment",
     "Starszy Doradca / Starsza Doradczyni ds. Leasingu",
     "Starszy Doradca / Starsza Doradczyni ds. Leasingu",
     "Starszy Doradca / Starsza Doradczyni ds. Leasingu",
     "International Coordination - Corporate Acquisition and Leverage Finance (F/H)",
-    "Gestionnaire de Clientèle Patrimoniale (F/H)",
-    "Stage - 6 mois - PMO/Gestion portefeuille projets IT F/H",
-    "Conseiller de Clientèle (H/F)",
-    "Conseiller de Clientèle (H/F)",
-    "Manager Assistance et Expérience Réseaux F/H - Lens"
+    "CONSEILLER SPECIALISE EN CREDIT (F/H) - NIMES",
+    "Chef de projets organisation et transformation F/H",
+    "Directeur-rice Comptabilité - F/H",
+    "Conseiller clientèle commercial CDI F/H - Dijon"
    ],
    "sample_matching": [
+    {
+     "title": "Acheteur Market Data & Trading Fees (F/H)",
+     "url": "https://recrutement.bpce.fr/job/acheteur-market-data-trading-fees-f-h",
+     "context": "162675 BPCESERV00532 5410601 2411181 1796401101 Q7SFK026203F3VBQB7V8N8MO5 Acheteur Market Data &amp; Trading Fees (F/H) 2026-12-03 2026-12-03 23:00: 1796338800 Logistique & Assistance Acheteur 12ACH20"
+    },
     {
      "title": "Stage - Analyste Investissement (F/H) - OTOKTONE 3i",
      "url": "https://recrutement.bpce.fr/job/stage-analyste-investissement-f-h-otoktone-3i",
@@ -1046,21 +1102,16 @@
      "title": "Chef de projet Data - F/H",
      "url": "https://recrutement.bpce.fr/job/chef-de-projet-data-f-h",
      "context": "162598 Chef de projet Data - F/H DTE01 BPCE SA CDI /job/chef-de-projet-data-f-h Découvrir _self Paris 75013 Paris 48.833045 2.373092"
-    },
-    {
-     "title": "4611 - ANALYSTE RISQUES ALM",
-     "url": "https://recrutement.bpce.fr/job/4611-analyste-risques-alm",
-     "context": "162584 4611 - ANALYSTE RISQUES ALM LIX18 BPCE SA CDI /job/4611-analyste-risques-alm Découvrir _self Paris 75013 Paris 48.833045 2.373092"
     }
    ],
    "json": [
     "[json-sans-lien] https://recrutement.bpce.fr/app/wp-json/bpce/v1/global/?lang=fr — clés : title, link, submenu — exemple : {\"title\": \"Nous connaître\", \"link\": [], \"submenu\": [{\"title\": \"Découvrir BPCE\", \"link\": [], \"submenu\": [{\"title\": \"Qui sommes-nous ?\", \"link\": {\"url\": \"/le-groupe/decouvrir-bpce/qui-sommes-nous/\", \"title\": \"Qui sommes-nous ?\", \"target\": \"_self\", \"internal\": true}, \"submenu\": []}, {\"title\": \"Rejoindre le Groupe BPCE, c’est s’engager dans une carrière qui a du sens !\", \"link\": {\"url\": \"/le-groupe/decouvrir-bpce/ce-qui-nous-rassemble/\", \"title\": \"Rejoindre le Groupe BPCE, c’est s’engager dans une c",
     "[json-sans-lien] https://recrutement.bpce.fr/app/wp-json/bpce/v1/elevator/choices/?lang=fr — clés : id, titre, next — exemple : {\"id\": 1, \"titre\": \"La mixité  \", \"next\": 25}",
     "[json-sans-lien] https://recrutement.bpce.fr/app/wp-json/bpce/v1/jobs/popin/alert/?lang=fr — clés : title, id, choices — exemple : {\"title\": \"Famille de métier\", \"id\": \"tax_sector\", \"choices\": [{\"label\": \"--Veuillez sélectionner--\", \"value\": \"veuillez-selectionner\"}, {\"label\": \"Assurance\", \"value\": \"assurance\"}, {\"label\": \"Commercial\", \"value\": \"commercial\"}, {\"label\": \"Digital\", \"value\": \"digital\"}, {\"label\": \"Direction\", \"value\": \"direction\"}, {\"label\": \"Finance & Strategie\", \"value\": \"finance-strategie\"}, {\"label\": \"Finance de Marché\", \"value\": \"finance-de-marche\"}, {\"label\": \"Gestion des Operations et Support clientele\"",
-    "[json-sans-lien] https://recrutement.bpce.fr/app/wp-json/bpce/v1/pages/?lang=fr&_uid=page-270-5d6733c27c958 — clés : title, id, choices — exemple : {\"title\": \"Channel\", \"id\": \"tax_channel\", \"choices\": [{\"label\": \"CHANNELNATIXIS\", \"value\": \"channelnatixis\"}, {\"label\": \"Le CFA du Campus BPCE \", \"value\": \"p6bfk026203f3vbqb7v8n8mis\"}, {\"label\": \"Site BPCE\", \"value\": \"q7sfk026203f3vbqb7v8n8mo5\"}]}",
-    "[json-offres] 9 offres dans https://recrutement.bpce.fr/app/wp-json/bpce/v1/search/jobs (ex. « Inside Sales Representative – Industrial Equipment » → https://recrutement.bpce.fr/job/inside-sales-representative-industrial-equipment, publiée 2026-11-10)",
-    "[json-offres] 9 offres dans https://recrutement.bpce.fr/app/wp-json/bpce/v1/search/jobs (ex. « Inside Sales Representative – Industrial Equipment » → https://recrutement.bpce.fr/job/inside-sales-representative-industrial-equipment, publiée 2026-11-10)",
-    "[json-offres] 1523 offres dans https://recrutement.bpce.fr/app/wp-json/bpce/v1/search/jobs (ex. « Inside Sales Representative – Industrial Equipment » → https://recrutement.bpce.fr/job/inside-sales-representative-industrial-equipment, publiée ?)",
+    "[json-sans-lien] https://recrutement.bpce.fr/app/wp-json/bpce/v1/pages/?lang=fr&_uid=page-270-75bb1eb726bef — clés : title, id, choices — exemple : {\"title\": \"Channel\", \"id\": \"tax_channel\", \"choices\": [{\"label\": \"CHANNELNATIXIS\", \"value\": \"channelnatixis\"}, {\"label\": \"Le CFA du Campus BPCE \", \"value\": \"p6bfk026203f3vbqb7v8n8mis\"}, {\"label\": \"Site BPCE\", \"value\": \"q7sfk026203f3vbqb7v8n8mo5\"}]}",
+    "[json-offres] 9 offres dans https://recrutement.bpce.fr/app/wp-json/bpce/v1/search/jobs (ex. « Acheteur Market Data & Trading Fees (F/H) » → https://recrutement.bpce.fr/job/acheteur-market-data-trading-fees-f-h, publiée 2026-12-03)",
+    "[json-offres] 9 offres dans https://recrutement.bpce.fr/app/wp-json/bpce/v1/search/jobs (ex. « Acheteur Market Data & Trading Fees (F/H) » → https://recrutement.bpce.fr/job/acheteur-market-data-trading-fees-f-h, publiée 2026-12-03)",
+    "[json-offres] 1528 offres dans https://recrutement.bpce.fr/app/wp-json/bpce/v1/search/jobs (ex. « Acheteur Market Data & Trading Fees (F/H) » → https://recrutement.bpce.fr/job/acheteur-market-data-trading-fees-f-h, publiée ?)",
     "[json-sans-lien] https://recrutement.bpce.fr/app/wp-json/bpce/v1/global/?lang=fr — clés : title, link, submenu — exemple : {\"title\": \"Nous connaître\", \"link\": [], \"submenu\": [{\"title\": \"Découvrir BPCE\", \"link\": [], \"submenu\": [{\"title\": \"Qui sommes-nous ?\", \"link\": {\"url\": \"/le-groupe/decouvrir-bpce/qui-sommes-nous/\", \"title\": \"Qui sommes-nous ?\", \"target\": \"_self\", \"internal\": true}, \"submenu\": []}, {\"title\": \"Rejoindre le Groupe BPCE, c’est s’engager dans une carrière qui a du sens !\", \"link\": {\"url\": \"/le-groupe/decouvrir-bpce/ce-qui-nous-rassemble/\", \"title\": \"Rejoindre le Groupe BPCE, c’est s’engager dans une c",
     "[json-sans-lien] https://recrutement.bpce.fr/app/wp-json/bpce/v1/elevator/choices/?lang=fr — clés : id, titre, next — exemple : {\"id\": 1, \"titre\": \"La mixité  \", \"next\": 25}",
     "[json-sans-lien] https://recrutement.bpce.fr/app/wp-json/bpce/v1/jobs/popin/alert/?lang=fr — clés : title, id, choices — exemple : {\"title\": \"Famille de métier\", \"id\": \"tax_sector\", \"choices\": [{\"label\": \"--Veuillez sélectionner--\", \"value\": \"veuillez-selectionner\"}, {\"label\": \"Assurance\", \"value\": \"assurance\"}, {\"label\": \"Commercial\", \"value\": \"commercial\"}, {\"label\": \"Digital\", \"value\": \"digital\"}, {\"label\": \"Direction\", \"value\": \"direction\"}, {\"label\": \"Finance & Strategie\", \"value\": \"finance-strategie\"}, {\"label\": \"Finance de Marché\", \"value\": \"finance-de-marche\"}, {\"label\": \"Gestion des Operations et Support clientele\""
@@ -1333,13 +1384,13 @@
    "sample_matching": [
     {
      "title": "Data Scientist",
-     "url": "https://orange.jobs/fr/fr/job/ICM-588283/Data-Scientist",
-     "context": "Data Scientist Disponible dans 2 endroits Disponible dans 2 endroits Catégorie: Autre undefined: 588283 undefined: CDI undefined: Temps complet undefined: Orange Business We are recruiting a Data Scie"
+     "url": "https://orange.jobs/fr/fr/job/ERC-605541-20136094/Data-Scientist",
+     "context": "Data Scientist undefined: Warszawa Lieu: WARSZAWA, POLAND Catégorie: Finance undefined: 605541-20136094 undefined: CDI undefined: Temps complet undefined: Orange Polska SA Szukamy doświadczonego Data "
     },
     {
-     "title": "Data Engineer",
-     "url": "https://orange.jobs/fr/fr/job/TOB-6575786/Data-Engineer",
-     "context": "Data Engineer Associé à 3 catégories Associé à 3 catégories Lieu: OSLO,NORWAY undefined: 6575786 undefined: Autre undefined: Temps complet undefined: Orange Business undefined: Monthly Join our team a"
+     "title": "Data Scientist",
+     "url": "https://orange.jobs/fr/fr/job/ICM-588283/Data-Scientist",
+     "context": "Data Scientist Disponible dans 2 endroits Disponible dans 2 endroits Catégorie: Autre undefined: 588283 undefined: CDI undefined: Temps complet undefined: Orange Business We are recruiting a Data Scie"
     },
     {
      "title": "Data Analyst",
@@ -1347,9 +1398,9 @@
      "context": "Data Analyst Associé à 2 catégories Associé à 2 catégories undefined: Chisinau Lieu: MOLDOVA undefined: 569820-20136094 undefined: CDI undefined: Temps complet undefined: Orange Moldova SA Join us as "
     },
     {
-     "title": "Data Scientist",
-     "url": "https://orange.jobs/fr/fr/job/ERC-605541-20136094/Data-Scientist",
-     "context": "Data Scientist undefined: Warszawa Lieu: WARSZAWA, POLAND Catégorie: Finance undefined: 605541-20136094 undefined: CDI undefined: Temps complet undefined: Orange Polska SA Szukamy doświadczonego Data "
+     "title": "Data Engineer",
+     "url": "https://orange.jobs/fr/fr/job/TOB-6575786/Data-Engineer",
+     "context": "Data Engineer Associé à 3 catégories Associé à 3 catégories Lieu: OSLO,NORWAY undefined: 6575786 undefined: Autre undefined: Temps complet undefined: Orange Business undefined: Monthly Join our team a"
     },
     {
      "title": "PO Data IA",
@@ -1367,9 +1418,9 @@
      "context": "Expert Data F/H Lieu: BORDEAUX,FRANCE Catégorie: Autre undefined: 2026-1760 undefined: CDI undefined: Temps complet undefined: Orange Business undefined: Salaire selon le profil Orange Business est un"
     },
     {
-     "title": "Data Project Manager",
-     "url": "https://orange.jobs/fr/fr/job/ICM-589336/Data-Project-Manager",
-     "context": "Data Project Manager Disponible dans 2 endroits Disponible dans 2 endroits Catégorie: Project Management undefined: 589336 undefined: CDI undefined: Temps complet undefined: Orange Business We are see"
+     "title": "Senior Data Manager",
+     "url": "https://orange.jobs/fr/fr/job/ICM-589659/Senior-Data-Manager",
+     "context": "Senior Data Manager Disponible dans 2 endroits Disponible dans 2 endroits Catégorie: Autre undefined: 589659 undefined: CDI undefined: Temps complet undefined: Orange Business We are looking for a Sen"
     },
     {
      "title": "Business Analyst",
@@ -1377,9 +1428,9 @@
      "context": "Business Analyst Disponible dans 2 endroits Disponible dans 2 endroits Catégorie: IT & Ingénierie undefined: 588315 undefined: CDI undefined: Temps complet undefined: Orange Business Nous recherchons "
     },
     {
-     "title": "Margin Analyst",
-     "url": "https://orange.jobs/fr/fr/job/ICM-589788/Margin-Analyst",
-     "context": "Margin Analyst Disponible dans 2 endroits Disponible dans 2 endroits Catégorie: Réseau undefined: 589788 undefined: CDI undefined: Temps complet undefined: Orange Business We are recruiting a Margin A"
+     "title": "SOC Analyst",
+     "url": "https://orange.jobs/fr/fr/job/ICM-588846/SOC-Analyst",
+     "context": "SOC Analyst Disponible dans 2 endroits Disponible dans 2 endroits Catégorie: IT & Ingénierie undefined: 588846 undefined: CDI undefined: Temps complet undefined: Orange Business Exciting opportunity f"
     }
    ],
    "json": [
@@ -1405,8 +1456,8 @@
     "6-MONTH INTERNSHIP - Starting January 2027 – HR Data & AI – Master's ½ - €1700/month",
     "CDD 12 mois Bioinformatician, Spatial & Single-Cell Multi-omics",
     "6-MONTH INTERNSHIP - Starting January 2027 – Talent Acquisition – Master's ½ - €1700/month",
-    "EPM Platform Lead – COMPASS & Planning Analytics @ L'Oréal Global Finance",
     "Senior LCA Methodology Engineer – Ingredients & Bioresources",
+    "EPM Platform Lead – COMPASS & Planning Analytics @ L'Oréal Global Finance",
     "CDD 12 MOIS - Proxy Product Owner Bioinformatique - Transformation Digitale Recherche Avancée"
    ],
    "sample_matching": [
@@ -1467,27 +1518,22 @@
    ]
   },
   "UBS": {
-   "links_found": 16,
-   "keyword_matches": 2,
+   "links_found": 10,
+   "keyword_matches": 1,
    "errors": [],
    "sample_all": [
+    "Client Associate",
+    "Firmenkundenberater/in - Oberwallis",
+    "Group Treasury – Liquidity & Funding Management & Forecasting Analyst",
     "Intern",
     "Product Manager – X-Asset Financing Platform",
     "Registered Client Associate",
     "Transaction Monitoring Models - Internship",
-    "Group Treasury – Capital and Funding Forecasting Specialist",
-    "Group Treasury – Capital and Funding Forecasting Specialist",
-    "Group Treasury - L&F Management and Forecasting Specialist",
-    "Securities Specialist",
-    "Group Treasury – ICAAP & Capital Management Senior Specialist",
-    "Internship in AM Sales Insights & Technology (Data Scientist)"
+    "IB Marketing - Operations Manager",
+    "Lawyer - Litigation Fact Finding Unit",
+    "Legal Supporter - Fact Finding Unit"
    ],
    "sample_matching": [
-    {
-     "title": "Internship in AM Sales Insights & Technology (Data Scientist)",
-     "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=354994",
-     "context": ""
-    },
     {
      "title": "Group Treasury – Liquidity & Funding Management & Forecasting Analyst",
      "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=350665",
@@ -1677,8 +1723,8 @@
    ],
    "json": [
     "[json-sans-lien] https://sidebar.bugherd.com/sidebar/resources?apikey=6d6ra2droxxmeejg0qjrhq — clés : id, project_id, name, task_count, created_at, updated_at, archived_at, deleted_at, inactive_count, active_count, active — exemple : {\"id\": 1052969, \"project_id\": 412844, \"name\": \"Back-End\", \"task_count\": 6, \"created_at\": \"2025-02-03T14:49:18.085Z\", \"updated_at\": \"2025-02-10T15:06:30.586Z\", \"archived_at\": null, \"deleted_at\": null, \"inactive_count\": 0, \"active_count\": 6, \"active\": true}",
-    "[json-offres] 15 offres dans https://careers.ing.com/en/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=15&TotalContentResults=58&Di (ex. « Data Analyst (Data Modelling) » → https://careers.ing.com/en/job/makati-city/data-analyst-data-modelling/3121/46281037632, publiée ?)",
     "[json-sans-lien] https://sidebar.bugherd.com/sidebar/resources?apikey=6d6ra2droxxmeejg0qjrhq — clés : id, project_id, name, task_count, created_at, updated_at, archived_at, deleted_at, inactive_count, active_count, active — exemple : {\"id\": 1052969, \"project_id\": 412844, \"name\": \"Back-End\", \"task_count\": 6, \"created_at\": \"2025-02-03T14:49:18.085Z\", \"updated_at\": \"2025-02-10T15:06:30.586Z\", \"archived_at\": null, \"deleted_at\": null, \"inactive_count\": 0, \"active_count\": 6, \"active\": true}",
+    "[json-offres] 15 offres dans https://careers.ing.com/en/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=15&TotalContentResults=21&Di (ex. « Business Analyst » → https://careers.ing.com/en/job/istanbul/business-analyst/3121/35307051968, publiée ?)",
     "[json-sans-lien] https://sidebar.bugherd.com/sidebar/resources?apikey=6d6ra2droxxmeejg0qjrhq — clés : id, project_id, name, task_count, created_at, updated_at, archived_at, deleted_at, inactive_count, active_count, active — exemple : {\"id\": 1052969, \"project_id\": 412844, \"name\": \"Back-End\", \"task_count\": 6, \"created_at\": \"2025-02-03T14:49:18.085Z\", \"updated_at\": \"2025-02-10T15:06:30.586Z\", \"archived_at\": null, \"deleted_at\": null, \"inactive_count\": 0, \"active_count\": 6, \"active\": true}",
     "[json-sans-lien] https://sidebar.bugherd.com/sidebar/resources?apikey=6d6ra2droxxmeejg0qjrhq — clés : id, project_id, name, task_count, created_at, updated_at, archived_at, deleted_at, inactive_count, active_count, active — exemple : {\"id\": 1052969, \"project_id\": 412844, \"name\": \"Back-End\", \"task_count\": 6, \"created_at\": \"2025-02-03T14:49:18.085Z\", \"updated_at\": \"2025-02-10T15:06:30.586Z\", \"archived_at\": null, \"deleted_at\": null, \"inactive_count\": 0, \"active_count\": 6, \"active\": true}",
     "[json-sans-lien] https://sidebar.bugherd.com/sidebar/resources?apikey=6d6ra2droxxmeejg0qjrhq — clés : id, project_id, name, task_count, created_at, updated_at, archived_at, deleted_at, inactive_count, active_count, active — exemple : {\"id\": 1052969, \"project_id\": 412844, \"name\": \"Back-End\", \"task_count\": 6, \"created_at\": \"2025-02-03T14:49:18.085Z\", \"updated_at\": \"2025-02-10T15:06:30.586Z\", \"archived_at\": null, \"deleted_at\": null, \"inactive_count\": 0, \"active_count\": 6, \"active\": true}",
