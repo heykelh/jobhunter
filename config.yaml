@@ -183,6 +183,8 @@ companies:
     link_pattern: /annonce/\d+
 
   - name: RATP
+    enabled: false              # ratp.fr affiche une page anti-robot (« Un instant… ») au robot GitHub (diagnose du 04/12/2026) ;
+                                #  les offres RATP sont lues sur HelloWork (page « Sites d'emploi »)
     source: html                # site ratp.fr/carrieres (Drupal, chargé en JavaScript) : offres dont l'intitulé contient un mot-clé
     render: true                # l'ancienne adresse /recrutement/offres ne listait plus rien (19/11/2026)
     scroll: 3

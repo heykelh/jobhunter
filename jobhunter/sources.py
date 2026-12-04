@@ -1378,6 +1378,29 @@ def collect_sequence(comp: dict, fetcher: Fetcher, state: dict) -> tuple[list[Li
     return out, errors
 
 
+# Les pages des sites contiennent souvent leurs propres clés d'API (cartes Mapbox, Google…).
+# On ne les garde jamais : GitHub refuserait le commit (« push protection ») et elles n'ont rien à faire dans le dépôt.
+SECRET_RE = re.compile(
+    r"\b(?:pk|sk|tk)\.eyJ[A-Za-z0-9_\-]+\.[A-Za-z0-9_\-]+"           # Mapbox
+    r"|AIza[0-9A-Za-z_\-]{30,}"                                       # Google
+    r"|\b(?:ghp|gho|github_pat|xox[abprs])_[A-Za-z0-9_]{20,}"          # GitHub, Slack
+    r"|\beyJ[A-Za-z0-9_\-]{10,}\.[A-Za-z0-9_\-]{10,}\.[A-Za-z0-9_\-]{10,}"  # jetons JWT
+    r"|(?i:(?:api[_\-]?key|apikey|access[_\-]?token|secret|password|client[_\-]?secret|auth[_\-]?token)"
+    r"[\"'\s:=]+)[A-Za-z0-9_\-\.]{12,}"
+)
+
+
+def _redact(text: str) -> str:
+    return SECRET_RE.sub("[clé retirée]", text or "")
+
+
+def _clean_dump(html: str) -> str:
+    """Page allégée pour le diagnostic : sans scripts ni styles (seuls les liens et le texte servent), clés masquées."""
+    html = re.sub(r"(?is)<script\b(?![^>]*application/ld\+json)[^>]*>.*?</script>", "<script>…</script>", html)
+    html = re.sub(r"(?is)<style\b[^>]*>.*?</style>", "", html)
+    return _redact(html)
+
+
 def _dump(fetcher, name: str, url: str, html: str):
     """--diagnose : garde la page reçue (sans offre trouvée) dans docs/data/diag/ pour l'analyser."""
     try:
@@ -1385,8 +1408,8 @@ def _dump(fetcher, name: str, url: str, html: str):
         d = Path(fetcher.dump_dir)
         d.mkdir(parents=True, exist_ok=True)
         slug = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
-        calls = "\n".join(fetcher.json_calls[:60])
-        (d / f"{slug}.html").write_text(f"<!-- {url}\n{calls}\n-->\n" + (html or "")[:600_000], encoding="utf-8")
+        calls = "\n".join(_redact(c) for c in fetcher.json_calls[:60])
+        (d / f"{slug}.html").write_text(f"<!-- {_redact(url)}\n{calls}\n-->\n" + _clean_dump(html or "")[:300_000], encoding="utf-8")
     except Exception:
         pass
 

@@ -619,3 +619,10 @@ def test_wttj_company_mode_and_workable():
     wk, _ = src.collect({"name": "Eurostar", "source": "workable", "board": "eurostar"}, f, ["data"],
                         lambda t: "analyst" in t.lower())
     assert [l.url for l in wk] == ["https://apply.workable.com/eurostar/j/AB12/"] and "permanent" in wk[0].context
+
+
+def test_diag_dump_never_keeps_keys():
+    from jobhunter.sources import _clean_dump
+    out = _clean_dump('<script>L.mapbox.accessToken="pk.eyJ1IjoieCIsImEiOiJ5In0.abcdefghijklmnop12";</script>'
+                      '<a href="/job/1">Data</a> <i data-k="AIzaSyD-1234567890abcdefghijklmnopqrstu"></i> "apiKey":"abcdef1234567890xyz"')
+    assert "pk.eyJ" not in out and "AIza" not in out and "abcdef1234567890xyz" not in out and 'href="/job/1"' in out
