@@ -887,7 +887,10 @@ def collect_wttj(comp: dict, fetcher: Fetcher, keywords: list[str], keyword_hit=
                "Origin": WTTJ, "Content-Type": "application/json", "Accept": "application/json"}
     indexes = [comp.get("index", "wttj_jobs_production_fr"), "wttj_jobs_production_en"]
     from urllib.parse import urlencode
-    for q in comp.get("search_terms") or keywords:
+    from .filters import norm
+    # Mode « entreprise » : on cherche le nom de l'entreprise et on ne garde que ses offres
+    orgs = [norm(n) for n in comp.get("org_names") or []]
+    for q in (comp.get("org_names") if orgs else None) or comp.get("search_terms") or keywords:
         for page in range(int(comp.get("pages", 2))):
             params = urlencode({"query": q, "hitsPerPage": 100, "page": page, "distinct": "false",
                                 "numericFilters": f"published_at_timestamp>{since}"})
@@ -911,6 +914,8 @@ def collect_wttj(comp: dict, fetcher: Fetcher, keywords: list[str], keyword_hit=
                 org = h.get("organization") or {}
                 if not title or not h.get("slug") or not org.get("slug") or (keyword_hit and not keyword_hit(title)):
                     continue
+                if orgs and not any(o in norm(org.get("name") or "") or o.replace(" ", "-") in org["slug"] for o in orgs):
+                    continue                                   # offre d'une autre entreprise
                 offices = h.get("offices") or []
                 where = "; ".join(squash(" ".join(filter(None, [o.get("city"), o.get("state"), o.get("country")])))
                                   for o in offices if isinstance(o, dict))
@@ -1058,7 +1063,20 @@ def collect_amazon(comp, fetcher, keywords, keyword_hit=None):
     return list(out.values())
 
 
-API_BOARDS = {"greenhouse": collect_greenhouse, "lever": collect_lever, "ashby": collect_ashby}
+def collect_workable(comp, fetcher, keyword_hit=None):
+    """apply.workable.com/api/v1/widget/accounts/<compte>?details=true"""
+    out = {}
+    js = _get_json(fetcher, f"https://apply.workable.com/api/v1/widget/accounts/{comp['board']}", {"details": "true"})
+    for j in js.get("jobs") or []:
+        locs = [", ".join(filter(None, [l.get("city"), l.get("region"), l.get("country")])) for l in j.get("locations") or []]
+        where = " ; ".join(filter(None, locs + [", ".join(filter(None, [j.get("city"), j.get("state"), j.get("country")]))]))
+        _api_listing(comp, out, j.get("url") or j.get("shortlink"), j.get("title"), where, j.get("employment_type"),
+                     parse_date(j.get("published_on") or j.get("created_at")), _html_to_text(j.get("description")),
+                     comp.get("employer"), keyword_hit)
+    return list(out.values())
+
+
+API_BOARDS = {"greenhouse": collect_greenhouse, "lever": collect_lever, "ashby": collect_ashby, "workable": collect_workable}
 
 
 # ------------------------------------------------------------- SEEK (Nouvelle-Zélande / Australie)
@@ -1378,7 +1396,7 @@ def collect(comp: dict, fetcher: Fetcher, keywords: list[str], keyword_hit,
     """Renvoie (offres trouvées, erreurs par URL)."""
     src = comp.get("source", "html")
     if src in ("workday", "sequence", "reed", "smartrecruiters", "francetravail", "seek", "wttj",
-               "greenhouse", "lever", "ashby", "amazon"):
+               "greenhouse", "lever", "ashby", "amazon", "workable"):
         fetcher.diag = []
         if src == "smartrecruiters":
             return collect_smartrecruiters(comp, fetcher, keyword_hit)

@@ -85,11 +85,6 @@ companies:
     company_id: Magellan
     countries: [fr]
 
-  - name: ALTEN
-    source: smartrecruiters
-    company_id: ALTEN
-    countries: [fr]
-
   - name: Meritis
     source: smartrecruiters
     company_id: Meritis

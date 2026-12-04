@@ -54,6 +54,29 @@ companies:
     pages: [1, 2]
     link_pattern: /fr-fr/emplois/\d+\.html
 
+  - name: HelloWork (ferroviaire et ingénierie)
+    source: html                # annonces HelloWork des entreprises proches de la SNCF (Keolis, Transdev, Systra, Egis…)
+    aggregator: true            #  en Île-de-France ; mots-clés vérifiés sur l'intitulé
+    urls:
+      - https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Keolis&l=%C3%8Ele-de-France&c=CDI&c=CDD&p={page}
+      - https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Transdev&l=%C3%8Ele-de-France&c=CDI&c=CDD&p={page}
+      - https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Systra&l=%C3%8Ele-de-France&c=CDI&c=CDD&p={page}
+      - https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Egis&l=%C3%8Ele-de-France&c=CDI&c=CDD&p={page}
+      - https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Setec&l=%C3%8Ele-de-France&c=CDI&c=CDD&p={page}
+      - https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Getlink&l=%C3%8Ele-de-France&c=CDI&c=CDD&p={page}
+      - https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Geodis&l=%C3%8Ele-de-France&c=CDI&c=CDD&p={page}
+      - https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Segula&l=%C3%8Ele-de-France&c=CDI&c=CDD&p={page}
+      - https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Akkodis&l=%C3%8Ele-de-France&c=CDI&c=CDD&p={page}
+      - https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Expleo&l=%C3%8Ele-de-France&c=CDI&c=CDD&p={page}
+      - https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Hexafret&l=%C3%8Ele-de-France&c=CDI&c=CDD&p={page}
+      - https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Eurostar&l=%C3%8Ele-de-France&c=CDI&c=CDD&p={page}
+      - https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Hitachi+Rail&l=%C3%8Ele-de-France&c=CDI&c=CDD&p={page}
+      - https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Siemens+Mobility&l=%C3%8Ele-de-France&c=CDI&c=CDD&p={page}
+      - https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Soci%C3%A9t%C3%A9+des+grands+projets&l=%C3%8Ele-de-France&c=CDI&c=CDD&p={page}
+      - https://www.hellowork.com/fr-fr/emploi/recherche.html?k=%C3%8Ele-de-France+Mobilit%C3%A9s&l=%C3%8Ele-de-France&c=CDI&c=CDD&p={page}
+    pages: [1]
+    link_pattern: /fr-fr/emplois/\d+\.html
+
   - name: HelloWork (Transavia, RATP, ADP)
     source: html                # toutes les annonces de ces employeurs sur HelloWork (Transavia France n'a pas de site
     aggregator: true            #  carrière public : ses offres passent par les sites d'emploi) ; mots-clés vérifiés sur l'intitulé

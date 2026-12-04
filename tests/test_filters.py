@@ -591,3 +591,31 @@ def test_us_api_boards():
     assert c.evaluate(ab[0].title, ab[0].context, ab[0].detail.text).contract == "CDI"
     assert am[0].url == "https://www.amazon.jobs/en/jobs/123/bie" and c.evaluate(am[0].title, am[0].context, "").country == "France"
     assert not c.evaluate(lv[0].title, lv[0].context, "").ok        # stage écarté
+
+
+def test_wttj_company_mode_and_workable():
+    import jobhunter.sources as src
+    src._wttj_env.clear()
+    queries = []
+    def get(url, timeout=0, headers=None, params=None):
+        if url.endswith("/api/env"):
+            return _R(text='window.env = {"ALGOLIA_APPLICATION_ID":"CSEKHVMS53","ALGOLIA_API_KEY_CLIENT":"abc"};')
+        assert "apply.workable.com/api/v1/widget/accounts/eurostar" in url and params["details"] == "true"
+        return _R({"jobs": [{"title": "Revenue Management Analyst", "url": "https://apply.workable.com/eurostar/j/AB12/",
+                             "employment_type": "Full-time", "city": "Paris", "country": "France",
+                             "description": "<p>CDI à Paris</p>", "published_on": "2026-12-01"},
+                            {"title": "Data Analyst", "url": "https://apply.workable.com/eurostar/j/CD34/", "city": "London", "country": "United Kingdom"}]})
+    def post(url, json=None, headers=None, timeout=0):
+        queries.append(json["params"])
+        return _R({"nbPages": 1, "hits": [
+            {"name": "Data Analyst F/H", "slug": "data-analyst_saint-denis", "organization": {"slug": "sncf-connect-tech", "name": "SNCF Connect & Tech"},
+             "offices": [{"city": "Saint-Denis", "country": "France"}], "contract_type": "full_time"},
+            {"name": "Data Analyst", "slug": "x", "organization": {"slug": "autre", "name": "Autre boîte"}}]})
+    f = _fetcher(get=get, post=post)
+    ls, errs = src.collect({"name": "SNCF Connect & Tech", "source": "wttj", "org_names": ["SNCF Connect & Tech"]}, f, ["data"],
+                           lambda t: "data" in t.lower())
+    assert not errs and len(ls) == 1 and "sncf-connect-tech" in ls[0].url
+    assert "query=SNCF+Connect" in queries[0]
+    wk, _ = src.collect({"name": "Eurostar", "source": "workable", "board": "eurostar"}, f, ["data"],
+                        lambda t: "analyst" in t.lower())
+    assert [l.url for l in wk] == ["https://apply.workable.com/eurostar/j/AB12/"] and "permanent" in wk[0].context

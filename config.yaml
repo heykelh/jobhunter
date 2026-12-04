@@ -147,6 +147,8 @@ alert_after_failures: 6          # notif "source en panne" après 6 passages rat
 #  source: json      → url d'une API JSON (offres lues directement)
 #  source: workday   → sites Workday : api + public_url (ex. Eiffage)
 #  source: smartrecruiters → API publique SmartRecruiters : company_id + countries (ex. Accor)
+#  source: wttj      → page Welcome to the Jungle d'une entreprise : org_names (ex. Keolis)
+#  source: workable  → site Workable : board (ex. Eurostar)
 #  source: sequence  → fiches à numéro croissant lues une à une (ex. EDF / Enedis)
 #  source: html  → urls de pages de résultats ; {q} = remplacé par chaque mot-clé
 #                  render: true    = ouvrir avec un vrai navigateur (sites en JavaScript)
@@ -168,7 +170,7 @@ companies:
     source: html                # les 20 offres les plus récentes (lues dans le JSON de la page)
     urls:
       - https://emploi.sncf.com/nos-offres?page={page}
-    pages: [0]
+    pages: [0, 1, 2, 3]         # groupe SNCF : Voyageurs, Réseau, Hexafret / Fret SNCF, Connect & Tech…
     link_pattern: /nos-offres/\d{5,}$       # les vraies offres ont un n° à 6 chiffres (les petits = catégories)
     url_template: https://emploi.sncf.com/nos-offres/{id}
 
@@ -237,6 +239,143 @@ companies:
     source: smartrecruiters     # le siège (Issy-les-Moulineaux) publie ses offres sur SmartRecruiters (identifiant accorcorpo) ;
     company_id: accorcorpo      #  la page careers.accor.com, chargée en JavaScript, restait vide pour le robot
     countries: [fr, ch, lu]
+  # ─── Écosystème ferroviaire et mobilités (ajouté le 04/12/2026) ────────
+  # Les entreprises sans site carrière lisible par le robot sont lues sur leur page
+  # Welcome to the Jungle (source: wttj + org_names) : seules LEURS offres sont gardées.
+  - name: SNCF Connect & Tech
+    source: wttj                # filiale numérique de SNCF Voyageurs (Saint-Denis, Nantes, Lille)
+    org_names: ["SNCF Connect & Tech"]
+    published_within_days: 60
+    pages: 2
+
+  - name: RATP Smart Systems
+    source: wttj                # billettique et information voyageurs du groupe RATP
+    org_names: ["RATP Smart Systems"]
+    published_within_days: 60
+    pages: 2
+
+  - name: Keolis
+    source: wttj                # filiale du groupe SNCF, siège à Courbevoie
+    org_names: [Keolis]
+    published_within_days: 60
+    pages: 2
+
+  - name: Geodis
+    source: html                # site Talentsoft injob.geodis.com (groupe SNCF), offres les plus récentes
+    urls:
+      - https://injob.geodis.com/offre-de-emploi/liste-toutes-offres.aspx?page={page}&LCID=1036
+    pages: [1, 2, 3, 4, 5, 6, 7, 8]
+    link_pattern: /offre-de-emploi/emploi-.+_\d+\.aspx
+
+  - name: Eurostar
+    source: workable            # site Workable d'Eurostar (Paris, Londres, Bruxelles)
+    board: eurostar
+
+  - name: Siemens Mobility
+    source: html                # site jobs.siemens.com (Avature) ; Siemens Mobility est à Châtillon
+    render: true
+    wait_ms: 5000
+    urls:
+      - https://jobs.siemens.com/fr_FR/externaljobs/SearchJobs/{q}?listFilterMode=1&jobRecordsPerPage=50
+    search_terms: [data Chatillon, data France, analyst France, analyste]
+    link_pattern: /externaljobs/JobDetail/\d+
+
+  - name: Hitachi Rail
+    source: workday             # Hitachi Rail France : Les Ulis, Vélizy, Brétigny
+    api: https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs
+    public_url: https://hitachi.wd1.myworkdayjobs.com/hitachi
+    countries: [France]
+    search_terms: [data, analyst, analyste, rail]
+    offsets: [0]
+    max_details: 6
+
+  - name: Wabtec / Faiveley
+    source: workday
+    api: https://wabtec.wd1.myworkdayjobs.com/wday/cxs/wabtec/wabtec_careers/jobs
+    public_url: https://wabtec.wd1.myworkdayjobs.com/wabtec_careers
+    countries: [France]
+    search_terms: [data, analyst, analyste]
+    offsets: [0]
+    max_details: 6
+
+  - name: Systra
+    source: wttj                # ingénierie des transports, filiale SNCF/RATP
+    org_names: [SYSTRA]
+    published_within_days: 60
+    pages: 2
+
+  - name: Egis
+    source: smartrecruiters     # ingénierie des transports (Grand Paris Express…)
+    company_id: EgisGroup
+    countries: [fr]
+
+  - name: Setec
+    source: wttj                # ingénierie (Paris)
+    org_names: [setec]
+    published_within_days: 60
+    pages: 2
+
+  - name: Société des grands projets
+    source: wttj                # maître d'ouvrage du Grand Paris Express (Saint-Denis)
+    org_names: ["Société des grands projets", "Societe des grands projets"]
+    published_within_days: 60
+    pages: 2
+
+  - name: Île-de-France Mobilités
+    source: wttj                # autorité organisatrice des transports franciliens
+    org_names: ["Île-de-France Mobilités", "Ile-de-France Mobilites"]
+    published_within_days: 60
+    pages: 2
+
+  - name: Transdev
+    source: wttj                # siège à Issy-les-Moulineaux
+    org_names: [Transdev]
+    published_within_days: 60
+    pages: 2
+
+  - name: Getlink
+    source: html                # site jobs.getlinkgroup.com (Eurotunnel, Europorte) : offres dont l'intitulé contient un mot-clé
+    render: true
+    wait_ms: 5000
+    urls:
+      - https://jobs.getlinkgroup.com/l/fr/
+
+  # ─── Conseil et ingénierie (ESN) ──────────────────────────────────
+  - name: Sopra Steria
+    source: smartrecruiters     # dont Sopra Steria Next et la practice Transport (SNCF, RATP, Keolis…)
+    company_id: SopraSteria1
+    countries: [fr]
+
+  - name: Capgemini (dont Engineering)
+    source: html                # site careers.capgemini.com (SuccessFactors), recherche en France
+    urls:
+      - https://careers.capgemini.com/search/?q={q}&locationsearch=France&startrow={offset}
+    offsets: [0, 25]
+    link_pattern: careers\.capgemini\.com/job/[^/]+/\d+
+
+  - name: Akkodis
+    source: wttj                # ESN ingénierie (groupe Adecco)
+    org_names: [Akkodis]
+    published_within_days: 60
+    pages: 2
+
+  - name: ALTEN
+    source: smartrecruiters     # (était dans la page Workday · SmartRecruiters)
+    company_id: ALTEN
+    countries: [fr]
+
+  - name: Expleo
+    source: wttj                # ingénierie et conseil (Montigny-le-Bretonneux)
+    org_names: [Expleo]
+    published_within_days: 60
+    pages: 2
+
+  - name: Segula
+    source: wttj                # ingénierie (ferroviaire, automobile…)
+    org_names: ["SEGULA Technologies", Segula]
+    published_within_days: 60
+    pages: 2
+
   # ─── Banque et assurance ─────────────────────────────────────────
   - name: Société Générale
     source: html                # offres lues dans le JSON de leur moteur de recherche
