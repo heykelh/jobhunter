@@ -1,66 +1,58 @@
 {
- "at": "2026-10-29T08:59:08+00:00",
+ "at": "2026-12-04T16:24:28+00:00",
  "companies": {
   "Air France": {
-   "links_found": 23,
-   "keyword_matches": 3,
+   "links_found": 20,
+   "keyword_matches": 2,
    "errors": [],
    "sample_all": [
-    "Chargé d'approvisionnement - Gestionnaire de commandes F/H",
-    "Product Owner Portail et Catalogue de Services F/H",
-    "Cheffe/chef de projet Sécurité des réseaux industriels et objets connectés F/H",
-    "Responsable performance & formalités douanières carburants F/H",
-    "Data Analyst Commercial - Digital Product F/H",
-    "Infirmière du Travail à temps plein F/H",
-    "Technicienne/Technicien Planning Structure Maintenance Avion H/F",
-    "Mécanicienne/Mécanicien cabine F/H",
+    "Coordinateur d'Équipes de Pratique Data, Recherche Opérationnelle & IA F/H",
+    "Ingénieur(e) DevOps Middleware F/H",
+    "Chargée/Chargé de projets transverses - Sécurité des Vols F/H",
+    "Peintre aéronautique F/H",
+    "Product Owner Automatisation & Robotique – Finance et Achats F/H",
+    "Gestionnaire de commandes de réparations F/H",
+    "Technicien Métrologue F/H",
+    "Analyste de vols - Revenue Management F/H",
     "Technicienne/Technicien avion F/H",
-    "HOP! Ingénieur Projets et Data Sécurité des Vols – Roissy Charles De Gaulle (95) F/H"
+    "RESPONSABLE COMPTABLE IMMOBILISATIONS AERONAUTIQUES F/H"
    ],
    "sample_matching": [
     {
-     "title": "Data Analyst Commercial - Digital Product F/H",
-     "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=23302&idOrigine=502&offerReference=2025-23302",
-     "context": "Digital/e-Marketing CDI 45 rue de Paris 95747 ROISSY CHARLES DE GAULLE CEDEX Métier : Digital/e-Marketing Type de contrat : CDI Description du poste : Les analystes Performance Insights & Analytics so"
-    },
-    {
-     "title": "HOP! Ingénieur Projets et Data Sécurité des Vols – Roissy Charles De Gaulle (95) F/H",
-     "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=25715&idOrigine=502&offerReference=2026-25715",
-     "context": "Maîtrise des risques/Sécurité des vols et Sûreté CDI HOP! Site de CDG (95) Métier : Maîtrise des risques/Sécurité des vols et Sûreté Type de contrat : CDI Description du poste : 1. Elaborer des tablea"
+     "title": "Coordinateur d'Équipes de Pratique Data, Recherche Opérationnelle & IA F/H",
+     "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=25600&idOrigine=502&offerReference=2026-25600",
+     "context": "Systèmes d'informations/Infrastructures & Production informatique CDI 45 rue de Paris 95747 ROISSY CHARLES DE GAULLE CEDEX Métier : Systèmes d'informations/Infrastructures & Production informatique Ty"
     },
     {
      "title": "Analyste de vols - Revenue Management F/H",
-     "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=25588&idOrigine=502&offerReference=2026-25588",
+     "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=24143&idOrigine=502&offerReference=2026-24143",
      "context": "Stratégie et développement/Revenue/Yield management CDI 45 rue de Paris 95747 ROISSY CHARLES DE GAULLE CEDEX Métier : Stratégie et développement/Revenue/Yield management Type de contrat : CDI Descript"
     }
    ],
    "json": []
   },
   "SNCF": {
-   "links_found": 221,
-   "keyword_matches": 1,
+   "links_found": 197,
+   "keyword_matches": 0,
    "errors": [],
    "sample_all": [
-    "Aiguilleur du rail (F/H) - CDI - NANTES",
-    "Electricien basse tension (F/H) - CDI - Saint-Jean-de-Maurienne",
-    "Technicien supérieur en électricité basse tension (F/H) - CDI - Chambery",
-    "Opérateur de maintenance spécialité confort",
-    "Opérateur de maintenance spécialité climatisation",
-    "Expert ou experte technique acquisition Télésurveillance",
-    "Manager Adjoint Maintenance Matériel Roulant (H/F) Intercités, Ivry Massena ou Villeneuve Saint Georges",
-    "Architecte Logiciel OGTR - F/H",
-    "Gestionnaire de Moyen - Agent ou Agente du service commercial train - Saint-Denis",
-    "Superviseur du réseau électrique ferroviaire (F/H) - CDI - CHAMBERY"
+    "Aiguilleur du rail (F/H) - CDI - MULHOUSE",
+    "Technicien des installations télécoms (F/H) - CDI - IDF",
+    "Monteur de câbles aériens (F/H) - CDI - NANTES",
+    "Référent Entretien, Exploitation, Maintenance des installations techniques des bâtiments",
+    "Monteur de câbles aériens (F/H) - CDI - ANGERS",
+    "Technicien supérieur de la voie ferrée (F/H) - CDI - NANTES",
+    "Monteur de câbles aériens (F/H) - CDI - LE MANS",
+    "Technicien de la voie ferrée (F/H) - CDI - ANGERS",
+    "Conducteur ou Conductrice de Travaux Energie - Noisy-le-Sec",
+    "Conducteur ou Conductrice de Travaux Energie - Paris"
    ],
-   "sample_matching": [
-    {
-     "title": "Architecte IA & DATA F/H",
-     "url": "https://emploi.sncf.com/nos-offres/884661",
-     "context": "884661 SNCF RESEAU Saint-Denis, Seine Saint-Denis (93) Architecte et Urbaniste des SI 187 CDI 189 NON_CONCERNE 190 Niveau 7 (Master, Ingénieur, BAC+5) 191 De 3 à 5 ans 193 SI & Data 274 AGENCE CADRES "
-    }
-   ],
+   "sample_matching": [],
    "json": [
-    "[json-offres] 226 offres dans (page) (ex. « Aiguilleur du rail (F/H) - CDI - NANTES » → https://emploi.sncf.com/nos-offres/853381, publiée 2026-08-14T10:49:58+00:00)"
+    "[json-offres] 215 offres dans (page) (ex. « Aiguilleur du rail (F/H) - CDI - MULHOUSE » → https://emploi.sncf.com/nos-offres/871142, publiée 2026-09-25T10:00:42+00:00)",
+    "[json-offres] 215 offres dans (page) (ex. « Aiguilleur du rail (F/H) - CDI - MULHOUSE » → https://emploi.sncf.com/nos-offres/871142, publiée 2026-09-25T10:00:42+00:00)",
+    "[json-offres] 215 offres dans (page) (ex. « Aiguilleur du rail (F/H) - CDI - MULHOUSE » → https://emploi.sncf.com/nos-offres/871142, publiée 2026-09-25T10:00:42+00:00)",
+    "[json-offres] 215 offres dans (page) (ex. « Aiguilleur du rail (F/H) - CDI - MULHOUSE » → https://emploi.sncf.com/nos-offres/871142, publiée 2026-09-25T10:00:42+00:00)"
    ]
   },
   "RATP Dev": {
@@ -68,97 +60,174 @@
    "keyword_matches": 0,
    "errors": [],
    "sample_all": [
-    "木藝技工",
-    "維修技工(機械/氣動/焊鐵/電氣/路軌/天線)",
-    "電車車長",
-    "Medium Vehicle Driver",
-    "Transit Road Supervisor",
-    "Mobile Master Diesel Mechanic (Up to 100% Travel)",
-    "Responsable QSE & Amélioration continue",
-    "Facilities Maintenance Technician",
-    "Pilote de sûreté H/F",
-    "Agent de sûreté H/F"
+    "Agent de Contrôle (H/F)",
+    "Diesel Mechanic (Maintenance Tech III - Transit Fleet) - Nights and Weekends",
+    "Administrateur digital work place H/F",
+    "Technicien digital work place H/F",
+    "Conducteur de tramway H/F",
+    "Transit Safety Supervisor - CDL Required",
+    "Mechanic B (Vehicle/Transportation)",
+    "Utility Worker",
+    "Transit Road Supervisor (must have a CDL A or B with Passenger Endorsement)",
+    "Stagiaire reporting H/F"
    ],
    "sample_matching": [],
    "json": [
-    "[json-sans-lien] https://api.digitalrecruiters.com/public/v1/careers-site/job-ads?domainName=careers.ratpdev.com&limit=20&page=1&locale=f — clés : id, count, name — exemple : {\"id\": 34333, \"count\": 1, \"name\": \"Communication\"}",
-    "[json-sans-lien] https://api.digitalrecruiters.com/public/v1/careers-site/job-ads?domainName=careers.ratpdev.com&limit=20&page=1&locale=f — clés : id, count, name — exemple : {\"id\": 34333, \"count\": 1, \"name\": \"Communication\"}"
+    "[json-sans-lien] https://api.digitalrecruiters.com/public/v1/careers-site/job-ads?domainName=careers.ratpdev.com&limit=20&page=1&locale=f — clés : id, count, name — exemple : {\"id\": 34333, \"count\": 4, \"name\": \"Communication\"}",
+    "[json-sans-lien] https://api.digitalrecruiters.com/public/v1/careers-site/job-ads?domainName=careers.ratpdev.com&limit=20&page=1&locale=f — clés : id, count, name — exemple : {\"id\": 34333, \"count\": 4, \"name\": \"Communication\"}",
+    "[json-sans-lien] https://api.digitalrecruiters.com/public/v1/careers-site/job-ads?domainName=careers.ratpdev.com&limit=20&page=1&locale=f — clés : id, count, name — exemple : {\"id\": 34333, \"count\": 4, \"name\": \"Communication\"}"
    ],
    "page_info": "titre « Tous les jobs chez RATP Dev », 63 liens <a>",
    "json_calls": [
+    "GET 200 https://careers.ratpdev.com/dashboard/api/auth/session",
     "POST 200 https://api.digitalrecruiters.com/public/v1/careers-site/map-pins?domainName=careers.ratpdev.com&zoom=6&locale=fr_FR",
     "POST 200 https://api.digitalrecruiters.com/public/v1/careers-site/job-ads?domainName=careers.ratpdev.com&limit=20&page=1&locale=fr_FR",
     "POST 200 https://api.digitalrecruiters.com/public/v1/careers-site/map-pins?domainName=careers.ratpdev.com&zoom=2&locale=fr_FR",
+    "POST 200 https://api.digitalrecruiters.com/public/v1/careers-site/map-pins?domainName=careers.ratpdev.com&zoom=2&locale=fr_FR",
     "POST 200 https://api.digitalrecruiters.com/public/v1/careers-site/job-ads?domainName=careers.ratpdev.com&limit=20&page=1&locale=fr_FR",
-    "POST 200 https://api-eu.mixpanel.com/track/?verbose=1&ip=1&_=1793263871899"
+    "POST 200 https://api.digitalrecruiters.com/public/v1/careers-site/job-ads?domainName=careers.ratpdev.com&limit=20&page=1&locale=fr_FR",
+    "POST 200 https://api-eu.mixpanel.com/track/?verbose=1&ip=1&_=1796400507488"
    ]
   },
-  "Alstom": {
-   "links_found": 95,
-   "keyword_matches": 35,
+  "Groupe ADP": {
+   "links_found": 69,
+   "keyword_matches": 2,
    "errors": [],
    "sample_all": [
-    "International Logistic Cooridnator",
-    "HR Business Partner",
-    "Finance Tender Manager",
-    "Intern - Data Engineering (Winter 2027)",
-    "TCMS Software Tester",
-    "ServiceNow Specialist",
-    "Responsable équipe PrEMs bogie",
-    "Bogie development Manager",
-    "Project Documentation Controller",
-    "Ingénieur(e) Process / Data - H/F"
+    "Programmiste Bâtiment expérimenté - F/H",
+    "Chargé Travaux Infrastructures et VRD F/H",
+    "Chef de produit digital aéroportuaire F/H",
+    "Ingénieur Support CyberArk & PKI - F/H",
+    "Ingénieur Support N3 Réseau – F/H",
+    "Expert Sécurité Opérationnelle SI – F/H",
+    "Stage – Chef de Projet Expérience Clients - F/H",
+    "Stage-Chargé de Mission au sein du cabinet du Président-Directeur Général - F/H",
+    "Fiscaliste international F/H",
+    "Responsable d'équipe Maintenance Electrotechnique - F/H"
    ],
    "sample_matching": [
     {
-     "title": "Intern - Data Engineering (Winter 2027)",
-     "url": "https://jobsearch.alstom.com/job/Saint-Bruno-Intern-Data-Engineering-%28Winter-2027%29-QC/1442839933/",
-     "context": "Intern - Data Engineering (Winter 2027) Intern - Data Engineering (Winter 2027) Saint-Bruno, QC, CA 29 Oct 2026 Saint-Bruno, QC, CA Engineering Internship/Apprenticeship 29 Oct 2026"
+     "title": "Stage - Chef de projet IA générative - F/H",
+     "url": "https://groupeadp-recrute.talent-soft.com/offre-de-emploi/emploi-stage-chef-de-projet-ia-generative-f-h_4988.aspx",
+     "context": "Stage - Chef de projet IA générative - F/H Réf. : 2026-4988 30/11/2026 Stage"
     },
     {
-     "title": "Ingénieur(e) Process / Data - H/F",
-     "url": "https://jobsearch.alstom.com/job/Ornans-Ing%C3%A9nieur%28e%29-Process-Data-HF-I/1431947533/",
-     "context": "Ingénieur(e) Process / Data - H/F Ingénieur(e) Process / Data - H/F Ornans, I, FR 28 Oct 2026 Ornans, I, FR Industrial Expérimenté 28 Oct 2026"
+     "title": "Stage – Analyste Participations France - F/H",
+     "url": "https://groupeadp-recrute.talent-soft.com/offre-de-emploi/emploi-stage-analyste-participations-france-f-h_4978.aspx",
+     "context": "Stage – Analyste Participations France - F/H Réf. : 2026-4978 19/11/2026 Stage"
+    }
+   ],
+   "json": []
+  },
+  "Disneyland Paris": {
+   "links_found": 16,
+   "keyword_matches": 3,
+   "errors": [],
+   "sample_all": [
+    "Data Governance Engineer - CDD - F/H/NB",
+    "Stage - Data Scientist (F/H/NB)",
+    "Stage - Assistant.e Editorial National Geographic",
+    "Stage - Assistant.e Marketing Edition (H/F)",
+    "Stage - Business Analyst F&B (F/H/NB)",
+    "Technicien production en infographie - CDI (F/H/NB)",
+    "Senior Manager Retail Opérations - Disneyland Paris F/H/NB - CDI",
+    "Senior Manager Ingénierie / Directeur(trice) Adjoint(e) Ingénierie F/H/NB - CDI",
+    "Manager Adjoint(e) Restauration - Petit-Déjeuner Disneyland Hôtel – CDI - F/H/NB",
+    "Stage – Demi-chef(fe) de partie F/H/NB"
+   ],
+   "sample_matching": [
+    {
+     "title": "Data Governance Engineer - CDD - F/H/NB",
+     "url": "https://www.disneycareers.com/fr/emploi/montevrain/data-governance-engineer-cdd-f-h-nb/391/103426470800",
+     "context": "Data Governance Engineer - CDD - F/H/NB Disneyland Paris Montévrain, France déc.. 01, 2026 Enregistrer l’emploi"
     },
     {
-     "title": "Data & AI V&V Leader",
-     "url": "https://jobsearch.alstom.com/job/Bangalore-Data-&-AI-V&V-Leader/1442310133/",
-     "context": "Data & AI V&V Leader Data & AI V&V Leader Bangalore, IN 28 Oct 2026 Bangalore, IN Digital Transformation Experienced 28 Oct 2026"
+     "title": "Stage - Data Scientist (F/H/NB)",
+     "url": "https://www.disneycareers.com/fr/emploi/marne-la-vallee/stage-data-scientist-f-h-nb/391/102631057744",
+     "context": "Stage - Data Scientist (F/H/NB) Disneyland Paris Marne-la-Vallée, France déc.. 04, 2026 Enregistrer l’emploi"
     },
     {
-     "title": "FP&A Financial Analyst",
-     "url": "https://jobsearch.alstom.com/job/Saint-Bruno-FP&A-Financial-Analyst-QC/1452260433/",
-     "context": "FP&A Financial Analyst FP&A Financial Analyst Saint-Bruno, CA 28 Oct 2026 Saint-Bruno, CA Finance Experienced 28 Oct 2026"
+     "title": "Stage - Business Analyst F&B (F/H/NB)",
+     "url": "https://www.disneycareers.com/fr/emploi/marne-la-vallee/stage-business-analyst-f-and-b-f-h-nb/391/102640022176",
+     "context": "Stage - Business Analyst F&B (F/H/NB) Disneyland Paris Marne-la-Vallée, France déc.. 03, 2026 Enregistrer l’emploi"
+    }
+   ],
+   "json": [
+    "[json-offres] 4 offres dans https://www.disneycareers.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusU (ex. « Data Governance Engineer - CDD - F/H/NB » → https://www.disneycareers.com/fr/emploi/montevrain/data-governance-engineer-cdd-f-h-nb/391/103426470800, publiée ?)",
+    "[json-offres] 2 offres dans https://www.disneycareers.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusU (ex. « Stage - Business Analyst F&B (F/H/NB) » → https://www.disneycareers.com/fr/emploi/marne-la-vallee/stage-business-analyst-f-and-b-f-h-nb/391/102640022176, publiée ?)",
+    "[json-offres] 2 offres dans https://www.disneycareers.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusU (ex. « Stage - Business Analyst F&B (F/H/NB) » → https://www.disneycareers.com/fr/emploi/marne-la-vallee/stage-business-analyst-f-and-b-f-h-nb/391/102640022176, publiée ?)",
+    "[json-offres] 3 offres dans https://www.disneycareers.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusU (ex. « Stage - Assistant.e Editorial National Geographic » → https://www.disneycareers.com/fr/emploi/paris/stage-assistant-e-editorial-national-geographic/391/102252992560, publiée ?)",
+    "[json-offres] 13 offres dans https://www.disneycareers.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusU (ex. « Stage - Data Scientist (F/H/NB) » → https://www.disneycareers.com/fr/emploi/marne-la-vallee/stage-data-scientist-f-h-nb/391/102631057744, publiée ?)",
+    "[json-offres] 1 offres dans https://www.disneycareers.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusU (ex. « Data Governance Engineer - CDD - F/H/NB » → https://www.disneycareers.com/fr/emploi/montevrain/data-governance-engineer-cdd-f-h-nb/391/103426470800, publiée ?)",
+    "[json-offres] 3 offres dans https://www.disneycareers.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusU (ex. « Lead Developer - CDI - F/H/NB » → https://www.disneycareers.com/fr/emploi/montevrain/lead-developer-cdi-f-h-nb/391/103118480704, publiée ?)"
+   ]
+  },
+  "Alstom": {
+   "links_found": 237,
+   "keyword_matches": 68,
+   "errors": [],
+   "sample_all": [
+    "Project Warranty Data Analyst [RS eLOCO]",
+    "Bid Planning Manager",
+    "Digital Engineer",
+    "Train Control & Information Systems Services Manager (H/F)",
+    "Stage 6 mois - Ingénieur.e Data (F/H)",
+    "Stage 6 mois - Ingénieur.e Performance & Automatisation des Processus (F/H)",
+    "Master thesis - Modular variability management of complex electric railway traction products",
+    "Stage 6 mois - Ingénieur.e Automatisation / Data / IA pour les outils de la Supply Chain (F/H)",
+    "Internship 6 Months - Power Apps & Power BI Developer (F/H)",
+    "Stage 6 mois - Développeur.se Power Apps & Power BI (F/H)"
+   ],
+   "sample_matching": [
+    {
+     "title": "Project Warranty Data Analyst [RS eLOCO]",
+     "url": "https://jobsearch.alstom.com/job/Bangalore-Project-Warranty-Data-Analyst-RS-eLOCO-KA/1445165933/",
+     "context": "Project Warranty Data Analyst [RS eLOCO] Project Warranty Data Analyst [RS eLOCO] Bangalore, KA, IN 4 Dec 2026 Bangalore, KA, IN Project & Bid Experienced 4 Dec 2026"
     },
     {
-     "title": "Record to Report, Senior Analyst",
-     "url": "https://jobsearch.alstom.com/job/Bangalore-Record-to-Report%2C-Senior-Analyst-KA/1452364033/",
-     "context": "Record to Report, Senior Analyst Record to Report, Senior Analyst Bangalore, KA, IN 29 Oct 2026 Bangalore, KA, IN Finance Experienced 29 Oct 2026"
+     "title": "Stage 6 mois - Ingénieur.e Data (F/H)",
+     "url": "https://jobsearch.alstom.com/job/Villeurbanne-Stage-6-mois-Ing%C3%A9nieur_e-Data-%28FH%29/1445254133/",
+     "context": "Stage 6 mois - Ingénieur.e Data (F/H) Stage 6 mois - Ingénieur.e Data (F/H) Villeurbanne, FR 4 Dec 2026 Villeurbanne, FR Engineering Stage/Apprenti 4 Dec 2026"
     },
     {
-     "title": "Analyste Financier FP&A",
-     "url": "https://jobsearch.alstom.com/job/Saint-Bruno-Analyste-Financier-FP&A-QC/1452260533/",
-     "context": "Analyste Financier FP&A Analyste Financier FP&A Saint-Bruno, CA 28 Oct 2026 Saint-Bruno, CA Finance Expérimenté 28 Oct 2026"
+     "title": "Stage 6 mois - Ingénieur.e Automatisation / Data / IA pour les outils de la Supply Chain (F/H)",
+     "url": "https://jobsearch.alstom.com/job/Villeurbanne-Stage-6-mois-Ing%C3%A9nieur_e-Automatisation-Data-IA-pour-les-outils-de-la-Supply-Chain-%28FH%29-69/1445291033/",
+     "context": "Stage 6 mois - Ingénieur.e Automatisation / Data / IA pour les outils de la Supply Chain (F/H) Stage 6 mois - Ingénieur.e Automatisation / Data / IA pour les outils de la Supply Chain (F/H) Villeurban"
     },
     {
-     "title": "Analyst - Intune",
-     "url": "https://jobsearch.alstom.com/job/Bangalore-Analyst-Intune-KA/1451215433/",
-     "context": "Analyst - Intune Analyst - Intune Bangalore, KA, IN 26 Oct 2026 Bangalore, KA, IN Digital Transformation Experienced 26 Oct 2026"
+     "title": "Stage 6 mois - Ingénieur.e Data IA pour Supply Chain (F/H)",
+     "url": "https://jobsearch.alstom.com/job/Villeurbanne-Stage-6-mois-Ing%C3%A9nieur_e-Data-IA-pour-Supply-Chain-%28FH%29-69/1445290533/",
+     "context": "Stage 6 mois - Ingénieur.e Data IA pour Supply Chain (F/H) Stage 6 mois - Ingénieur.e Data IA pour Supply Chain (F/H) Villeurbanne, 69, FR 4 Dec 2026 Villeurbanne, 69, FR Supply Chain & Planning Stage"
     },
     {
-     "title": "Configuration Management Analyst",
-     "url": "https://jobsearch.alstom.com/job/Bangalore-Configuration-Management-Analyst/1440952833/",
-     "context": "Configuration Management Analyst Configuration Management Analyst Bangalore, IN 23 Oct 2026 Bangalore, IN Digital Transformation Experienced 23 Oct 2026"
+     "title": "Stage 6 mois - Ingénieur.e Recherche IA (F/H)",
+     "url": "https://jobsearch.alstom.com/job/Villeurbanne-Stage-6-mois-Ing%C3%A9nieur_e-Recherche-IA-%28FH%29/1445265433/",
+     "context": "Stage 6 mois - Ingénieur.e Recherche IA (F/H) Stage 6 mois - Ingénieur.e Recherche IA (F/H) Villeurbanne, FR 4 Dec 2026 Villeurbanne, FR Engineering Stage/Apprenti 4 Dec 2026"
     },
     {
-     "title": "Record to Report, Senior Analyst",
-     "url": "https://jobsearch.alstom.com/job/Bangalore-Record-to-Report%2C-Senior-Analyst-KA/1440475833/",
-     "context": "Record to Report, Senior Analyst Record to Report, Senior Analyst Bangalore, KA, IN 22 Oct 2026 Bangalore, KA, IN Finance Experienced 22 Oct 2026"
+     "title": "Stage - IA Evaluation- REQ Management Processes",
+     "url": "https://jobsearch.alstom.com/job/Saint-Ouen-Stage-IA-Evaluation-REQ-Management-Processes/1444655033/",
+     "context": "Stage - IA Evaluation- REQ Management Processes Stage - IA Evaluation- REQ Management Processes Saint-Ouen, FR 3 Dec 2026 Saint-Ouen, FR Project & Bid Internship/Apprenticeship 3 Dec 2026"
     },
     {
-     "title": "Senior Analyst - Project Controlling",
-     "url": "https://jobsearch.alstom.com/job/Bangalore-Senior-Analyst-Project-Controlling-KA/1440365133/",
-     "context": "Senior Analyst - Project Controlling Senior Analyst - Project Controlling Bangalore, KA, IN 22 Oct 2026 Bangalore, KA, IN Finance Experienced 22 Oct 2026"
+     "title": "Stage - 6 mois - IA Evaluation & REQ Management Processes F/H",
+     "url": "https://jobsearch.alstom.com/job/Saint-Ouen-Stage-6-mois-IA-Evaluation-&-REQ-Management-Processes-FH/1444654933/",
+     "context": "Stage - 6 mois - IA Evaluation & REQ Management Processes F/H Stage - 6 mois - IA Evaluation & REQ Management Processes F/H Saint-Ouen, FR 3 Dec 2026 Saint-Ouen, FR Project & Bid Stage/Apprenti 3 Dec "
+    },
+    {
+     "title": "Product Introduction Data Management Key-user",
+     "url": "https://jobsearch.alstom.com/job/Bucharest-Product-Introduction-Data-Management-Key-user-B/1462823133/",
+     "context": "Product Introduction Data Management Key-user Product Introduction Data Management Key-user Bucharest, B, RO 3 Dec 2026 Bucharest, B, RO Industrial Experienced 3 Dec 2026"
+    },
+    {
+     "title": "Analyste principal des coûts",
+     "url": "https://jobsearch.alstom.com/job/Saint-Bruno-Analyste-principal-des-co%C3%BBts-QC/1393777233/",
+     "context": "Analyste principal des coûts Analyste principal des coûts Saint-Bruno, QC, CA 3 Dec 2026 Saint-Bruno, QC, CA Engineering Expérimenté 3 Dec 2026"
+    },
+    {
+     "title": "Data Catalog Analyst",
+     "url": "https://jobsearch.alstom.com/job/Bangalore-Data-Catalog-Analyst/1382503733/",
+     "context": "Data Catalog Analyst Data Catalog Analyst Bangalore, IN 2 Dec 2026 Bangalore, IN Digital Transformation Experienced 2 Dec 2026"
     }
    ],
    "json": []
@@ -168,29 +237,29 @@
    "keyword_matches": 0,
    "errors": [],
    "sample_all": [
-    "Chef / Cheffe de projet Digital & innovation",
-    "Shift Supervisor DOTF(H/F)",
-    "Shift Supervisor DOTF(H/F)",
-    "IT Change Manager (M/F)",
-    "Chefs / Cheffes de circulation",
-    "Fahrdienstleiter/ Fahrdienstleiterinnen",
+    "Magasinier/Magasinière",
+    "Surveillant / Surveillante Travaux caténaires",
+    "Manœuvres train de service (M/F)",
     "Régulateurs / Régulatrices Alimentation électrique ferroviaire",
-    "Superviseur / Superviseuse technique des P+R",
-    "Opérateurs/ Opératrices de Manoeuvre",
-    "Conducteur / Conductrice de Manoeuvre"
+    "Coordinateur / Coordinatrice Sûreté et sécurité",
+    "Chef / Cheffe de projet Systèmes d'aide à l'exploitation",
+    "Dispatcher/ Dispatcherinnen für die Bahnstromversorgung",
+    "Animateur/Animatrice QSE",
+    "Technischer Fachspezialist / Technische Fachspezialistin in Gebäudetechnik – Elektrotechnik",
+    "Fachkraft für digitales Dokumentenmanagement (m/w)"
    ],
    "sample_matching": [],
    "json": [
     "[json-sans-lien] https://sncfl.csod.com/services/x/core-customfields-service/v1/CustomFields?fieldIds=157&fieldIds=158&fieldIds=159&field — clés : items, id, entityTypeId, itemTypeId, name, emailTag, isUiReadOnly, dataType, displayType, validationCriteria — exemple : {\"items\": [{\"id\": 114, \"title\": \"Conduite\", \"default\": false, \"selectable\": true, \"sortOrder\": 0}, {\"id\": 115, \"title\": \"Fonctions support\", \"default\": false, \"selectable\": true, \"sortOrder\": 1}, {\"id\": 116, \"title\": \"Circulation ferroviaire\", \"default\": false, \"selectable\": true, \"sortOrder\": 2}, {\"id\": 117, \"title\": \"TEST\", \"default\": false, \"selectable\": false, \"sortOrder\": 3}, {\"id\": 118, \"title\": \"Technique\", \"default\": false, \"selectable\": true, \"sortOrder\": 4}, {\"id\": 119, \"title\": \"Ingén",
-    "[json-offres] 25 offres dans https://eu-fra.api.csod.com/rec-job-search/external/jobs (ex. « Chef / Cheffe de projet Digital & innovation » → https://sncfl.csod.com/ux/ats/careersite/1/home/requisition/1598?c=sncfl, publiée 2026-10-26)"
+    "[json-offres] 25 offres dans https://eu-fra.api.csod.com/rec-job-search/external/jobs (ex. « Magasinier/Magasinière » → https://sncfl.csod.com/ux/ats/careersite/1/home/requisition/1833?c=sncfl, publiée 2026-12-04)"
    ],
    "page_info": "titre « Postes à pourvoir actuellement - sncfl », 44 liens <a>",
    "json_calls": [
     "GET 200 https://sncfl.csod.com/services/x/localization/v1/localizations/ui?groups=CareerSite&culture=fr-FR",
-    "GET 200 https://sncfl.csod.com/services/x/corpsettings/v1/corpsettings/ExternalCareerSiteDisplayKilometerFilter",
-    "GET 200 https://sncfl.csod.com/services/x/corpsettings/v1/corpsettings/CareerSiteDisplayPostingEndDate",
-    "GET 200 https://sncfl.csod.com/services/x/corpsettings/v1/corpsettings/EnableAllValuesForCustomFieldInMFC",
     "GET 200 https://sncfl.csod.com/services/x/corpsettings/v1/corpsettings/PostingDateInJobDetailsPage",
+    "GET 200 https://sncfl.csod.com/services/x/corpsettings/v1/corpsettings/EnableAllValuesForCustomFieldInMFC",
+    "GET 200 https://sncfl.csod.com/services/x/corpsettings/v1/corpsettings/CareerSiteDisplayPostingEndDate",
+    "GET 200 https://sncfl.csod.com/services/x/corpsettings/v1/corpsettings/ExternalCareerSiteDisplayKilometerFilter",
     "GET 200 https://sncfl.csod.com/services/x/corpsettings/v1/corpsettings/EnableCountryStateCityFilterMFC",
     "GET 200 https://sncfl.csod.com/services/x/career-site/v1/careersites/1?cultureId=13",
     "GET 200 https://sncfl.csod.com/services/x/localization/v1/localizations/ui?groups=CareerSite&culture=fr-FR",
@@ -198,318 +267,884 @@
     "POST 200 https://eu-fra.api.csod.com/rec-job-search/external/jobs"
    ]
   },
-  "SBB CFF FFS": {
-   "links_found": 135,
-   "keyword_matches": 0,
+  "Accor": {
+   "links_found": 22,
+   "keyword_matches": 22,
    "errors": [],
    "sample_all": [
-    "Kundenberater:in First Level Support",
-    "Mitarbeiter:in Bahnproduktion 80-100%",
-    "Lokführer:in Bauzüge",
-    "Netzleiter:in / Spezialist:in Bahnverkehr",
-    "Fachspezialist:in Einsatzgruppe Transportpolizei",
-    "Gruppenchef:in Einsatzleitzentrale Transportpolizei",
-    "Polizist:in Transportpolizei",
-    "Polizist:in Transportpolizei",
-    "Polizist:in Transportpolizei",
-    "Quereinstieg als Polizist:in mit eidg. Fachausweis bei der Transportpolizei"
-   ],
-   "sample_matching": [],
-   "json": [
-    "[json-offres] 135 offres dans https://company.sbb.ch/content/internet/corporate/fr/jobs-karriere/jobs/job-suche/jcr:content/parmain/jobfilter.results. (ex. « Kundenberater:in First Level Support » → https://jobs.sbb.ch/v2/offene-stellen/kundenberater-in-first-level-support/99b007d9-e5eb-4a17-b1f9-7ed51ad4af29, publiée 2026-10-29T07:43:42+00:00)",
-    "[json-offres] 135 offres dans https://company.sbb.ch/content/internet/corporate/fr/jobs-karriere/jobs/job-suche/jcr:content/parmain/jobfilter.results. (ex. « Kundenberater:in First Level Support » → https://jobs.sbb.ch/v2/offene-stellen/kundenberater-in-first-level-support/99b007d9-e5eb-4a17-b1f9-7ed51ad4af29, publiée 2026-10-29T07:43:42+00:00)"
-   ],
-   "page_info": "titre « Postes vacants | CFF », 150 liens <a>",
-   "json_calls": [
-    "GET 200 https://company.sbb.ch/content/internet/corporate/fr/jobs-karriere/jobs/job-suche/jcr:content/parmain/jobfilter.results.json?_=1793263907031"
-   ]
-  },
-  "Société Générale": {
-   "links_found": 53,
-   "keyword_matches": 5,
-   "errors": [],
-   "sample_all": [
-    "Analyste risques sur opérations de marché",
-    "AI & Agentic Software Engineering",
-    "Chargé de crédits syndiqués",
-    "Analyste risque de crédit",
-    "Stage Conseiller Clientèle Particuliers",
-    "Analyste risques sur opérations de marché",
-    "Stage - Assistant RH",
-    "Stage Conseiller Clientèle Particuliers",
-    "Liability Management and Corporate Hybrids - DCM Solutions and Advisory",
-    "Assistant développement et financements export structurés pour l'Europe et l'Asie"
+    "Finance Tools Business Analyst F/M/X",
+    "Analyste Fonctionnel Outils Finance F/H/X",
+    "Pricing Strategy & Transformation Manager F/H/X",
+    "Pricing Strategy & Transformation Manager F/M/X",
+    "Tech Lead Data “Distribution & B2B Platforms” F/M/X",
+    "Tech Lead Data “Distribution & B2B Platforms” F/H/X",
+    "Data Product Director \"Digital & Guest Experience\" F/M/X",
+    "Data Product Director \"Digital & Guest Experience\" - F/M/X",
+    "Assistant Pricing Manager - Stage (F/H/X)",
+    "Cloud Data Platform Engineer - F/H/X"
    ],
    "sample_matching": [
     {
-     "title": "Analyste risques sur opérations de marché",
-     "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-risques-sur-operations-de-marche-26000MOT-fr",
-     "context": "/ces_src_sgcareers/collection_sgcareers/ SOCIETE GENERALE;Société Générale;3881,16;94026,20 gWeb I2458Tm+RypkyChBx4rtlw== htm analyste-risques-sur-operations-de-marche-26000MOT-fr c__NoConversion FRAN"
+     "title": "Finance Tools Business Analyst F/M/X",
+     "url": "https://jobs.smartrecruiters.com/accorcorpo/744000165272681",
+     "context": "Issy-les-Moulineaux, IDF, France · Temps plein · Manager"
     },
     {
-     "title": "Analyste risque de crédit",
-     "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-risque-de-credit-26000LBB-fr",
-     "context": "/ces_src_sgcareers/collection_sgcareers/ gWeb 1U+jcsmzUXBlQuOLiwHHLg== htm analyste-risque-de-credit-26000LBB-fr c__NoConversion ces_index_sgcareers 2026-10-28 15:30:49 skins/_v10/formats/defaut-35.pn"
+     "title": "Analyste Fonctionnel Outils Finance F/H/X",
+     "url": "https://jobs.smartrecruiters.com/accorcorpo/744000165275729",
+     "context": "Issy-les-Moulineaux, IDF, France · Temps plein · Manager"
     },
     {
-     "title": "Analyste risques sur opérations de marché",
-     "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-risques-sur-operations-de-marche-26000MAG-fr",
-     "context": "/ces_src_sgcareers/collection_sgcareers/ SOCIETE GENERALE;Société Générale;5113,16;98781,20 15 gWeb /TaNo6uHTeG3g2X7Hue4og== htm analyste-risques-sur-operations-de-marche-26000MAG-fr c__NoConversion F"
+     "title": "Pricing Strategy & Transformation Manager F/H/X",
+     "url": "https://jobs.smartrecruiters.com/accorcorpo/744000165054249",
+     "context": "Issy-les-Moulineaux, IDF, France · Temps plein · Non pertinent"
     },
     {
-     "title": "Assistant Analyste Risque de Crédit",
-     "url": "https://careers.societegenerale.com/offres-d-emploi/assistant-analyste-risque-de-credit-26000MJP-fr",
-     "context": "/ces_src_sgcareers/collection_sgcareers/ SOCIETE GENERALE;Société Générale;4790,16;97178,20 25 gWeb LFwSz7m1CqhSrxJcpzg1AA== htm assistant-analyste-risque-de-credit-26000MJP-fr c__NoConversion ces_ind"
+     "title": "Pricing Strategy & Transformation Manager F/M/X",
+     "url": "https://jobs.smartrecruiters.com/accorcorpo/744000165054149",
+     "context": "Issy-les-Moulineaux, IDF, France · Temps plein · Non pertinent"
     },
     {
-     "title": "Analyst Advisory & Financing Group",
-     "url": "https://careers.societegenerale.com/offres-d-emploi/analyst-advisory-financing-group-26000MGW-fr",
-     "context": "/ces_src_sgcareers/collection_sgcareers/ SOCIETE GENERALE;Société Générale;909,16,4845,16;79078,20,96836,20 47 gWeb 2T1/P1Z+4Rs7wEbafuZrJA== htm analyst-advisory-financing-group-26000MGW-fr c__NoConve"
+     "title": "Tech Lead Data “Distribution & B2B Platforms” F/M/X",
+     "url": "https://jobs.smartrecruiters.com/accorcorpo/744000164324316",
+     "context": "Issy-les-Moulineaux, IDF, France · Temps plein · Confirmé"
+    },
+    {
+     "title": "Tech Lead Data “Distribution & B2B Platforms” F/H/X",
+     "url": "https://jobs.smartrecruiters.com/accorcorpo/744000164322021",
+     "context": "Issy-les-Moulineaux, IDF, France · Temps plein · Confirmé"
+    },
+    {
+     "title": "Data Product Director \"Digital & Guest Experience\" F/M/X",
+     "url": "https://jobs.smartrecruiters.com/accorcorpo/744000164076380",
+     "context": "Issy-les-Moulineaux, IDF, France · Temps plein · Directeur"
+    },
+    {
+     "title": "Data Product Director \"Digital & Guest Experience\" - F/M/X",
+     "url": "https://jobs.smartrecruiters.com/accorcorpo/744000164074268",
+     "context": "Issy-les-Moulineaux, IDF, France · Temps plein · Directeur"
+    },
+    {
+     "title": "Assistant Pricing Manager - Stage (F/H/X)",
+     "url": "https://jobs.smartrecruiters.com/accorcorpo/744000163732301",
+     "context": "Paris, IDF, France · Stagiaire · Stage"
+    },
+    {
+     "title": "Cloud Data Platform Engineer - F/H/X",
+     "url": "https://jobs.smartrecruiters.com/accorcorpo/744000162558007",
+     "context": "Issy-les-Moulineaux, IDF, France · Temps plein · Confirmé"
     }
    ],
    "json": [
-    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 109, \"Url\": \"search?action=select&resultid=E6E58E556A8A4F3B9B9426B98DB4C841&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locati",
-    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 109, \"Url\": \"search?action=select&resultid=45688AC916A7498587BFB339BD2DA3E5&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locati",
-    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 109, \"Url\": \"search?action=select&resultid=F53EBCF89CB848B398EC575B68834F09&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locati",
-    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 109, \"Url\": \"search?action=select&resultid=7715BB3085B544DBA0EC1957F2B7E66D&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locati",
-    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 70, \"Url\": \"search?action=select&resultid=004A747EE604400CA25F692D02849159&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
-    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 70, \"Url\": \"search?action=select&resultid=58CE0F844DBC4E8A82473C99FD74796D&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
-    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 70, \"Url\": \"search?action=select&resultid=40CAB05BB8724BBAB73B3FAE759C8403&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
-    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 70, \"Url\": \"search?action=select&resultid=5CB47F9371B4467B8E10B81F1DA8C0DF&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
-    "[json-offres] 53 offres dans https://careers.societegenerale.com/search-proxy.php (ex. « Analyste risques sur opérations de marché » → https://careers.societegenerale.com/offres-d-emploi/analyste-risques-sur-operations-de-marche-26000MOT-fr, publiée ?)"
+    "[smartrecruiters] 22 offres avec mots-clés via l'API (accorcorpo)"
+   ]
+  },
+  "SNCF Connect & Tech": {
+   "links_found": 1,
+   "keyword_matches": 1,
+   "errors": [],
+   "sample_all": [
+    "ASSISTANT JURIDIQUE IT-IA-LEGAL OPS (F/H)"
+   ],
+   "sample_matching": [
+    {
+     "title": "ASSISTANT JURIDIQUE IT-IA-LEGAL OPS (F/H)",
+     "url": "https://www.welcometothejungle.com/fr/companies/sncf-connect-tech/jobs/assistant-juridique-it-ia-legal-ops-f-h_saint-denis",
+     "context": "Saint-Denis Ile-de-France France · stage"
+    }
+   ],
+   "json": [
+    "[wttj] 1 offres avec mots-clés via Algolia"
+   ]
+  },
+  "RATP Smart Systems": {
+   "links_found": 0,
+   "keyword_matches": 0,
+   "errors": [],
+   "sample_all": [],
+   "sample_matching": [],
+   "json": [
+    "[wttj] 0 offres avec mots-clés via Algolia"
+   ]
+  },
+  "Keolis": {
+   "links_found": 0,
+   "keyword_matches": 0,
+   "errors": [],
+   "sample_all": [],
+   "sample_matching": [],
+   "json": [
+    "[wttj] 0 offres avec mots-clés via Algolia"
+   ]
+  },
+  "Geodis": {
+   "links_found": 80,
+   "keyword_matches": 6,
+   "errors": [],
+   "sample_all": [
+    "Conducteur SPL régional 73800 H/F",
+    "CHEF-FE D'EQUIPE H/F",
+    "Chargé de missions Comptabilités et Normes H/F",
+    "CHEF(FE) D'EQUIPE LOGISTIQUE H/F",
+    "Sales Support Anayst. M/F",
+    "Regional Recruitment & Talent Development Manager (m/f/x)",
+    "MECCANICO M/F",
+    "Conducteur SPL zone longue avec ADR H/F",
+    "Conducteur SPL Méry 73420 H/F",
+    "Conducteur SPL régional H/F"
+   ],
+   "sample_matching": [
+    {
+     "title": "ANALYSTE MDM H/F",
+     "url": "https://injob.geodis.com/offre-de-emploi/emploi-analyste-mdm-h-f_18603.aspx",
+     "context": "ANALYSTE MDM H/F 02/12/2026 France Levallois Perret GEODIS INTERSERVICES Réf. : 2026-18603"
+    },
+    {
+     "title": "CDD - Acheteur/Analyste Intérim H/F",
+     "url": "https://injob.geodis.com/offre-de-emploi/emploi-cdd-acheteur-analyste-interim-h-f_18461.aspx",
+     "context": "CDD - Acheteur/Analyste Intérim H/F 27/11/2026 France levallois GEODIS INTERSERVICES Réf. : 2026-18461"
+    },
+    {
+     "title": "Software License Analyst H/F",
+     "url": "https://injob.geodis.com/offre-de-emploi/emploi-software-license-analyst-h-f_17060.aspx",
+     "context": "Software License Analyst H/F 27/11/2026 France 26 quai Charles Pasqua 92300 Levallois Perret GEODIS INTERSERVICES Réf. : 2026-17060"
+    },
+    {
+     "title": "IT Service Desk Analyst M/F",
+     "url": "https://injob.geodis.com/offre-de-emploi/emploi-it-service-desk-analyst-m-f_18546.aspx",
+     "context": "IT Service Desk Analyst M/F 25/11/2026 Royaume-Uni London Heathrow GEODIS FF United Kingdom Ltd Réf. : 2026-18546"
+    },
+    {
+     "title": "Operational Excellence Analyst H/F",
+     "url": "https://injob.geodis.com/offre-de-emploi/emploi-operational-excellence-analyst-h-f_18197.aspx",
+     "context": "Operational Excellence Analyst H/F 24/11/2026 France Lyon GEODIS CL Services Réf. : 2026-18197"
+    },
+    {
+     "title": "Allocation Planning Analyst, Ocean Freight",
+     "url": "https://injob.geodis.com/offre-de-emploi/emploi-allocation-planning-analyst-ocean-freight_18572.aspx",
+     "context": "Allocation Planning Analyst, Ocean Freight 24/11/2026 Singapour Singapore GEODIS APAC (Holdings) Pte Ltd Réf. : 2026-18572"
+    }
+   ],
+   "json": []
+  },
+  "Eurostar": {
+   "links_found": 0,
+   "keyword_matches": 0,
+   "errors": [],
+   "sample_all": [],
+   "sample_matching": [],
+   "json": [
+    "[workable] 0 offres dans tes zones avec mots-clés"
+   ]
+  },
+  "Siemens Mobility": {
+   "links_found": 2,
+   "keyword_matches": 2,
+   "errors": [],
+   "sample_all": [
+    "Analyste de données principal – Logiciel de gestion d’actifs",
+    "Solutions Engineer - Data & Graph h/f"
+   ],
+   "sample_matching": [
+    {
+     "title": "Analyste de données principal – Logiciel de gestion d’actifs",
+     "url": "https://jobs.siemens.com/fr_FR/externaljobs/JobDetail/525844",
+     "context": "Analyste de données principal – Logiciel de gestion d’actifs Emplacements multiples • ID de l’offre: 525844 • Technologies de l’information Partager Email WeChat WhatsApp X Facebook LinkedIn En savoir"
+    },
+    {
+     "title": "Solutions Engineer - Data & Graph h/f",
+     "url": "https://jobs.siemens.com/fr_FR/externaljobs/JobDetail/508083",
+     "context": "Solutions Engineer - Data & Graph h/f Emplacements multiples • ID de l’offre: 508083 • Gestion des produits, portefeuille et innovation Partager Email WeChat WhatsApp X Facebook LinkedIn En savoir plu"
+    }
+   ],
+   "json": [
+    "[json-sans-lien] https://api.usercentrics.eu/settings/GXj83XOdm/latest/fr.json — clés : categorySlug, label, description, isEssential, isHidden, categoryDefaultConsentStatus, consentOrPayRequired — exemple : {\"categorySlug\": \"essential\", \"label\": \"Strictement nécessaire\", \"description\": \"Ces technologies sont nécessaires pour utiliser les fonctionnalités de base du site Web.\", \"isEssential\": true, \"isHidden\": false, \"categoryDefaultConsentStatus\": false, \"consentOrPayRequired\": false}",
+    "[json-sans-lien] https://api.usercentrics.eu/settings/GXj83XOdm/latest/fr.json — clés : categorySlug, label, description, isEssential, isHidden, categoryDefaultConsentStatus, consentOrPayRequired — exemple : {\"categorySlug\": \"essential\", \"label\": \"Strictement nécessaire\", \"description\": \"Ces technologies sont nécessaires pour utiliser les fonctionnalités de base du site Web.\", \"isEssential\": true, \"isHidden\": false, \"categoryDefaultConsentStatus\": false, \"consentOrPayRequired\": false}",
+    "[json-sans-lien] https://api.usercentrics.eu/settings/GXj83XOdm/latest/fr.json — clés : categorySlug, label, description, isEssential, isHidden, categoryDefaultConsentStatus, consentOrPayRequired — exemple : {\"categorySlug\": \"essential\", \"label\": \"Strictement nécessaire\", \"description\": \"Ces technologies sont nécessaires pour utiliser les fonctionnalités de base du site Web.\", \"isEssential\": true, \"isHidden\": false, \"categoryDefaultConsentStatus\": false, \"consentOrPayRequired\": false}",
+    "[json-sans-lien] https://api.usercentrics.eu/settings/GXj83XOdm/latest/fr.json — clés : categorySlug, label, description, isEssential, isHidden, categoryDefaultConsentStatus, consentOrPayRequired — exemple : {\"categorySlug\": \"essential\", \"label\": \"Strictement nécessaire\", \"description\": \"Ces technologies sont nécessaires pour utiliser les fonctionnalités de base du site Web.\", \"isEssential\": true, \"isHidden\": false, \"categoryDefaultConsentStatus\": false, \"consentOrPayRequired\": false}"
+   ],
+   "page_info": "titre « Job Search | Careers Marketplace - Siemens », 54 liens <a>",
+   "json_calls": [
+    "GET 200 https://w3.siemens.com/c2_config.json?url=https%3A%2F%2Fjobs.siemens.com%2Ffr_FR%2Fexternaljobs%2FSearchJobs%2Fanalyste%3FlistFilterMode%3D1%26jobRecordsPerPage%3D50",
+    "GET 200 https://api.usercentrics.eu/settings/GXj83XOdm/latest/languages.json",
+    "GET 200 https://api.usercentrics.eu/settings/GXj83XOdm/latest/fr.json",
+    "GET 200 https://api.usercentrics.eu/translations/translations-fr.json"
+   ]
+  },
+  "Systra": {
+   "links_found": 0,
+   "keyword_matches": 0,
+   "errors": [],
+   "sample_all": [],
+   "sample_matching": [],
+   "json": [
+    "[wttj] 0 offres avec mots-clés via Algolia"
+   ]
+  },
+  "Egis": {
+   "links_found": 9,
+   "keyword_matches": 9,
+   "errors": [],
+   "sample_all": [
+    "Internship / AI & Automation Engineer – Innovation F/M",
+    "Stage Compensation & Benefits Analyst F/M",
+    "Sales Tools and Data Coordinator M/F",
+    "Ingénieur Confirmé - Systèmes Télécoms, Réseaux WAN et Datacenter - Métro Automatique H/F",
+    "Stage 2A - 3A - Ingénieur Développement IA Commercial - Structures et Ouvrages d'Art H/F",
+    "Stage Bac+5 - Ingénieur Projet & Data – Ingénierie Système – Grand Paris Express H/F",
+    "Stagiaire Analyste Stratégique H/F",
+    "Stage - Analyste stratégique H/F",
+    "Business Analyst AMOA expérimenté H/F"
+   ],
+   "sample_matching": [
+    {
+     "title": "Internship / AI & Automation Engineer – Innovation F/M",
+     "url": "https://jobs.smartrecruiters.com/EgisGroup/744000164501230",
+     "context": "Guyancourt, IDF, France · Temps plein · Non pertinent"
+    },
+    {
+     "title": "Stage Compensation & Benefits Analyst F/M",
+     "url": "https://jobs.smartrecruiters.com/EgisGroup/744000163888299",
+     "context": "Paris, IDF, France · Temps plein · Stage"
+    },
+    {
+     "title": "Sales Tools and Data Coordinator M/F",
+     "url": "https://jobs.smartrecruiters.com/EgisGroup/744000163735324",
+     "context": "Paris, IDF, France · Temps plein · Confirmé"
+    },
+    {
+     "title": "Ingénieur Confirmé - Systèmes Télécoms, Réseaux WAN et Datacenter - Métro Automatique H/F",
+     "url": "https://jobs.smartrecruiters.com/EgisGroup/744000163690287",
+     "context": "Montreuil, IDF, France · Contrat · Confirmé"
+    },
+    {
+     "title": "Stage 2A - 3A - Ingénieur Développement IA Commercial - Structures et Ouvrages d'Art H/F",
+     "url": "https://jobs.smartrecruiters.com/EgisGroup/744000161258319",
+     "context": "Guyancourt, IDF, France · Temps plein · Confirmé"
+    },
+    {
+     "title": "Stage Bac+5 - Ingénieur Projet & Data – Ingénierie Système – Grand Paris Express H/F",
+     "url": "https://jobs.smartrecruiters.com/EgisGroup/744000157857649",
+     "context": "Montreuil, IDF, France · Temps plein · Confirmé"
+    },
+    {
+     "title": "Stagiaire Analyste Stratégique H/F",
+     "url": "https://jobs.smartrecruiters.com/EgisGroup/744000156241624",
+     "context": "Paris, IDF, France · Temps plein · Stage"
+    },
+    {
+     "title": "Stage - Analyste stratégique H/F",
+     "url": "https://jobs.smartrecruiters.com/EgisGroup/744000153732193",
+     "context": "Guyancourt, IDF, France · Temps plein · Stage"
+    },
+    {
+     "title": "Business Analyst AMOA expérimenté H/F",
+     "url": "https://jobs.smartrecruiters.com/EgisGroup/744000100366661",
+     "context": "Lyon, Auvergne-Rhône-Alpes, France · Temps plein · Confirmé"
+    }
+   ],
+   "json": [
+    "[smartrecruiters] 9 offres avec mots-clés via l'API (EgisGroup)"
+   ]
+  },
+  "Setec": {
+   "links_found": 3,
+   "keyword_matches": 3,
+   "errors": [],
+   "sample_all": [
+    "Développeur Data en alternance (H/F)",
+    "Ingénieur stagiaire Domaine de l'innovation numérique H/F (Rétro-ingénierie des infrastructures - Nuages de points, IA, Data)",
+    "Ingénieur stagiaire Assistant au Chef de projet numérique H/F (BIM, Data, IA)"
+   ],
+   "sample_matching": [
+    {
+     "title": "Développeur Data en alternance (H/F)",
+     "url": "https://www.welcometothejungle.com/fr/companies/setec/jobs/developpeur-data-en-alternance-h-f_paris",
+     "context": "Riom Auvergne-Rhone-Alpes France · alternance · expérience minimum 0.0 ans"
+    },
+    {
+     "title": "Ingénieur stagiaire Domaine de l'innovation numérique H/F (Rétro-ingénierie des infrastructures - Nuages de points, IA, Data)",
+     "url": "https://www.welcometothejungle.com/fr/companies/setec/jobs/ingenieur-stagiaire-domaine-de-l-innovation-numerique-h-f-retro-ingenierie-des-infrastructures-nuages-de-points-ia-data_vitrolles",
+     "context": "Vitrolles Provence-Alpes-Cote d'Azur France · stage · expérience minimum 0.0 ans"
+    },
+    {
+     "title": "Ingénieur stagiaire Assistant au Chef de projet numérique H/F (BIM, Data, IA)",
+     "url": "https://www.welcometothejungle.com/fr/companies/setec/jobs/ingenieur-stagiaire-assistant-au-chef-de-projet-numerique-h-f-bim-data-ia_paris",
+     "context": "Riom Auvergne-Rhone-Alpes France · stage · expérience minimum 0.0 ans"
+    }
+   ],
+   "json": [
+    "[wttj] 3 offres avec mots-clés via Algolia"
+   ]
+  },
+  "Société des grands projets": {
+   "links_found": 0,
+   "keyword_matches": 0,
+   "errors": [],
+   "sample_all": [],
+   "sample_matching": [],
+   "json": [
+    "[wttj] 0 offres avec mots-clés via Algolia"
+   ]
+  },
+  "Île-de-France Mobilités": {
+   "links_found": 0,
+   "keyword_matches": 0,
+   "errors": [],
+   "sample_all": [],
+   "sample_matching": [],
+   "json": [
+    "[wttj] 0 offres avec mots-clés via Algolia"
+   ]
+  },
+  "Transdev": {
+   "links_found": 2,
+   "keyword_matches": 2,
+   "errors": [],
+   "sample_all": [
+    "Internship - Junior analyst M/F",
+    "Chef(fe) de Projet BI & Data"
+   ],
+   "sample_matching": [
+    {
+     "title": "Internship - Junior analyst M/F",
+     "url": "https://www.welcometothejungle.com/fr/companies/transdev/jobs/internship-junior-analyst-m-f_issy-les-moulineaux",
+     "context": "Issy-les-Moulineaux Ile-de-France France · stage · expérience minimum 0.0 ans"
+    },
+    {
+     "title": "Chef(fe) de Projet BI & Data",
+     "url": "https://www.welcometothejungle.com/fr/companies/transdev/jobs/chef-fe-de-projet-bi-data_issy-les-moulineaux",
+     "context": "Issy-les-Moulineaux Ile-de-France France · CDI · expérience minimum 5.0 ans"
+    }
+   ],
+   "json": [
+    "[wttj] 2 offres avec mots-clés via Algolia"
+   ]
+  },
+  "Getlink": {
+   "links_found": 1,
+   "keyword_matches": 1,
+   "errors": [],
+   "sample_all": [
+    "Data Governance Lead (H/F)"
+   ],
+   "sample_matching": [
+    {
+     "title": "Data Governance Lead (H/F)",
+     "url": "https://jobs.getlinkgroup.com/o/data-governance-lead-hf",
+     "context": "Data Governance Lead (H/F) Sur site Coquelles , Hauts-de-France , France Afficher Afficher fr"
+    }
+   ],
+   "json": [],
+   "page_info": "titre « Jobs Getlink Group », 211 liens <a>",
+   "json_calls": [
+    "POST 200 https://o4511234536570880.ingest.de.sentry.io/api/4511234572091472/envelope/?sentry_version=7&sentry_key=ffe06869adecbc64bddf1664dd855eb8&sentry_client=sentry.javascript.react%2F8.55.2"
+   ]
+  },
+  "Sopra Steria": {
+   "links_found": 94,
+   "keyword_matches": 94,
+   "errors": [],
+   "sample_all": [
+    "Business Analyst Assurance - Services Financiers - Angers",
+    "Business Analyst - Défense & Sécurité - Brest",
+    "Stage - IA et management opérationnel en ingénierie - Industrie - Le Plessis Robinson",
+    "Stagiaire Intégration de l’IA à des fins d’analyse de performance - Transport - Aix-en-Provence",
+    "Ingénieur(e) IA Générative (Web & Mobile) - Digital Factory - Lille",
+    "Ingénieur(e) Cloud IA Générative (GCP, AWS ou Azure) - Digital Factory - Lille",
+    "Ingénieur IA Generative & Système Agentic - Digital Factory",
+    "Business Analyst - Services Publics - Île-de-France",
+    "Business Analyst - Transport -Île-de-France",
+    "Responsable Technique – Data Products, IA/ML & Analytics - Spatial - Toulouse"
+   ],
+   "sample_matching": [
+    {
+     "title": "Business Analyst Assurance - Services Financiers - Angers",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165275033",
+     "context": "Angers, Pays de la Loire, France · Temps plein · Confirmé"
+    },
+    {
+     "title": "Business Analyst - Défense & Sécurité - Brest",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165248712",
+     "context": "Guipavas, Bretagne, France · Temps plein · Confirmé"
+    },
+    {
+     "title": "Stage - IA et management opérationnel en ingénierie - Industrie - Le Plessis Robinson",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165238175",
+     "context": "Le Plessis-Robinson, IDF, France · Temps plein · Stage"
+    },
+    {
+     "title": "Stagiaire Intégration de l’IA à des fins d’analyse de performance - Transport - Aix-en-Provence",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165235907",
+     "context": "Aix-en-Provence, Provence-Alpes-Côte d'Azur, France · Temps plein · Stage"
+    },
+    {
+     "title": "Ingénieur(e) IA Générative (Web & Mobile) - Digital Factory - Lille",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165219419",
+     "context": "Villeneuve-d'Ascq, Hauts-de-France, France · Temps plein · Confirmé"
+    },
+    {
+     "title": "Ingénieur(e) Cloud IA Générative (GCP, AWS ou Azure) - Digital Factory - Lille",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165218262",
+     "context": "Villeneuve-d'Ascq, Hauts-de-France, France · Temps plein · Confirmé"
+    },
+    {
+     "title": "Ingénieur IA Generative & Système Agentic - Digital Factory",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165218599",
+     "context": "Villeneuve-d'Ascq, Hauts-de-France, France · Temps plein · Confirmé"
+    },
+    {
+     "title": "Business Analyst - Services Publics - Île-de-France",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165216289",
+     "context": "Courbevoie, IDF, France · Temps plein · Non pertinent"
+    },
+    {
+     "title": "Business Analyst - Transport -Île-de-France",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165214399",
+     "context": "Courbevoie, IDF, France · Temps plein · Confirmé"
+    },
+    {
+     "title": "Responsable Technique – Data Products, IA/ML & Analytics - Spatial - Toulouse",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165182079",
+     "context": "Toulouse, Occitanie, France · Temps plein · Confirmé"
+    }
+   ],
+   "json": [
+    "[smartrecruiters] 94 offres avec mots-clés via l'API (SopraSteria1)"
+   ]
+  },
+  "Capgemini (dont Engineering)": {
+   "links_found": 8,
+   "keyword_matches": 1,
+   "errors": [],
+   "sample_all": [
+    "Ingénieure / ingénieur Stockage",
+    "Ingénieure / ingénieur Observabilité",
+    "Business Analyst - Stage",
+    "Ingénieure / Ingénieur DevOps",
+    "DESSINATRICE PROJETEUSE /DESSINATEUR PROJETEUR MECANIQUE AEROSPATIAL",
+    "Ingénieure / ingénieur Poste de travail",
+    "Ingénieure / ingénieur Réseau télécom N3",
+    "Responsable des opérations IT"
+   ],
+   "sample_matching": [
+    {
+     "title": "Business Analyst - Stage",
+     "url": "https://careers.capgemini.com/job/Toulouse-Business-Analyst-Stage/1444615133/",
+     "context": "Business Analyst - Stage Business Analyst - Stage Toulouse, FR Dec 3, 2026 Toulouse, FR Dec 3, 2026"
+    }
+   ],
+   "json": []
+  },
+  "Akkodis": {
+   "links_found": 0,
+   "keyword_matches": 0,
+   "errors": [],
+   "sample_all": [],
+   "sample_matching": [],
+   "json": [
+    "[wttj] 0 offres avec mots-clés via Algolia"
+   ]
+  },
+  "ALTEN": {
+   "links_found": 19,
+   "keyword_matches": 19,
+   "errors": [],
+   "sample_all": [
+    "Expert Technique en Robotique, Vision, IA et Développement (H/F)",
+    "Développeur Java Angular IA Senior (H/F)",
+    "Développeur Python IA Senior (H/F)",
+    "Analyste électrique électronique (H/F)",
+    "Ingénieur DevOps IA / Cloud GCP (H/F)",
+    "Business Analyst (H/F)",
+    "IT Business Analyst",
+    "Data engineer (H/F)",
+    "Data Analyst (H/F)",
+    "Lead Data Engineer - Plateforme Skywise (H/F)"
+   ],
+   "sample_matching": [
+    {
+     "title": "Expert Technique en Robotique, Vision, IA et Développement (H/F)",
+     "url": "https://jobs.smartrecruiters.com/ALTEN/744000165255810",
+     "context": "Toulouse, Occitanie, France · Temps plein · Non pertinent"
+    },
+    {
+     "title": "Développeur Java Angular IA Senior (H/F)",
+     "url": "https://jobs.smartrecruiters.com/ALTEN/744000165249449",
+     "context": "Paris, IDF, France · Temps plein · Confirmé"
+    },
+    {
+     "title": "Développeur Python IA Senior (H/F)",
+     "url": "https://jobs.smartrecruiters.com/ALTEN/744000165244019",
+     "context": "Paris, IDF, France · Temps plein · Confirmé"
+    },
+    {
+     "title": "Analyste électrique électronique (H/F)",
+     "url": "https://jobs.smartrecruiters.com/ALTEN/744000165186365",
+     "context": "Douai, Hauts-de-France, France · Temps plein · Premier emploi"
+    },
+    {
+     "title": "Ingénieur DevOps IA / Cloud GCP (H/F)",
+     "url": "https://jobs.smartrecruiters.com/ALTEN/744000164765844",
+     "context": "Boulogne-Billancourt, IDF, France · Temps plein · Non pertinent"
+    },
+    {
+     "title": "Business Analyst (H/F)",
+     "url": "https://jobs.smartrecruiters.com/ALTEN/744000164558290",
+     "context": "Brest, Brittany, France · Temps plein · Confirmé"
+    },
+    {
+     "title": "IT Business Analyst",
+     "url": "https://jobs.smartrecruiters.com/ALTEN/744000164556920",
+     "context": "Valbonne, Provence-Alpes-Côte d'Azur, France · Contrat · Non pertinent"
+    },
+    {
+     "title": "Data engineer (H/F)",
+     "url": "https://jobs.smartrecruiters.com/ALTEN/744000164519119",
+     "context": "Grenoble, Auvergne-Rhône-Alpes, France · Temps plein · Confirmé"
+    },
+    {
+     "title": "Data Analyst (H/F)",
+     "url": "https://jobs.smartrecruiters.com/ALTEN/744000164336419",
+     "context": "Toulouse, Occitanie, France · Temps plein · Confirmé"
+    },
+    {
+     "title": "Lead Data Engineer - Plateforme Skywise (H/F)",
+     "url": "https://jobs.smartrecruiters.com/ALTEN/744000164063499",
+     "context": "Toulouse, Occitanie, France · Contrat · Confirmé"
+    }
+   ],
+   "json": [
+    "[smartrecruiters] 19 offres avec mots-clés via l'API (ALTEN)"
+   ]
+  },
+  "Expleo": {
+   "links_found": 0,
+   "keyword_matches": 0,
+   "errors": [],
+   "sample_all": [],
+   "sample_matching": [],
+   "json": [
+    "[wttj] 0 offres avec mots-clés via Algolia"
+   ]
+  },
+  "Segula": {
+   "links_found": 0,
+   "keyword_matches": 0,
+   "errors": [],
+   "sample_all": [],
+   "sample_matching": [],
+   "json": [
+    "[wttj] 0 offres avec mots-clés via Algolia"
+   ]
+  },
+  "Société Générale": {
+   "links_found": 57,
+   "keyword_matches": 20,
+   "errors": [],
+   "sample_all": [
+    "Analyste environnemental et social",
+    "Analyste du crédit corporatif",
+    "Analyste Reporting Reglementaire & Fiscalite Operationnelle - H/F",
+    "Analyste principal du crédit corporatif",
+    "Analyste quantitatif risques de marché - périmètre fixed income",
+    "ANALYSTE ESG",
+    "Analyste sur l'incertitude des IA Agentiques",
+    "Analyste Private Equity",
+    "Analyste IA Agentique – Automatisation de stratégies de trading",
+    "Analyste Support aux Opérations de Trading"
+   ],
+   "sample_matching": [
+    {
+     "title": "Analyste environnemental et social",
+     "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-environnemental-et-social-26000N59-fr",
+     "context": "/ces_src_sgcareers/collection_sgcareers/ SOCIETE GENERALE;Société Générale;4737,16;96638,20 gWeb F8xqzPEd7emIl5cn+FdGZg== htm analyste-environnemental-et-social-26000N59-fr c__NoConversion FRANCE;Fran"
+    },
+    {
+     "title": "Analyste du crédit corporatif",
+     "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-du-credit-corporatif-26000NY0-fr",
+     "context": "/ces_src_sgcareers/collection_sgcareers/ gWeb xmNxB5NLomjHjenlgdFH+A== htm analyste-du-credit-corporatif-26000NY0-fr c__NoConversion 84 ces_index_sgcareers 2026-11-25 01:30:13 0.846112 skins/_v10/form"
+    },
+    {
+     "title": "Analyste Reporting Reglementaire & Fiscalite Operationnelle - H/F",
+     "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-reporting-reglementaire-fiscalite-operationnelle-h-f-26000N86-fr",
+     "context": "/ces_src_sgcareers/collection_sgcareers/ SOCIETE GENERALE;Société Générale;2568,27,4412,16,4430,27;83068,31,85497,20,85519,31;COGNOS;Cognos;2315,6;82205,6 gWeb Q2W0Ft8FZq1w/JdQcE5GUw== htm analyste-re"
+    },
+    {
+     "title": "Analyste principal du crédit corporatif",
+     "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-principal-du-credit-corporatif-26000NXZ-fr",
+     "context": "/ces_src_sgcareers/collection_sgcareers/ gWeb 0KmJwsSpYOKUnbIt9337Fw== htm analyste-principal-du-credit-corporatif-26000NXZ-fr c__NoConversion 84 ces_index_sgcareers 2026-11-25 01:30:11 0.844954 skins"
+    },
+    {
+     "title": "Analyste quantitatif risques de marché - périmètre fixed income",
+     "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-quantitatif-risques-de-marche-perimetre-fixed-income-26000NHR-fr",
+     "context": "/ces_src_sgcareers/collection_sgcareers/ SOCIETE GENERALE;Société Générale;4615,16;96232,20 gWeb WcZs0DRpSinOE2RJDTHrsA== htm analyste-quantitatif-risques-de-marche-perimetre-fixed-income-26000NHR-fr "
+    },
+    {
+     "title": "ANALYSTE ESG",
+     "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-esg-26000NPF-fr",
+     "context": "/ces_src_sgcareers/collection_sgcareers/|https://careers.societegenerale.com/offres-d-emploi/analyste-esg-26000NPF-fr /ces_src_sgcareers/collection_sgcareers/ gWeb Kw6aNl7SGa++FfzCRGRnSw== htm analyst"
+    },
+    {
+     "title": "Analyste sur l'incertitude des IA Agentiques",
+     "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-sur-lincertitude-des-ia-agentiques-26000JYE-fr",
+     "context": "/ces_src_sgcareers/collection_sgcareers/ SOCIETE GENERALE;Société Générale;4853,16;96988,20 gWeb wVIOF2dAPt/Hk+yBGkCmrg== {b}Analyste{nb} sur l'incertitude des IA Agentiques;5577,44,42,44,123,44,5191,"
+    },
+    {
+     "title": "Analyste Private Equity",
+     "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-private-equity-26000N0X-fr",
+     "context": "/ces_src_sgcareers/collection_sgcareers/ SOCIETE GENERALE;Société Générale;286,16,494,16,4543,16;77456,20,77676,20,95556,20 gWeb tnro79DnFl08B+Si+kHyfg== {b}Analyste{nb} Private Equity;5222,23,42,23,9"
+    },
+    {
+     "title": "Analyste IA Agentique – Automatisation de stratégies de trading",
+     "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-ia-agentique-automatisation-de-strategies-de-trading-26000N87-fr",
+     "context": "/ces_src_sgcareers/collection_sgcareers/ SOCIETE GENERALE;Société Générale;4769,16;96921,20 gWeb 4iNRrYymBPSdPJn4bYr81w== htm analyste-ia-agentique-automatisation-de-strategies-de-trading-26000N87-fr "
+    },
+    {
+     "title": "Analyste Support aux Opérations de Trading",
+     "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-support-aux-operations-de-trading-26000JEQ-fr",
+     "context": "/ces_src_sgcareers/collection_sgcareers/ gWeb jYcx1bCg+ImNUPhPkhfP1w== {b}Analyste{nb} Support aux Opérations de Trading;6610,42,42,42,130,42,6296,42;138889,47,74054,43,75172,43,103154,43 htm analyste"
+    }
+   ],
+   "json": [
+    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 67, \"Url\": \"search?action=select&resultid=D97E4F9B552B4D3497B3095ECCF7E6CC&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
+    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 67, \"Url\": \"search?action=select&resultid=41602D362B0241EBA9F5440F88749A29&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
+    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 67, \"Url\": \"search?action=select&resultid=BA9E4E05859644A89B015E33B15F2282&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
+    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 67, \"Url\": \"search?action=select&resultid=552B3AA4EEDF4DAB80C9DE5DBBD81455&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
+    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 38, \"Url\": \"search?action=select&resultid=C9F7F4E51565472BB05C36C2FDE4666D&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
+    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 38, \"Url\": \"search?action=select&resultid=F1DA0FB5DEC94DE3A70683B18B319DB5&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
+    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 38, \"Url\": \"search?action=select&resultid=C158A8A2047448E1B477B0E469E0E6DF&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
+    "[json-sans-lien] https://careers.societegenerale.com/search-proxy.php — clés : type, name, display, tooltip, column, items — exemple : {\"type\": \"List\", \"name\": \"ces_box_sgcareers_job_location\", \"display\": \"Location[fr]Localisation\", \"tooltip\": null, \"column\": \"sourcecsv1\", \"items\": [{\"Type\": \"boxlist\", \"Name\": \"IND\", \"Value\": \"\\\"ces_box_sgcareers_job_location;sourcecsv1;ind;IND\\\"\", \"Count\": 38, \"Url\": \"search?action=select&resultid=E8F4BAF2AA1A4815ACFF262604332E6A&item=%22ces_box_sgcareers_job_location%3Bsourcecsv1%3Bind%3BIND%22\", \"Trad\": \"Inde\"}, {\"Type\": \"boxlist\", \"Name\": \"IND_A37\", \"Value\": \"\\\"ces_box_sgcareers_job_locatio",
+    "[json-offres] 10 offres dans https://careers.societegenerale.com/search-proxy.php (ex. « Analyste environnemental et social » → https://careers.societegenerale.com/offres-d-emploi/analyste-environnemental-et-social-26000N59-fr, publiée ?)",
+    "[json-offres] 10 offres dans https://careers.societegenerale.com/search-proxy.php (ex. « Analyste environnemental et social » → https://careers.societegenerale.com/offres-d-emploi/analyste-environnemental-et-social-26000N59-fr, publiée ?)"
    ]
   },
   "Crédit Agricole": {
    "links_found": 33,
-   "keyword_matches": 8,
+   "keyword_matches": 7,
    "errors": [],
    "sample_all": [
-    "Juriste Conseil H/F",
-    "Job de vacances - Lyon H/F",
-    "Conseiller·ère Clientèle Professionnels H/F",
-    "Gestionnaire Technique H/F",
-    "Customer success manager H/F",
-    "Juriste Financier H/F",
-    "Conseiller·ère Clientèle Particuliers H/F",
-    "Conseiller·ère Clientèle Particuliers H/F",
-    "Stage - Assistant(e) Chef de projet IA H/F",
-    "Stage - Assistant(e) Data Scientist - Routage intelligent des prompts H/F"
+    "STAGE - Analyste Coverage - Pôle Banquiers Conseil H/F",
+    "Stage - Chargé(e) de Conformité Transparence fiscale H/F",
+    "STAGE - Sponsoring & Évènementiel Sportif H/F",
+    "STAGE - Chargé d'Affaires Entreprises Adjoint H/F",
+    "CDD - Depositary Operations Officer - Private Equity & Real Estate Solutions M/F",
+    "Développeur(euse) H/F",
+    "Responsable Flux et Services H/F",
+    "Responsable Partenariats H/F",
+    "MIDDLE OFFICER en Volontariat International en Entreprise de 12 mois H/F",
+    "Gestionnaire en financements structurés H/F"
    ],
    "sample_matching": [
     {
-     "title": "Stage - Assistant(e) Data Scientist - Routage intelligent des prompts H/F",
-     "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170477-122-stage---assistante-data-scientist---routage-intelligent-des-prompts-hf-reference--2026-116076--/",
-     "context": "Stage - Assistant(e) Data Scientist - Routage intelligent des prompts H/F Favori Mis à jour le 29/10/2026 Stage Montrouge - France IT, Digital et Data"
+     "title": "STAGE - Analyste Coverage - Pôle Banquiers Conseil H/F",
+     "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170464-3-stage---analyste-coverage---pole-banquiers-conseil-hf-reference--2026-116545--/",
+     "context": "STAGE - Analyste Coverage - Pôle Banquiers Conseil H/F Favori Mis à jour le 04/12/2026 Stage 18 RUE DE LA REPUBLIQUE 69002 LYON - France Finances / Comptabilité / Contrôle de gestion"
     },
     {
-     "title": "Stage - Assistant(e) Data Scientist – Agents pour le développement ML H/F",
-     "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170477-122-stage---assistante-data-scientist--agents-pour-le-developpement-ml-hf-reference--2026-116074--/",
-     "context": "Stage - Assistant(e) Data Scientist – Agents pour le développement ML H/F Favori Mis à jour le 29/10/2026 Stage Montrouge - France IT, Digital et Data"
+     "title": "Analyste Middle Office Support Global Repo & Indexing H/F",
+     "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/577-170479-4-analyste-middle-office-support-global-repo-et-indexing-hf-reference--2026-117872--/",
+     "context": "Analyste Middle Office Support Global Repo & Indexing H/F Favori Mis à jour le 04/12/2026 CDI Montrouge - France Gestion des opérations"
     },
     {
-     "title": "Stage - Assistant(e) Data Ingenieur / Data Analyst – Monitoring des usages et de l'adoption de l'IA H/F",
-     "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170477-122-stage---assistante-data-ingenieur--data-analyst--monitoring-des-usages-et-de-l-adoption-de-l-ia-hf-reference--2026-116071--/",
-     "context": "Stage - Assistant(e) Data Ingenieur / Data Analyst – Monitoring des usages et de l'adoption de l'IA H/F Favori Mis à jour le 29/10/2026 Stage Montrouge - France IT, Digital et Data"
+     "title": "STAGE - Analyste Crédits H/F",
+     "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170463-3-stage---analyste-credits-hf-reference--2026-118015--/",
+     "context": "STAGE - Analyste Crédits H/F Favori Mis à jour le 04/12/2026 Stage HOTEL DES ITALIENS 19 BOULEVARD DES ITALIENS 75002 PARIS - France Analyse financière et économique"
     },
     {
-     "title": "Stage - Assistant(e) Data Scientist – Speech-to-speech en temps réel H/F",
-     "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170477-122-stage---assistante-data-scientist--speech-to-speech-en-temps-reel-hf-reference--2026-116067--/",
-     "context": "Stage - Assistant(e) Data Scientist – Speech-to-speech en temps réel H/F Favori Mis à jour le 29/10/2026 Stage Montrouge - France IT, Digital et Data"
+     "title": "CDD - KYC Analyst H/F",
+     "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/578-170469-136-cdd---kyc-analyst-hf-reference--2026-118014--/",
+     "context": "CDD - KYC Analyst H/F Favori Mis à jour le 04/12/2026 CDD Luxembourg - Luxembourg Conformité / Sécurité financière"
     },
     {
-     "title": "Stage - Assistant(e) Data Scientist – Red-team IA/Sécurité des LLMs H/F",
-     "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170477-122-stage---assistante-data-scientist--red-team-iasecurite-des-llms-hf-reference--2026-116066--/",
-     "context": "Stage - Assistant(e) Data Scientist – Red-team IA/Sécurité des LLMs H/F Favori Mis à jour le 29/10/2026 Stage Montrouge - France IT, Digital et Data"
+     "title": "Business Analyst H/F",
+     "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/577-170477-3-business-analyst-hf-reference--2026-118013--/",
+     "context": "Business Analyst H/F Favori Mis à jour le 04/12/2026 CDI 10 place Oscar Niemeyer 94811 VILLEJUIF Cedex - France IT, Digital et Data"
     },
     {
-     "title": "KYC Analyst H/F",
-     "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/577-170478-136-kyc-analyst-hf-reference--2026-115530--/",
-     "context": "KYC Analyst H/F Favori Mis à jour le 29/10/2026 CDI Montrouge - France Commercial / Relations Clients"
+     "title": "Compensation analyst H/F",
+     "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/577-170475-124-compensation-analyst-hf-reference--2026-116678--/",
+     "context": "Compensation analyst H/F Favori Mis à jour le 04/12/2026 CDI Ile-de-France - France Ressources Humaines"
     },
     {
-     "title": "Data Officer (DM Funds) H/F",
-     "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/578-170479-136-data-officer-dm-funds-hf-reference--2026-115524--/",
-     "context": "Data Officer (DM Funds) H/F Favori Mis à jour le 29/10/2026 CDD Montrouge - France Gestion des opérations"
-    },
-    {
-     "title": "Global Investment Banking Analyst M/F",
-     "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/1478-170466-4-global-investment-banking-analyst-mf--reference--2026-115374--/",
-     "context": "Global Investment Banking Analyst M/F Favori Mis à jour le 29/10/2026 VIE Stockholm - Suède Financement et Investissement"
+     "title": "Client Operations Officer, MDS Pricing, Master Data Services M/F",
+     "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/577-170479-136-client-operations-officer-mds-pricing-master-data-services-mf-reference--2026-116383--/",
+     "context": "Client Operations Officer, MDS Pricing, Master Data Services M/F Favori Mis à jour le 04/12/2026 CDI Putrajaya - Malaisie Gestion des opérations"
     }
    ],
    "json": [
-    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api — exemple : {\"label\": \"Alternance / Apprentissage\", \"code_api\": 1292}",
-    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api — exemple : {\"label\": \"Alternance / Apprentissage\", \"code_api\": 1292}",
     "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api, parentCode — exemple : {\"label\": \"Achat\", \"code_api\": 170460, \"parentCode\": 342}",
-    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api, parent_code — exemple : {\"label\": \"Antilles\", \"code_api\": 192426, \"parent_code\": 79}",
-    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api — exemple : {\"label\": \"Inférieur à Bac\", \"code_api\": 191976}",
     "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api, parent_code — exemple : {\"label\": \"Afrique\", \"code_api\": 19, \"parent_code\": null}",
-    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api — exemple : {\"label\": \"0 - 2 ans\", \"code_api\": 580}",
-    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api, parentCode — exemple : {\"label\": \"Achat\", \"code_api\": 170460, \"parentCode\": 342}",
     "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api, parent_code — exemple : {\"label\": \"Antilles\", \"code_api\": 192426, \"parent_code\": 79}",
-    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api — exemple : {\"label\": \"0 - 2 ans\", \"code_api\": 580}"
+    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api — exemple : {\"label\": \"Alternance / Apprentissage\", \"code_api\": 1292}",
+    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api — exemple : {\"label\": \"0 - 2 ans\", \"code_api\": 580}",
+    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api — exemple : {\"label\": \"Inférieur à Bac\", \"code_api\": 191976}",
+    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api, parentCode — exemple : {\"label\": \"Amundi\", \"code_api\": 124, \"parentCode\": null}",
+    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api, parent_code — exemple : {\"label\": \"Albanie\", \"code_api\": 27, \"parent_code\": 22}",
+    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api, parent_code — exemple : {\"label\": \"Antilles\", \"code_api\": 192426, \"parent_code\": 79}",
+    "[json-sans-lien] https://groupecreditagricole.jobs/wp-admin/admin-ajax.php — clés : label, code_api, parent_code — exemple : {\"label\": \"Afrique\", \"code_api\": 19, \"parent_code\": null}"
    ]
   },
   "BPCE": {
-   "links_found": 1562,
-   "keyword_matches": 102,
+   "links_found": 1523,
+   "keyword_matches": 122,
    "errors": [],
    "sample_all": [
-    "Conseiller Clientèle Particuliers Expérimenté H/F",
-    "Starszy Doradca / Starsza Doradczyni ds. Leasingu",
-    "Conseiller(ère) en Financements, Spécialiste Leasing (h/f)",
+    "Inside Sales Representative – Industrial Equipment",
     "Starszy Doradca / Starsza Doradczyni ds. Leasingu",
     "Starszy Doradca / Starsza Doradczyni ds. Leasingu",
-    "Senior Documentation Specialist",
-    "IT Data Architect (F/H)",
-    "International Coordination - Acquisition and Strategic Finance (F/H)",
-    "Conseiller Clientèle Particuliers H/F",
-    "Chargé d’Affaires Professionnels – H/F"
+    "Starszy Doradca / Starsza Doradczyni ds. Leasingu",
+    "International Coordination - Corporate Acquisition and Leverage Finance (F/H)",
+    "Gestionnaire de Clientèle Patrimoniale (F/H)",
+    "Stage - 6 mois - PMO/Gestion portefeuille projets IT F/H",
+    "Conseiller de Clientèle (H/F)",
+    "Conseiller de Clientèle (H/F)",
+    "Manager Assistance et Expérience Réseaux F/H - Lens"
    ],
    "sample_matching": [
     {
-     "title": "IT Data Architect (F/H)",
-     "url": "https://recrutement.bpce.fr/job/it-data-architect-f-h",
-     "context": "157343 18717 18717 18717 1793261406 CHANNELNATIXIS IT Data Architect (F/H) 2026-08-28 2026-08-28 12:10: 1787919007 Informatique Architecte technique OHX03 Natixis CIB France CDI /job/it-data-architect"
+     "title": "Stage - Analyste Investissement (F/H) - OTOKTONE 3i",
+     "url": "https://recrutement.bpce.fr/job/stage-analyste-investissement-f-h-otoktone-3i",
+     "context": "162556 Stage - Analyste Investissement (F/H) - OTOKTONE 3i Banque Populaire Grand Ouest Stage sup à 2 mois /job/stage-analyste-investissement-f-h-otoktone-3i Découvrir _self SAINT HERBLAIN 44800 SAINT"
     },
     {
-     "title": "Analyste Risques de Crédits CDD (F/H) - Rennes (35)",
-     "url": "https://recrutement.bpce.fr/job/analyste-risques-de-credits-cdd-f-h-rennes-35",
-     "context": "161230 Analyste Risques de Crédits CDD (F/H) - Rennes (35) Banque Populaire Grand Ouest CDD /job/analyste-risques-de-credits-cdd-f-h-rennes-35 Découvrir _self SAINT GREGOIRE 35760 SAINT GREGOIRE 48.14"
+     "title": "Analyste souscription de prêt immobilier (F/H)",
+     "url": "https://recrutement.bpce.fr/job/analyste-souscription-de-pret-immobilier-f-h",
+     "context": "162406 Analyste souscription de prêt immobilier (F/H) LIX14 BPCE Compagnie Europeenne de Garanties et Cautions CDI /job/analyste-souscription-de-pret-immobilier-f-h Découvrir _self Saint-Grégoire 3576"
     },
     {
-     "title": "STAGE - QA analyst (F/H) - PARIS",
-     "url": "https://recrutement.bpce.fr/job/stage-qa-analyst-f-h-paris",
-     "context": "160975 STAGE - QA analyst (F/H) - PARIS OIX08 BPCE Solutions Informatiques Stage sup à 2 mois /job/stage-qa-analyst-f-h-paris Découvrir _self Paris 75013 Paris 48.830919 2.376158"
+     "title": "Analyste transition et décarbonation, Chef de projet ESG (F/H)",
+     "url": "https://recrutement.bpce.fr/job/analyste-transition-et-decarbonation-chef-de-projet-esg-f-h",
+     "context": "162632 Analyste transition et décarbonation, Chef de projet ESG (F/H) QDX04 BPCE SA CDI /job/analyste-transition-et-decarbonation-chef-de-projet-esg-f-h Découvrir _self Paris 75013 Paris 48.833045 2.3"
     },
     {
-     "title": "Analyste Risques (H/F)",
-     "url": "https://recrutement.bpce.fr/job/analyste-risques-h-f",
-     "context": "159992 Analyste Risques (H/F) Caisse d'Epargne Hauts de France CDI /job/analyste-risques-h-f Découvrir _self Lille 59800 Lille 50.634845 3.080072"
+     "title": "Data Analyst (f/h)",
+     "url": "https://recrutement.bpce.fr/job/data-analyst-f-h-2",
+     "context": "162631 Data Analyst (f/h) Banque Populaire du Sud CDD /job/data-analyst-f-h-2 Découvrir _self MONTPELLIER MONTPELLIER 43.605445 3.876137"
     },
     {
-     "title": "Data Scientist junior – Data & IA (F/H) – CDD 6 mois",
-     "url": "https://recrutement.bpce.fr/job/data-scientist-junior-data-ia-f-h-cdd-6-mois",
-     "context": "161199 Data Scientist junior – Data &amp; IA (F/H) – CDD 6 mois Natixis CIB France CDD /job/data-scientist-junior-data-ia-f-h-cdd-6-mois Découvrir _self Paris Ile-de-France Paris France Paris"
+     "title": "Data Engineer IA / GenAI F/H",
+     "url": "https://recrutement.bpce.fr/job/data-engineer-ia-genai-f-h",
+     "context": "162622 Data Engineer IA / GenAI F/H DTB01 ONEY CDI /job/data-engineer-ia-genai-f-h Découvrir _self CROIX 59170 CROIX 50.667585 3.1522"
     },
     {
-     "title": "Data Scientist junior – Exploration de cas d’usage Data & IA (F/H) - CDD 6 mois",
-     "url": "https://recrutement.bpce.fr/job/data-scientist-junior-exploration-de-cas-dusage-data-ia-f-h-cdd-6-mois",
-     "context": "161198 Data Scientist junior – Exploration de cas d’usage Data &amp; IA (F/H) - CDD 6 mois Natixis CIB France CDD /job/data-scientist-junior-exploration-de-cas-dusage-data-ia-f-h-cdd-6-mois Découvrir "
+     "title": "Stage - 6 mois - Analyste Risque Marchés F/H",
+     "url": "https://recrutement.bpce.fr/job/stage-6-mois-analyste-risque-marches-f-h",
+     "context": "162601 Stage - 6 mois - Analyste Risque Marchés F/H Natixis CIB France Stage /job/stage-6-mois-analyste-risque-marches-f-h Découvrir _self Paris Ile-de-France Paris France Paris"
     },
     {
-     "title": "Analyste en projections financières - CFP & SWD (F/H) - CDD 6 mois",
-     "url": "https://recrutement.bpce.fr/job/analyste-en-projections-financieres-cfp-swd-f-h-cdd-6-mois",
-     "context": "161197 Analyste en projections financières - CFP &amp; SWD (F/H) - CDD 6 mois Natixis CIB France CDD /job/analyste-en-projections-financieres-cfp-swd-f-h-cdd-6-mois Découvrir _self Paris Ile-de-France"
+     "title": "ANALYSTE RISQUES ALM (F/H)",
+     "url": "https://recrutement.bpce.fr/job/analyste-risques-alm-f-h",
+     "context": "162605 ANALYSTE RISQUES ALM (F/H) LIX18 BPCE SA CDI /job/analyste-risques-alm-f-h Découvrir _self Paris 75013 Paris 48.833045 2.373092"
     },
     {
-     "title": "Market Data & Access Support Engineer",
-     "url": "https://recrutement.bpce.fr/job/market-data-access-support-engineer",
-     "context": "161191 Market Data &amp; Access Support Engineer Natixis CIB North America CDI /job/market-data-access-support-engineer Découvrir _self New York États-Unis New York International New York"
+     "title": "Stage - 6 mois - Analyste Sponsor Coverage F/H",
+     "url": "https://recrutement.bpce.fr/job/stage-6-mois-analyste-sponsor-coverage-f-h",
+     "context": "158758 Stage - 6 mois - Analyste Sponsor Coverage F/H Natixis CIB France Stage /job/stage-6-mois-analyste-sponsor-coverage-f-h Découvrir _self Paris Ile-de-France Paris Paris France Paris"
     },
     {
-     "title": "Analyste Engagements (F/H) - BTP Banque",
-     "url": "https://recrutement.bpce.fr/job/analyste-engagements-f-h-btp-banque",
-     "context": "161176 Analyste Engagements (F/H) - BTP Banque Groupe Crédit Coopératif CDI /job/analyste-engagements-f-h-btp-banque Découvrir _self NANTERRE 92000 NANTERRE 48.89348 2.226498"
+     "title": "Chef de projet Data - F/H",
+     "url": "https://recrutement.bpce.fr/job/chef-de-projet-data-f-h",
+     "context": "162598 Chef de projet Data - F/H DTE01 BPCE SA CDI /job/chef-de-projet-data-f-h Découvrir _self Paris 75013 Paris 48.833045 2.373092"
     },
     {
-     "title": "Stage - Data Analyst Risques (H/F)",
-     "url": "https://recrutement.bpce.fr/job/stage-data-analyst-risques-h-f",
-     "context": "161155 Stage - Data Analyst Risques (H/F) Banque BCP Stage sup à 2 mois /job/stage-data-analyst-risques-h-f Découvrir _self Paris 75001 Paris 48.865045 2.341966"
+     "title": "4611 - ANALYSTE RISQUES ALM",
+     "url": "https://recrutement.bpce.fr/job/4611-analyste-risques-alm",
+     "context": "162584 4611 - ANALYSTE RISQUES ALM LIX18 BPCE SA CDI /job/4611-analyste-risques-alm Découvrir _self Paris 75013 Paris 48.833045 2.373092"
     }
    ],
    "json": [
-    "[json-sans-lien] https://recrutement.bpce.fr/app/wp-json/bpce/v1/elevator/choices/?lang=fr — clés : id, titre, next — exemple : {\"id\": 1, \"titre\": \"La mixité  \", \"next\": 25}",
     "[json-sans-lien] https://recrutement.bpce.fr/app/wp-json/bpce/v1/global/?lang=fr — clés : title, link, submenu — exemple : {\"title\": \"Nous connaître\", \"link\": [], \"submenu\": [{\"title\": \"Découvrir BPCE\", \"link\": [], \"submenu\": [{\"title\": \"Qui sommes-nous ?\", \"link\": {\"url\": \"/le-groupe/decouvrir-bpce/qui-sommes-nous/\", \"title\": \"Qui sommes-nous ?\", \"target\": \"_self\", \"internal\": true}, \"submenu\": []}, {\"title\": \"Rejoindre le Groupe BPCE, c’est s’engager dans une carrière qui a du sens !\", \"link\": {\"url\": \"/le-groupe/decouvrir-bpce/ce-qui-nous-rassemble/\", \"title\": \"Rejoindre le Groupe BPCE, c’est s’engager dans une c",
+    "[json-sans-lien] https://recrutement.bpce.fr/app/wp-json/bpce/v1/elevator/choices/?lang=fr — clés : id, titre, next — exemple : {\"id\": 1, \"titre\": \"La mixité  \", \"next\": 25}",
     "[json-sans-lien] https://recrutement.bpce.fr/app/wp-json/bpce/v1/jobs/popin/alert/?lang=fr — clés : title, id, choices — exemple : {\"title\": \"Famille de métier\", \"id\": \"tax_sector\", \"choices\": [{\"label\": \"--Veuillez sélectionner--\", \"value\": \"veuillez-selectionner\"}, {\"label\": \"Assurance\", \"value\": \"assurance\"}, {\"label\": \"Commercial\", \"value\": \"commercial\"}, {\"label\": \"Digital\", \"value\": \"digital\"}, {\"label\": \"Direction\", \"value\": \"direction\"}, {\"label\": \"Finance & Strategie\", \"value\": \"finance-strategie\"}, {\"label\": \"Finance de Marché\", \"value\": \"finance-de-marche\"}, {\"label\": \"Gestion des Operations et Support clientele\"",
-    "[json-sans-lien] https://recrutement.bpce.fr/app/wp-json/bpce/v1/pages/?lang=fr&_uid=page-270-25b87e4280823 — clés : title, id, choices — exemple : {\"title\": \"Channel\", \"id\": \"tax_channel\", \"choices\": [{\"label\": \"CHANNELNATIXIS\", \"value\": \"channelnatixis\"}, {\"label\": \"Le CFA du Campus BPCE \", \"value\": \"p6bfk026203f3vbqb7v8n8mis\"}, {\"label\": \"Site BPCE\", \"value\": \"q7sfk026203f3vbqb7v8n8mo5\"}]}",
-    "[json-offres] 9 offres dans https://recrutement.bpce.fr/app/wp-json/bpce/v1/search/jobs (ex. « Conseiller Clientèle Particuliers Expérimenté H/F » → https://recrutement.bpce.fr/job/conseiller-clientele-particuliers-experimente-h-f, publiée 2026-10-28)",
-    "[json-offres] 9 offres dans https://recrutement.bpce.fr/app/wp-json/bpce/v1/search/jobs (ex. « Conseiller Clientèle Particuliers Expérimenté H/F » → https://recrutement.bpce.fr/job/conseiller-clientele-particuliers-experimente-h-f, publiée 2026-10-28)",
-    "[json-offres] 1562 offres dans https://recrutement.bpce.fr/app/wp-json/bpce/v1/search/jobs (ex. « Conseiller Clientèle Particuliers Expérimenté H/F » → https://recrutement.bpce.fr/job/conseiller-clientele-particuliers-experimente-h-f, publiée ?)",
+    "[json-sans-lien] https://recrutement.bpce.fr/app/wp-json/bpce/v1/pages/?lang=fr&_uid=page-270-5d6733c27c958 — clés : title, id, choices — exemple : {\"title\": \"Channel\", \"id\": \"tax_channel\", \"choices\": [{\"label\": \"CHANNELNATIXIS\", \"value\": \"channelnatixis\"}, {\"label\": \"Le CFA du Campus BPCE \", \"value\": \"p6bfk026203f3vbqb7v8n8mis\"}, {\"label\": \"Site BPCE\", \"value\": \"q7sfk026203f3vbqb7v8n8mo5\"}]}",
+    "[json-offres] 9 offres dans https://recrutement.bpce.fr/app/wp-json/bpce/v1/search/jobs (ex. « Inside Sales Representative – Industrial Equipment » → https://recrutement.bpce.fr/job/inside-sales-representative-industrial-equipment, publiée 2026-11-10)",
+    "[json-offres] 9 offres dans https://recrutement.bpce.fr/app/wp-json/bpce/v1/search/jobs (ex. « Inside Sales Representative – Industrial Equipment » → https://recrutement.bpce.fr/job/inside-sales-representative-industrial-equipment, publiée 2026-11-10)",
+    "[json-offres] 1523 offres dans https://recrutement.bpce.fr/app/wp-json/bpce/v1/search/jobs (ex. « Inside Sales Representative – Industrial Equipment » → https://recrutement.bpce.fr/job/inside-sales-representative-industrial-equipment, publiée ?)",
     "[json-sans-lien] https://recrutement.bpce.fr/app/wp-json/bpce/v1/global/?lang=fr — clés : title, link, submenu — exemple : {\"title\": \"Nous connaître\", \"link\": [], \"submenu\": [{\"title\": \"Découvrir BPCE\", \"link\": [], \"submenu\": [{\"title\": \"Qui sommes-nous ?\", \"link\": {\"url\": \"/le-groupe/decouvrir-bpce/qui-sommes-nous/\", \"title\": \"Qui sommes-nous ?\", \"target\": \"_self\", \"internal\": true}, \"submenu\": []}, {\"title\": \"Rejoindre le Groupe BPCE, c’est s’engager dans une carrière qui a du sens !\", \"link\": {\"url\": \"/le-groupe/decouvrir-bpce/ce-qui-nous-rassemble/\", \"title\": \"Rejoindre le Groupe BPCE, c’est s’engager dans une c",
     "[json-sans-lien] https://recrutement.bpce.fr/app/wp-json/bpce/v1/elevator/choices/?lang=fr — clés : id, titre, next — exemple : {\"id\": 1, \"titre\": \"La mixité  \", \"next\": 25}",
     "[json-sans-lien] https://recrutement.bpce.fr/app/wp-json/bpce/v1/jobs/popin/alert/?lang=fr — clés : title, id, choices — exemple : {\"title\": \"Famille de métier\", \"id\": \"tax_sector\", \"choices\": [{\"label\": \"--Veuillez sélectionner--\", \"value\": \"veuillez-selectionner\"}, {\"label\": \"Assurance\", \"value\": \"assurance\"}, {\"label\": \"Commercial\", \"value\": \"commercial\"}, {\"label\": \"Digital\", \"value\": \"digital\"}, {\"label\": \"Direction\", \"value\": \"direction\"}, {\"label\": \"Finance & Strategie\", \"value\": \"finance-strategie\"}, {\"label\": \"Finance de Marché\", \"value\": \"finance-de-marche\"}, {\"label\": \"Gestion des Operations et Support clientele\""
    ]
   },
   "AXA": {
-   "links_found": 66,
-   "keyword_matches": 30,
+   "links_found": 107,
+   "keyword_matches": 28,
    "errors": [],
    "sample_all": [
-    "Security Product & Deputy Chapter Manager",
-    "CRM Lead Expert",
-    "Vendor Risk Lead",
-    "Chargé d'études actuarielles/Data Analyst (F/H) - stage",
-    "Chargé d'études actuarielles (F/H) - stage",
-    "Actuaire Data, Modélisation et Pilotage Business - IARD (F/H) - stage",
-    "Chargé d'études actuarielles (F/H) - Stage",
-    "Head of Data Solution - F/H",
-    "Chef de Projets Stratégiques (F/H) - stage",
-    "Technical Reinsurance Accountant"
+    "Chef de Produit Digital Selfcare F/H",
+    "Technical Accountant",
+    "AXA Health International - Deputy Chief Medical Officer – Healthcare F/M",
+    "AXA Health International - Data Scientist Intern F/H",
+    "Stagiaire - Data Scientist -Soft Retraining et recalibration de modèles machine learning actuariels F/H",
+    "Head of Procurement General Expenses & Real Estate",
+    "Ingénieur de compte dommages aux biens (F/H)",
+    "Software Procurement Buyer",
+    "Actuaire Rentabilité en Retraite Collective et Epargne Salariale (F/H)",
+    "Architecte d'Entreprise relation client"
    ],
    "sample_matching": [
     {
-     "title": "Chargé d'études actuarielles/Data Analyst (F/H) - stage",
-     "url": "https://careers.axa.com/jobs/37044",
-     "context": "37044 fr-fr en-us fr-fr 37044 Chargé d'études actuarielles/Data Analyst (F/H) - stage NANTERRE France FR 92727 LAT_LNG 48.8973052 2.2218688 DATA ET IA Full-time Apprenticeship AXA France 2026-10-28T10"
+     "title": "AXA Health International - Data Scientist Intern F/H",
+     "url": "https://careers.axa.com/jobs/38033",
+     "context": "38033 fr-fr en-us fr-fr 38033 AXA Health International - Data Scientist Intern F/H PUTEAUX France FR 92800 LAT_LNG 48.8833824 2.2432019 DATA ET IA Full-time Apprenticeship AXA France 2026-12-04T10:00:"
     },
     {
-     "title": "Actuaire Data, Modélisation et Pilotage Business - IARD (F/H) - stage",
-     "url": "https://careers.axa.com/jobs/37164",
-     "context": "37164 fr-fr en-us fr-fr 37164 Actuaire Data, Modélisation et Pilotage Business - IARD (F/H) - stage NANTERRE France FR 92000 LAT_LNG 48.8973052 2.2218688 ACTUARIAT ET TARIFICATION Full-time Apprentice"
+     "title": "Stagiaire - Data Scientist -Soft Retraining et recalibration de modèles machine learning actuariels F/H",
+     "url": "https://careers.axa.com/jobs/31698",
+     "context": "31698 fr-fr fr-fr 31698 Stagiaire - Data Scientist -Soft Retraining et recalibration de modèles machine learning actuariels F/H SURESNES DIRECT ASSURANCE 3A1314M SURESNES France FR 92150 LAT_LNG 48.86"
     },
     {
-     "title": "Head of Data Solution - F/H",
-     "url": "https://careers.axa.com/jobs/27894",
-     "context": "27894 fr-fr fr-fr 27894 Head of Data Solution - F/H APFR-Malakoff 8-10 rue Paul Vaillant Couturier MALAKOFF France FR 92240 LAT_LNG 48.8117393 2.2988331 DONNÉES ET INTELLIGENCE ARTIFICIELLE Temps plei"
+     "title": "Senior AI Engineer",
+     "url": "https://careers.axa.com/jobs/37811",
+     "context": "37811 fr-fr en-us fr-fr 37811 Senior AI Engineer NANTERRE France FR 92000 LAT_LNG 48.8973052 2.2218688 DATA ET IA Full-time Permanent contract AXA France 2026-12-01T10:00:00+0000 axa-prod-taleo-extern"
     },
     {
-     "title": "Stage - M365 Power Platform, Data and AI intern",
-     "url": "https://careers.axa.com/jobs/29576",
-     "context": "29576 fr-fr en-us fr-fr 29576 Stage - M365 Power Platform, Data and AI intern MATIGNON GIE AXA PARIS France FR 75008 LAT_LNG 48.8452801 2.3518921 TECHNOLOGIES DE L'INFORMATION Temps plein Stage / Alte"
+     "title": "Stagiaire - Data Scientist - Modélisation du risque et analyse de la position concurrentielle F/H",
+     "url": "https://careers.axa.com/jobs/31509",
+     "context": "31509 fr-fr fr-fr 31509 Stagiaire - Data Scientist - Modélisation du risque et analyse de la position concurrentielle F/H SURESNES DIRECT ASSURANCE 3A1314M SURESNES France FR 92150 LAT_LNG 48.8674018 "
     },
     {
-     "title": "Chef de Projet Data (F/H) - stage",
-     "url": "https://careers.axa.com/jobs/37084",
-     "context": "37084 fr-fr en-us fr-fr 37084 Chef de Projet Data (F/H) - stage NANTERRE France FR 92000 LAT_LNG 48.8973052 2.2218688 DATA ET IA Full-time Apprenticeship AXA France 2026-10-22T10:00:00+0000 axa-prod-t"
+     "title": "Stagiaire - Data Scientist - Méthodes de détection des biais et du drift en modélisation du risque F/H",
+     "url": "https://careers.axa.com/jobs/31508",
+     "context": "31508 fr-fr fr-fr 31508 Stagiaire - Data Scientist - Méthodes de détection des biais et du drift en modélisation du risque F/H SURESNES DIRECT ASSURANCE 3A1314M SURESNES France FR 92150 LAT_LNG 48.867"
     },
     {
-     "title": "Senior Pricing Actuary Data Modelling F/H",
-     "url": "https://careers.axa.com/jobs/28300",
-     "context": "28300 fr-fr fr-fr 28300 Senior Pricing Actuary Data Modelling F/H APFR-Malakoff 8-10 rue Paul Vaillant Couturier MALAKOFF France FR 92240 LAT_LNG 48.8117393 2.2988331 SOUSCRIPTION Temps plein Contrat "
+     "title": "Stage – Data Engineer F/H",
+     "url": "https://careers.axa.com/jobs/31502",
+     "context": "31502 fr-fr fr-fr 31502 Stage – Data Engineer F/H SURESNES DIRECT ASSURANCE 3A1314M SURESNES France FR 92150 LAT_LNG 48.8674018 2.2212668 DONNÉES ET INTELLIGENCE ARTIFICIELLE Temps plein Stage / Alter"
     },
     {
-     "title": "Chargé de Projet Pilotage Data (F/H) - stage",
-     "url": "https://careers.axa.com/jobs/36881",
-     "context": "36881 fr-fr en-us fr-fr 36881 Chargé de Projet Pilotage Data (F/H) - stage FONTENAY SOUS BOIS France FR 94120 LAT_LNG 48.851542 2.475907 DATA ET IA Full-time Apprenticeship AXA France 2026-10-21T10:00"
+     "title": "Data Scientist Expert",
+     "url": "https://careers.axa.com/jobs/31266",
+     "context": "31266 en-us en-us 31266 Data Scientist Expert GO_FR ENJOY 81 rue Mstislav Rostropovitch PARIS France FR 75017 LAT_LNG 48.8917694 2.309848 DATA AND AI Full-time Permanent contract AXA Group Operations "
     },
     {
-     "title": "Data Management CoE Lead",
-     "url": "https://careers.axa.com/jobs/29155",
-     "context": "29155 en-us en-us 29155 Data Management CoE Lead GO_FR ENJOY 81 rue Mstislav Rostropovitch PARIS France FR 75017 LAT_LNG 48.8917694 2.309848 DATA AND AI Full-time Permanent contract AXA Group Operatio"
+     "title": "Tech Lead AI Engineer",
+     "url": "https://careers.axa.com/jobs/37359",
+     "context": "37359 fr-fr en-us fr-fr 37359 Tech Lead AI Engineer NANTERRE France FR 92000 LAT_LNG 48.8973052 2.2218688 DATA ET IA Full-time Permanent contract AXA France 2026-11-30T10:00:00+0000 axa-prod-taleo-ext"
     },
     {
-     "title": "Stage - Investment Strategy and Financial Data Analyst",
-     "url": "https://careers.axa.com/jobs/29384",
-     "context": "29384 fr-fr en-us fr-fr 29384 Stage - Investment Strategy and Financial Data Analyst MATIGNON GIE AXA PARIS France FR 75008 LAT_LNG 48.8452801 2.3518921 FINANCE Temps plein Stage / Alternance / Étudia"
+     "title": "Security Monitoring Analyst",
+     "url": "https://careers.axa.com/jobs/31261",
+     "context": "31261 en-us en-us 31261 Security Monitoring Analyst GO_FR ENJOY 81 rue Mstislav Rostropovitch PARIS France FR 75017 LAT_LNG 48.8917694 2.309848 INFORMATION TECHNOLOGY Full-time Permanent contract AXA "
     },
     {
-     "title": "Business Analyst Courtage (F/H) - Stage",
-     "url": "https://careers.axa.com/jobs/36861",
-     "context": "36861 fr-fr en-us fr-fr 36861 Business Analyst Courtage (F/H) - Stage NANTERRE France FR 92727 LAT_LNG 48.8973052 2.2218688 VENTES ET DISTRIBUTION Full-time Apprenticeship AXA France 2026-10-26T10:00:"
+     "title": "Stage Mars 2027 - Data Analyst F/H",
+     "url": "https://careers.axa.com/jobs/28607",
+     "context": "28607 fr-fr fr-fr 28607 Stage Mars 2027 - Data Analyst F/H SURESNES DIRECT ASSURANCE 3A1314M SURESNES France FR 92150 LAT_LNG 48.8674018 2.2212668 DONNÉES ET INTELLIGENCE ARTIFICIELLE Temps plein Stag"
     }
    ],
    "json": [
-    "[json-offres] 10 offres dans https://jobs.axa.com/api/jobs?keywords=data&location=France&page=1&sortBy=posted_date&descending=true (ex. « Security Product & Deputy Chapter Manager » → https://careers.axa.com/jobs/29587, publiée 2026-10-28T15:58:00+00:00)",
-    "[json-offres] 10 offres dans https://jobs.axa.com/api/jobs?keywords=data&location=France&page=2&sortBy=posted_date&descending=true (ex. « Stage - M365 Power Platform, Data and AI intern » → https://careers.axa.com/jobs/29576, publiée 2026-10-22T14:12:00+00:00)",
-    "[json-offres] 10 offres dans https://jobs.axa.com/api/jobs?keywords=analyst&location=France&page=1&sortBy=posted_date&descending=true (ex. « Chargé d'études actuarielles/Data Analyst (F/H) - stage » → https://careers.axa.com/jobs/37044, publiée 2026-10-28T10:00:00+00:00)",
-    "[json-offres] 2 offres dans https://jobs.axa.com/api/jobs?keywords=analyst&location=France&page=2&sortBy=posted_date&descending=true (ex. « Responsable Digital Analytics (F/H) » → https://careers.axa.com/jobs/27418, publiée 2026-09-15T12:35:00+00:00)",
-    "[json-offres] 10 offres dans https://jobs.axa.com/api/jobs?keywords=data&location=Switzerland&page=1&sortBy=posted_date&descending=true (ex. « Senior Mainframe System Engineer (all genders) / Befristet bis 31.12.2030 » → https://careers.axa.com/jobs/28727, publiée 2026-10-28T07:21:00+00:00)",
-    "[json-offres] 2 offres dans https://jobs.axa.com/api/jobs?keywords=data&location=Switzerland&page=2&sortBy=posted_date&descending=true (ex. « Head of Technology & AI, APAC, Europe and ESS » → https://careers.axa.com/jobs/24153, publiée 2026-09-07T05:11:00+00:00)",
-    "[json-offres] 2 offres dans https://jobs.axa.com/api/jobs?keywords=analyst&location=Switzerland&page=1&sortBy=posted_date&descending=true (ex. « Data Analyst Omnichannel Kampagnenmanagement (all genders) » → https://careers.axa.com/jobs/28586, publiée 2026-10-27T06:16:00+00:00)",
-    "[json-offres] 10 offres dans https://jobs.axa.com/api/jobs?keywords=data&location=United%20Kingdom&page=1&sortBy=posted_date&descending=true (ex. « Senior Energy Transition Risk Consultant » → https://careers.axa.com/jobs/27198, publiée 2026-10-28T15:52:00+00:00)",
-    "[json-offres] 10 offres dans https://jobs.axa.com/api/jobs?keywords=data&location=United%20Kingdom&page=2&sortBy=posted_date&descending=true (ex. « Home Emergency & Motor Breakdown Product & Proposition Manager » → https://careers.axa.com/jobs/28627, publiée 2026-10-20T19:06:00+00:00)",
-    "[json-offres] 8 offres dans https://jobs.axa.com/api/jobs?keywords=analyst&location=United%20Kingdom&page=1&sortBy=posted_date&descending=true (ex. « Data Operations Support Analyst » → https://careers.axa.com/jobs/28646, publiée 2026-10-28T11:22:00+00:00)"
+    "[json-offres] 10 offres dans https://jobs.axa.com/api/jobs?keywords=data&location=France&page=1&sortBy=posted_date&descending=true (ex. « Chef de Produit Digital Selfcare F/H » → https://careers.axa.com/jobs/31813, publiée 2026-12-04T15:10:00+00:00)",
+    "[json-offres] 10 offres dans https://jobs.axa.com/api/jobs?keywords=data&location=France&page=2&sortBy=posted_date&descending=true (ex. « Architecte d'Intégration » → https://careers.axa.com/jobs/37013, publiée 2026-12-02T10:00:00+00:00)",
+    "[json-offres] 8 offres dans https://jobs.axa.com/api/jobs?keywords=analyst&location=France&page=1&sortBy=posted_date&descending=true (ex. « Security Monitoring Analyst » → https://careers.axa.com/jobs/31261, publiée 2026-11-26T14:24:00+00:00)",
+    "[json-offres] 10 offres dans https://jobs.axa.com/api/jobs?keywords=analyste&location=France&page=1&sortBy=posted_date&descending=true (ex. « Chef de Produit Digital Selfcare F/H » → https://careers.axa.com/jobs/31813, publiée 2026-12-04T15:10:00+00:00)",
+    "[json-offres] 10 offres dans https://jobs.axa.com/api/jobs?keywords=analyste&location=France&page=2&sortBy=posted_date&descending=true (ex. « Entrepreneur en gestion de patrimoine - 42 » → https://careers.axa.com/jobs/37616, publiée 2026-12-03T10:00:00+00:00)",
+    "[json-offres] 8 offres dans https://jobs.axa.com/api/jobs?keywords=product+builder&location=France&page=1&sortBy=posted_date&descending=true (ex. « Chef de Produit Digital Selfcare F/H » → https://careers.axa.com/jobs/31813, publiée 2026-12-04T15:10:00+00:00)",
+    "[json-offres] 4 offres dans https://jobs.axa.com/api/jobs?keywords=revenue+management&location=France&page=1&sortBy=posted_date&descending=true (ex. « AXA Health International - Deputy Chief Medical Officer – Healthcare F/M » → https://careers.axa.com/jobs/37837, publiée 2026-12-04T10:00:00+00:00)",
+    "[json-offres] 10 offres dans https://jobs.axa.com/api/jobs?keywords=pricing&location=France&page=1&sortBy=posted_date&descending=true (ex. « Senior Underwriter Travel & Cyber F/M (English fluent) » → https://careers.axa.com/jobs/31095, publiée 2026-12-03T10:48:00+00:00)",
+    "[json-offres] 2 offres dans https://jobs.axa.com/api/jobs?keywords=pricing&location=France&page=2&sortBy=posted_date&descending=true (ex. « Senior Tax Expert » → https://careers.axa.com/jobs/28304, publiée 2026-10-05T14:28:00+00:00)",
+    "[json-offres] 10 offres dans https://jobs.axa.com/api/jobs?keywords=ai&location=France&page=1&sortBy=posted_date&descending=true (ex. « AXA Health International - Data Scientist Intern F/H » → https://careers.axa.com/jobs/38033, publiée 2026-12-04T10:00:00+00:00)"
    ]
   },
   "EDF / Enedis": {
@@ -517,184 +1152,171 @@
    "keyword_matches": 0,
    "errors": [],
    "sample_all": [
-    "Chargé d'affaires Génie Civil F/H",
-    "Ingénieure ou ingénieur matériaux F/H - STAGE",
-    "Electrotechnicien F/H",
-    "Electrotechnicien F/H",
-    "Gestionnaire de site Industriel F/H"
+    "Alternance - Electrotechnicien F/H",
+    "Stage Ingénieur(e) modélisation hydraulique F/H",
+    "Alternance - Electrotechnicien F/H",
+    "Alternance - Electrotechnicien F/H",
+    "Alternance - Electrotechnicien travaux sous tension F/H"
    ],
    "sample_matching": [],
    "json": [
-    "[séquence] numéros 182701 à 182780 lus, 5 offres, dernier trouvé 182723"
+    "[séquence] départ 185500, 66 numéros lus, 5 offres, dernier trouvé 185526"
    ]
   },
   "TotalEnergies": {
    "links_found": 200,
-   "keyword_matches": 19,
+   "keyword_matches": 22,
    "errors": [],
    "sample_all": [
-    "Assets Trader – Power & Gas (Europe)",
-    "Engenheiro Júnior de Reservatórios",
-    "Ingénieur séparation des gaz (adsorption) - Débutant H/F",
-    "STAGE - Analyste projet Transformation Finance & IA H/F",
-    "Editorial Manager",
-    "Supporto Area legale - stage",
-    "STAGE - Ingénieur Data et Intelligence Artificielle (69) H/F",
-    "Management Trainee – Rotational (SFS and TM)",
-    "Project Engineer II",
-    "Opérateur (trice) Table 2D Soir"
+    "Contrôleur interne SOFAX BANQUE Débutant - H/F",
+    "Développeur Back-End Python Débutant – H/F",
+    "Lubricants Territory Manager - Network",
+    "CDI - Ingénieur Senior Technologue Instrumentation & Système de Contrôle / ICSS (H/F/X)",
+    "STAGE - Développement de projets renouvelables en Afrique H/F",
+    "Chargé de logistique du Centre de formation & Gestionnaire de Formation Débutant H/F",
+    "Stagiaire - Achats",
+    "Engineering Coordinator",
+    "Junior Designer",
+    "Młodszy Specjalista ds. dokumentacji technicznej"
    ],
    "sample_matching": [
     {
-     "title": "STAGE - Analyste projet Transformation Finance & IA H/F",
-     "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/STAGE-Analyste-projet-Transformation-Finance-IA-H-F/85680",
-     "context": "STAGE - Analyste projet Transformation Finance & IA H/F 28-10-2026 France Stage conventionné TotalEnergies Global Financial Services Postuler"
+     "title": "STAGE - Digitalisation et automatisation des processus supply par l’IA et la Power Platform H/F",
+     "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/STAGE-Digitalisation-et-automatisation-des-processus-supply-par-l-IA-et-la-Power-Platform-H-F/87092",
+     "context": "STAGE - Digitalisation et automatisation des processus supply par l’IA et la Power Platform H/F 04-12-2026 France Stage conventionné TotalEnergies Raffinage Chimie Postuler"
     },
     {
-     "title": "STAGE - Ingénieur Data et Intelligence Artificielle (69) H/F",
-     "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/STAGE-Ing-nieur-Data-et-Intelligence-Artificielle-69-H-F/85672",
-     "context": "STAGE - Ingénieur Data et Intelligence Artificielle (69) H/F 28-10-2026 France Stage conventionné TotalEnergies OneTech Postuler"
+     "title": "Analyste transport - Débutant H/F",
+     "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Analyste-transport-D-butant-H-F/80746",
+     "context": "Analyste transport - Débutant H/F 03-12-2026 France Contrat de professionnalisation temps plein TotalEnergies SE Postuler"
     },
     {
-     "title": "STAGE - Data Science /Ontologie dans la classification documentaire - H/F",
-     "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/STAGE-Data-Science-Ontologie-dans-la-classification-documentaire-H-F/85662",
-     "context": "STAGE - Data Science /Ontologie dans la classification documentaire - H/F 28-10-2026 France Stage conventionné TotalEnergies OneTech Postuler"
+     "title": "STAGE - Climate data analyst for wind energy application H/F",
+     "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/STAGE-Climate-data-analyst-for-wind-energy-application-H-F/86583",
+     "context": "STAGE - Climate data analyst for wind energy application H/F 02-12-2026 France Stage conventionné TotalEnergies OneTech Postuler"
     },
     {
-     "title": "CHAPTER LEAD DATA ENGINEERING - TOTALENERGIES DIGITAL FACTORY",
-     "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/CHAPTER-LEAD-DATA-ENGINEERING-TOTALENERGIES-DIGITAL-FACTORY/85639",
-     "context": "CHAPTER LEAD DATA ENGINEERING - TOTALENERGIES DIGITAL FACTORY 27-10-2026 France CDI TotalEnergies Digital Factory Postuler"
+     "title": "Business Analyst Débutant - H/F",
+     "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Business-Analyst-D-butant-H-F/86574",
+     "context": "Business Analyst Débutant - H/F 02-12-2026 France Contrat de professionnalisation temps plein TotalEnergies SE Postuler"
     },
     {
-     "title": "Quantitative Development & Data Science Intern",
-     "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Quantitative-Development-Data-Science-Intern/85607",
-     "context": "Quantitative Development & Data Science Intern 27-10-2026 Suisse Stage conventionné TotalEnergies Gas & Power Ltd Postuler"
+     "title": "Senior Data Engineer",
+     "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Senior-Data-Engineer/86862",
+     "context": "Senior Data Engineer 01-12-2026 Etats-Unis CDI TotalEnergies Gas & Power North America, Inc. Postuler"
     },
     {
-     "title": "CDI - Analyste de Laboratoire (H/F)",
-     "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/CDI-Analyste-de-Laboratoire-H-F/85596",
-     "context": "CDI - Analyste de Laboratoire (H/F) 27-10-2026 France CDI TotalEnergies Lubrifiants Postuler"
+     "title": "Analyste Trésorerie Débutant - Contrats Engagements et Conformité H/F",
+     "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Analyste-Tr-sorerie-D-butant-Contrats-Engagements-et-Conformit-H-F/85965",
+     "context": "Analyste Trésorerie Débutant - Contrats Engagements et Conformité H/F 01-12-2026 France Contrat de professionnalisation temps plein TotalEnergies SE Postuler"
     },
     {
-     "title": "ACCOUNTING & CREDIT ANALYST",
-     "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/ACCOUNTING-CREDIT-ANALYST/81353",
-     "context": "ACCOUNTING & CREDIT ANALYST 27-10-2026 Tanzanie CDI TotalEnergies Marketing Tanzania Limited Postuler"
+     "title": "VIE – Data Scientist (H/F) – Danemark",
+     "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/VIE-Data-Scientist-H-F-Danemark/86772",
+     "context": "VIE – Data Scientist (H/F) – Danemark 30-11-2026 Danemark VIE TotalEnergies EP Danmark A/S Postuler"
     },
     {
-     "title": "Ingénieur Data Solaire et IA débutant H/F",
-     "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Ing-nieur-Data-Solaire-et-IA-d-butant-H-F/85164",
-     "context": "Ingénieur Data Solaire et IA débutant H/F 26-10-2026 France Contrat de professionnalisation temps plein TotalEnergies OneTech Postuler"
+     "title": "Analyste Coût et Performance",
+     "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Analyste-Co-t-et-Performance/86694",
+     "context": "Analyste Coût et Performance 27-11-2026 Canada CDI HUTCHINSON AERONAUTIQUE & INDUSTRIE LIMITED Postuler"
     },
     {
-     "title": "STAGE Analyste Data & Power Market H/F",
-     "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/STAGE-Analyste-Data-Power-Market-H-F/85144",
-     "context": "STAGE Analyste Data & Power Market H/F 26-10-2026 France Stage conventionné TotalEnergies Renewables Postuler"
+     "title": "VIE – Analyste Back-Office Enterprise (H/F) – Belgique",
+     "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/VIE-Analyste-Back-Office-Enterprise-H-F-Belgique/86666",
+     "context": "VIE – Analyste Back-Office Enterprise (H/F) – Belgique 26-11-2026 Belgique VIE TotalEnergies Power & Gas Belgium Postuler"
     },
     {
-     "title": "BI/DATA Developer",
-     "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/BI-DATA-Developer/85536",
-     "context": "BI/DATA Developer 23-10-2026 Tunisie CDI HUTCHINSON TUNISIE SARL Postuler"
+     "title": "Analyste ESG - Débutant H/F",
+     "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Analyste-ESG-D-butant-H-F/86370",
+     "context": "Analyste ESG - Débutant H/F 25-11-2026 France Contrat de professionnalisation temps plein TotalEnergies SE Postuler"
     }
    ],
    "json": []
   },
   "VINCI (dont ETF)": {
-   "links_found": 0,
-   "keyword_matches": 0,
-   "errors": [],
-   "sample_all": [],
-   "sample_matching": [],
-   "json": [],
-   "page_info": "titre « Vinci Jobs | Recherche », 28 liens <a>",
-   "json_calls": [
-    "GET 200 https://jobs.vinci.com/fr/search-jobs/GetSearchRequestGeoLocation?lat=59.2745&lon=18.0051&IsUsingGeolocation=true&hasHtml5GeoError=false&geoType=ip2ifnohtml5"
-   ]
-  },
-  "Eiffage": {
-   "links_found": 79,
-   "keyword_matches": 15,
+   "links_found": 395,
+   "keyword_matches": 53,
    "errors": [],
    "sample_all": [
-    "Responsable Logistique Data Center (H/F)",
-    "Stage PFE Data Scientist F/H",
-    "Directeur de travaux TCE Data F/H",
-    "Responsable Offre Datacenter (F/H)",
-    "Directeur technique Datacenter F/H",
-    "Technicien d'exploitation maintenance data center Marcoussis 91 F/H",
-    "Responsable d'affaires CVCD/PL projets DATA CENTER F/H",
-    "Chargé de méthodes en data center Marcoussis 91 F/H",
-    "Technicien de maintenance CVC/froid data center Marcoussis 91 F/H",
-    "Responsable d'affaires maintenance data center Bussy Saint-Georges 77 F/H"
+    "Stagiaire Data Analyst – Commercial Data Performance F/H",
+    "Responsable d'affaires Data Center CFO/CFA F/H",
+    "Lyon, Auvergne-Rhône-Alpes, France",
+    "Stagiaire data Analyste Visualisation F/H",
+    "Stagiaire PMO Data/ IA Factory F/H",
+    "REALISATION / TRAVAUX / CONDUITE DE PROJETS",
+    "REALISATION / TRAVAUX / CONDUITE DE PROJETS",
+    "REALISATION / TRAVAUX / CONDUITE DE PROJETS",
+    "Chevilly-Larue, Ile-de-France, France",
+    "Conducteur Travaux Principal Data centers F/H"
    ],
    "sample_matching": [
     {
-     "title": "Responsable Logistique Data Center (H/F)",
-     "url": "https://eiffage.wd3.myworkdayjobs.com/fr-FR/Eiffage_Careers/job/Les-Ulis/Responsable-Logistique-Data-Center--H-F-_JR2026-3963",
-     "context": "Les Ulis"
+     "title": "Stagiaire Data Analyst – Commercial Data Performance F/H",
+     "url": "https://jobs.vinci.com/fr/emploi/nanterre/stagiaire-data-analyst-commercial-data-performance-f-h/1440/45586465984",
+     "context": "Stagiaire Data Analyst – Commercial Data Performance F/H Nanterre, Ile-de-France, France Nanterre, Ile-de-France, France ETUDES DE PRIX / COMMERCIAL ETUDES DE PRIX / COMMERCIAL Convention de stage Enr"
     },
     {
-     "title": "Stage PFE Data Scientist F/H",
-     "url": "https://eiffage.wd3.myworkdayjobs.com/fr-FR/Eiffage_Careers/job/Nanterre/Stage-PFE-Data-Scientist-F-H_JR2026-5568",
-     "context": "Nanterre"
+     "title": "Responsable d'affaires Data Center CFO/CFA F/H",
+     "url": "https://jobs.vinci.com/fr/emploi/nanterre/responsable-d-affaires-data-center-cfo-cfa-f-h/1440/47226767680",
+     "context": "Responsable d'affaires Data Center CFO/CFA F/H Nanterre, Ile-de-France, France Nanterre, Ile-de-France, France ETUDES DE PRIX / COMMERCIAL ETUDES DE PRIX / COMMERCIAL Contrat à durée indéterminée Enre"
     },
     {
-     "title": "Directeur de travaux TCE Data F/H",
-     "url": "https://eiffage.wd3.myworkdayjobs.com/fr-FR/Eiffage_Careers/job/Ormoy/Directeur-de-travaux-TCE-Data-F-H_JR2026-1615",
-     "context": "Ormoy"
+     "title": "Stagiaire data Analyste Visualisation F/H",
+     "url": "https://jobs.vinci.com/fr/emploi/nanterre/stagiaire-data-analyste-visualisation-f-h/1440/44396821824",
+     "context": "Stagiaire data Analyste Visualisation F/H Nanterre, Ile-de-France, France Nanterre, Ile-de-France, France IT / SYSTEMES D'INFORMATION IT / SYSTEMES D'INFORMATION Convention de stage Enregistrer pour p"
     },
     {
-     "title": "Responsable Offre Datacenter (F/H)",
-     "url": "https://eiffage.wd3.myworkdayjobs.com/fr-FR/Eiffage_Careers/job/Le-Mans/Responsable-Offre-Datacenter--F-H-_JR2025-1660",
-     "context": "Le Mans"
+     "title": "Stagiaire PMO Data/ IA Factory F/H",
+     "url": "https://jobs.vinci.com/fr/emploi/nanterre/stagiaire-pmo-data-ia-factory-f-h/1440/47434700928",
+     "context": "Stagiaire PMO Data/ IA Factory F/H Nanterre, Ile-de-France, France Nanterre, Ile-de-France, France INGENIERIE / ETUDES / METHODES INGENIERIE / ETUDES / METHODES Convention de stage Enregistrer pour pl"
     },
     {
-     "title": "Directeur technique Datacenter F/H",
-     "url": "https://eiffage.wd3.myworkdayjobs.com/fr-FR/Eiffage_Careers/job/Le-Mans/Directeur-technique-Datacenter-F-H_JR2026-1619",
-     "context": "Le Mans"
+     "title": "Conducteur Travaux Principal Data centers F/H",
+     "url": "https://jobs.vinci.com/fr/emploi/velizy-villacoublay/conducteur-travaux-principal-data-centers-f-h/1440/45736866432",
+     "context": "Conducteur Travaux Principal Data centers F/H Vélizy-Villacoublay, Ile-de-France, France Vélizy-Villacoublay, Ile-de-France, France REALISATION / TRAVAUX / CONDUITE DE PROJETS REALISATION / TRAVAUX / "
     },
     {
-     "title": "Technicien d'exploitation maintenance data center Marcoussis 91 F/H",
-     "url": "https://eiffage.wd3.myworkdayjobs.com/fr-FR/Eiffage_Careers/job/Marcoussis/Technicien-d-exploitation-maintenance-data-center-Marcoussis-91-F-H_JR2026-3529",
-     "context": "Marcoussis"
+     "title": "Ingénieur Performance Energétique Data Center F/H",
+     "url": "https://jobs.vinci.com/fr/emploi/gennevilliers/ingenieur-performance-energetique-data-center-f-h/1440/46967795264",
+     "context": "Ingénieur Performance Energétique Data Center F/H Gennevilliers, Ile-de-France, France Gennevilliers, Ile-de-France, France INGENIERIE / ETUDES / METHODES INGENIERIE / ETUDES / METHODES Contrat à duré"
     },
     {
-     "title": "Responsable d'affaires CVCD/PL projets DATA CENTER F/H",
-     "url": "https://eiffage.wd3.myworkdayjobs.com/fr-FR/Eiffage_Careers/job/Orsay/Responsable-d-affaires-CVCD-PL-projets-DATA-CENTER-F-H_JR2026-4510",
-     "context": "Orsay"
+     "title": "Responsable d'affaires Data Center F/H",
+     "url": "https://jobs.vinci.com/fr/emploi/ile-de-france/responsable-d-affaires-data-center-f-h/1440/40559686976",
+     "context": "Responsable d'affaires Data Center F/H Ile-de-France, France Ile-de-France, France ETUDES DE PRIX / COMMERCIAL ETUDES DE PRIX / COMMERCIAL Contrat à durée indéterminée Enregistrer pour plus tard"
     },
     {
-     "title": "Chargé de méthodes en data center Marcoussis 91 F/H",
-     "url": "https://eiffage.wd3.myworkdayjobs.com/fr-FR/Eiffage_Careers/job/Marcoussis/Charg-de-mthodes-en-data-center-Marcoussis-91-F-H_JR2026-5305",
-     "context": "Marcoussis"
+     "title": "Chef de Projet – Poste HTB – Data Center F/H",
+     "url": "https://jobs.vinci.com/fr/emploi/rueil/chef-de-projet-poste-htb-data-center-f-h/1440/42493613440",
+     "context": "Chef de Projet – Poste HTB – Data Center F/H Rueil, Ile-de-France, France Rueil, Ile-de-France, France ETUDES DE PRIX / COMMERCIAL ETUDES DE PRIX / COMMERCIAL Contrat à durée indéterminée Enregistrer "
     },
     {
-     "title": "Technicien de maintenance CVC/froid data center Marcoussis 91 F/H",
-     "url": "https://eiffage.wd3.myworkdayjobs.com/fr-FR/Eiffage_Careers/job/Marcoussis/Technicien-de-maintenance-CVC-froid-data-center-Marcoussis-91-F-H_JR2026-3544",
-     "context": "Marcoussis"
+     "title": "PFE – DATA CENTER : Etude de marché et retour d'expérience F/H",
+     "url": "https://jobs.vinci.com/fr/emploi/aubervilliers/pfe-data-center-etude-de-marche-et-retour-d-experience-f-h/1440/42336727488",
+     "context": "PFE – DATA CENTER : Etude de marché et retour d'expérience F/H Aubervilliers, Ile-de-France, France Aubervilliers, Ile-de-France, France ETUDES DE PRIX / COMMERCIAL ETUDES DE PRIX / COMMERCIAL Convent"
     },
     {
-     "title": "Responsable d'affaires maintenance data center Bussy Saint-Georges 77 F/H",
-     "url": "https://eiffage.wd3.myworkdayjobs.com/fr-FR/Eiffage_Careers/job/Bussy-Saint-Georges/Responsable-d-affaires-maintenance-data-center-Bussy-Saint-Georges-77-F-H_JR2026-3542",
-     "context": "Bussy-Saint-Georges"
+     "title": "Data Analyst - 2 stages de fin d'études en pré-embauche F/H",
+     "url": "https://jobs.vinci.com/fr/emploi/nanterre/data-analyst-2-stages-de-fin-d-etudes-en-pre-embauche-f-h/1440/47202885120",
+     "context": "Data Analyst - 2 stages de fin d'études en pré-embauche F/H Nanterre, Ile-de-France, France Nanterre, Ile-de-France, France IT / SYSTEMES D'INFORMATION IT / SYSTEMES D'INFORMATION Convention de stage "
     }
    ],
    "json": [
-    "[workday] 79 offres via l'API"
+    "[json-offres] 50 offres dans https://jobs.vinci.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusUnitType (ex. « Stagiaire Data Analyst – Commercial Data Performance F/H » → https://jobs.vinci.com/fr/emploi/nanterre/stagiaire-data-analyst-commercial-data-performance-f-h/1440/45586465984, publiée ?)",
+    "[json-offres] 50 offres dans https://jobs.vinci.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=2&RecordsPerPage=50&Distance=50&RadiusUnitType (ex. « Administrateur.rice des Ventes F/H » → https://jobs.vinci.com/fr/emploi/nanterre/administrateur-rice-des-ventes-f-h/1440/40299415040, publiée ?)",
+    "[json-offres] 6 offres dans https://jobs.vinci.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusUnitType (ex. « Junior Market Development Analyst F/H » → https://jobs.vinci.com/fr/emploi/nanterre/junior-market-development-analyst-f-h/1440/46674181888, publiée ?)",
+    "[json-offres] 36 offres dans https://jobs.vinci.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusUnitType (ex. « Toulon, Provence-Alpes-Côte d'Azur, France » → https://jobs.vinci.com/fr/emploi/toulon/analyste-documentaire-technique-mco-f-h/1440/46560898432, publiée ?)",
+    "[json-offres] 24 offres dans https://jobs.vinci.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusUnitType (ex. « Product Owner ERP – Matériel et Immobilier F/H » → https://jobs.vinci.com/fr/emploi/nanterre/product-owner-erp-materiel-et-immobilier-f-h/1440/47173542592, publiée ?)",
+    "[json-offres] 50 offres dans https://jobs.vinci.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusUnitType (ex. « Aviation Development Project Manager F/H » → https://jobs.vinci.com/fr/emploi/nanterre/aviation-development-project-manager-f-h/1440/46838359424, publiée ?)",
+    "[json-offres] 50 offres dans https://jobs.vinci.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=2&RecordsPerPage=50&Distance=50&RadiusUnitType (ex. « Analyste Dématérialisation des factures – Digital Finance F/H » → https://jobs.vinci.com/fr/emploi/nanterre/analyste-dematerialisation-des-factures-digital-finance-f-h/1440/46427395840, publiée ?)",
+    "[json-offres] 50 offres dans https://jobs.vinci.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusUnitType (ex. « Aviation Development Project Manager F/H » → https://jobs.vinci.com/fr/emploi/nanterre/aviation-development-project-manager-f-h/1440/46838359424, publiée ?)",
+    "[json-offres] 50 offres dans https://jobs.vinci.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=2&RecordsPerPage=50&Distance=50&RadiusUnitType (ex. « Adjoint(e) Responsable d'affaires Ingénierie & Robotique F/H » → https://jobs.vinci.com/fr/emploi/cournon-d-auvergne/adjoint-e-responsable-d-affaires-ingenierie-and-robotique-f-h/1440/47268368256, publiée ?)",
+    "[json-offres] 7 offres dans https://jobs.vinci.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusUnitType (ex. « AI Engineer - 1 stage de fin d'étude en pré-embauche F/H » → https://jobs.vinci.com/fr/emploi/nanterre/ai-engineer-1-stage-de-fin-d-etude-en-pre-embauche-f-h/1440/43867372736, publiée ?)"
    ]
   },
-  "Bouygues Telecom": {
-   "links_found": 0,
-   "keyword_matches": 0,
-   "errors": [
-    "https://bouyguestelecom-recrute.talent-soft.com/handlers/offerRss.ashx?LCID=1036 → ConnectionError: HTTPSConnectionPool(host='bouyguestelecom-recrute.talent-soft.com', port=443): Max retries exceeded with url: /handlers/offerRss.ashx?LCID=1036 (Caused by NameR"
-   ],
-   "sample_all": [],
-   "sample_matching": [],
-   "json": []
-  },
   "Orange": {
-   "links_found": 56,
-   "keyword_matches": 11,
+   "links_found": 88,
+   "keyword_matches": 43,
    "errors": [],
    "sample_all": [
     "Mentions légales et CGU",
@@ -710,39 +1332,44 @@
    ],
    "sample_matching": [
     {
+     "title": "Data Scientist",
+     "url": "https://orange.jobs/fr/fr/job/ICM-588283/Data-Scientist",
+     "context": "Data Scientist Disponible dans 2 endroits Disponible dans 2 endroits Catégorie: Autre undefined: 588283 undefined: CDI undefined: Temps complet undefined: Orange Business We are recruiting a Data Scie"
+    },
+    {
      "title": "Data Engineer",
      "url": "https://orange.jobs/fr/fr/job/TOB-6575786/Data-Engineer",
      "context": "Data Engineer Associé à 3 catégories Associé à 3 catégories Lieu: OSLO,NORWAY undefined: 6575786 undefined: Autre undefined: Temps complet undefined: Orange Business undefined: Monthly Join our team a"
     },
     {
      "title": "Data Analyst",
-     "url": "https://orange.jobs/fr/fr/job/ICM-588944/Data-Analyst",
-     "context": "Data Analyst Disponible dans 2 endroits Disponible dans 2 endroits Catégorie: Autre undefined: 588944 undefined: CDI undefined: Temps complet undefined: Orange Business Exciting opportunity for a Data"
+     "url": "https://orange.jobs/fr/fr/job/ERC-569820-20136094/Data-Analyst",
+     "context": "Data Analyst Associé à 2 catégories Associé à 2 catégories undefined: Chisinau Lieu: MOLDOVA undefined: 569820-20136094 undefined: CDI undefined: Temps complet undefined: Orange Moldova SA Join us as "
     },
     {
      "title": "Data Scientist",
-     "url": "https://orange.jobs/fr/fr/job/ICM-588283/Data-Scientist",
-     "context": "Data Scientist Disponible dans 2 endroits Disponible dans 2 endroits Catégorie: Autre undefined: 588283 undefined: CDI undefined: Temps complet undefined: Orange Business Take on the role of Data Scie"
+     "url": "https://orange.jobs/fr/fr/job/ERC-605541-20136094/Data-Scientist",
+     "context": "Data Scientist undefined: Warszawa Lieu: WARSZAWA, POLAND Catégorie: Finance undefined: 605541-20136094 undefined: CDI undefined: Temps complet undefined: Orange Polska SA Szukamy doświadczonego Data "
     },
     {
-     "title": "Commercial Analyst",
-     "url": "https://orange.jobs/fr/fr/job/ERC-569973-20136094/Commercial-Analyst",
-     "context": "Commercial Analyst Associé à 2 catégories Associé à 2 catégories Lieu: MOLDOVA undefined: 569973-20136094 undefined: CDI undefined: Temps complet undefined: Orange Moldova SA Become part of our team a"
+     "title": "PO Data IA",
+     "url": "https://orange.jobs/fr/fr/job/ICM-588748/PO-Data-IA",
+     "context": "PO Data IA Disponible dans 2 endroits Disponible dans 2 endroits Catégorie: Project Management undefined: 588748 undefined: CDI undefined: Temps complet undefined: Orange Business Nous recherchons un("
     },
     {
-     "title": "SOC Analyst",
-     "url": "https://orange.jobs/fr/fr/job/ICM-583788/SOC-Analyst",
-     "context": "SOC Analyst Disponible dans 2 endroits Disponible dans 2 endroits Catégorie: Cybersecurité undefined: 583788 undefined: CDI undefined: Temps complet undefined: Orange Business Join our team as a SOC A"
+     "title": "Développeur Data IA",
+     "url": "https://orange.jobs/fr/fr/job/ICM-588749/Développeur-Data-IA",
+     "context": "Développeur Data IA Disponible dans 2 endroits Disponible dans 2 endroits Catégorie: IT & Ingénierie undefined: 588749 undefined: CDI undefined: Temps complet undefined: Orange Business Nous rechercho"
     },
     {
-     "title": "SOC Analyst",
-     "url": "https://orange.jobs/fr/fr/job/ICM-588846/SOC-Analyst",
-     "context": "SOC Analyst Disponible dans 2 endroits Disponible dans 2 endroits Catégorie: IT & Ingénierie undefined: 588846 undefined: CDI undefined: Temps complet undefined: Orange Business We are looking for a S"
+     "title": "Expert Data F/H",
+     "url": "https://orange.jobs/fr/fr/job/IOS-2026-1760/Expert-Data-F-H",
+     "context": "Expert Data F/H Lieu: BORDEAUX,FRANCE Catégorie: Autre undefined: 2026-1760 undefined: CDI undefined: Temps complet undefined: Orange Business undefined: Salaire selon le profil Orange Business est un"
     },
     {
-     "title": "Reporting Analyst",
-     "url": "https://orange.jobs/fr/fr/job/ERC-587483-20136094/Reporting-Analyst",
-     "context": "Reporting Analyst undefined: Chisinau Lieu: MOLDOVA Catégorie: Autre undefined: 587483-20136094 undefined: CDI undefined: Non spécifié undefined: Orange Moldova SA We are recruiting a Reporting Analys"
+     "title": "Data Project Manager",
+     "url": "https://orange.jobs/fr/fr/job/ICM-589336/Data-Project-Manager",
+     "context": "Data Project Manager Disponible dans 2 endroits Disponible dans 2 endroits Catégorie: Project Management undefined: 589336 undefined: CDI undefined: Temps complet undefined: Orange Business We are see"
     },
     {
      "title": "Business Analyst",
@@ -750,286 +1377,125 @@
      "context": "Business Analyst Disponible dans 2 endroits Disponible dans 2 endroits Catégorie: IT & Ingénierie undefined: 588315 undefined: CDI undefined: Temps complet undefined: Orange Business Nous recherchons "
     },
     {
-     "title": "Fraud Analyst",
-     "url": "https://orange.jobs/fr/fr/job/ICM-589226/Fraud-Analyst",
-     "context": "Fraud Analyst Disponible dans 2 endroits Disponible dans 2 endroits Catégorie: Autre undefined: 589226 undefined: CDI undefined: Temps complet undefined: Orange Business Nous recherchons un Analyste d"
-    },
-    {
-     "title": "SOC Analyst",
-     "url": "https://orange.jobs/fr/fr/job/ICM-588151/SOC-Analyst",
-     "context": "SOC Analyst Disponible dans 2 endroits Disponible dans 2 endroits Catégorie: IT & Ingénierie undefined: 588151 undefined: CDI undefined: Temps complet undefined: Orange Business Take on the role of SO"
+     "title": "Margin Analyst",
+     "url": "https://orange.jobs/fr/fr/job/ICM-589788/Margin-Analyst",
+     "context": "Margin Analyst Disponible dans 2 endroits Disponible dans 2 endroits Catégorie: Réseau undefined: 589788 undefined: CDI undefined: Temps complet undefined: Orange Business We are recruiting a Margin A"
     }
    ],
    "json": [
     "[json-offres] 73 offres dans https://orange.jobs/widgets (ex. « Mentions légales et CGU » → https://orange.jobs/fr/fr/mention-legal-et-cgu, publiée ?)",
+    "[json-offres] 73 offres dans https://orange.jobs/widgets (ex. « Mentions légales et CGU » → https://orange.jobs/fr/fr/mention-legal-et-cgu, publiée ?)",
+    "[json-offres] 73 offres dans https://orange.jobs/widgets (ex. « Mentions légales et CGU » → https://orange.jobs/fr/fr/mention-legal-et-cgu, publiée ?)",
+    "[json-offres] 73 offres dans https://orange.jobs/widgets (ex. « Mentions légales et CGU » → https://orange.jobs/fr/fr/mention-legal-et-cgu, publiée ?)",
+    "[json-offres] 73 offres dans https://orange.jobs/widgets (ex. « Mentions légales et CGU » → https://orange.jobs/fr/fr/mention-legal-et-cgu, publiée ?)",
+    "[json-offres] 73 offres dans https://orange.jobs/widgets (ex. « Mentions légales et CGU » → https://orange.jobs/fr/fr/mention-legal-et-cgu, publiée ?)",
+    "[json-offres] 73 offres dans https://orange.jobs/widgets (ex. « Mentions légales et CGU » → https://orange.jobs/fr/fr/mention-legal-et-cgu, publiée ?)",
     "[json-offres] 73 offres dans https://orange.jobs/widgets (ex. « Mentions légales et CGU » → https://orange.jobs/fr/fr/mention-legal-et-cgu, publiée ?)"
    ]
   },
-  "Vodafone Oman": {
-   "links_found": 0,
-   "keyword_matches": 0,
-   "errors": [],
-   "sample_all": [],
-   "sample_matching": [],
-   "json": [],
-   "page_info": "titre « Request Rejected », 1 liens <a>",
-   "json_calls": []
-  },
-  "jobs.ch": {
-   "links_found": 82,
-   "keyword_matches": 67,
-   "errors": [],
-   "sample_all": [
-    "Professor/in für Data Engineering",
-    "Data Engineer (w/m/d)",
-    "PIM & Master Data Specialist (80-100 %)",
-    "Generali Personenversicherung AG",
-    "Senior Consultant - Consulting - Data Management & Governance",
-    "(Senior) Consultant Data & Analytics",
-    "Data Architect 80-100%",
-    "Master Data Administrator (w/m/d) 100%",
-    "Senior Data Engineer",
-    "Principal Data Architect"
-   ],
-   "sample_matching": [
-    {
-     "title": "Professor/in für Data Engineering",
-     "url": "https://www.jobs.ch/fr/offres-emplois/detail/a8bda89a-52cf-419d-8bad-e8250b5dcc47/",
-     "context": "Il y a 2 semaines Professor/in für Data Engineering Lieu de travail : Rapperswil Taux d'activité : 80 – 100% Type de contrat : Durée indéterminée OST - Ostschweizer Fachhochschule Mis en avant Offre p"
-    },
-    {
-     "title": "Data Engineer (w/m/d)",
-     "url": "https://www.jobs.ch/fr/offres-emplois/detail/96509b44-d5da-40cb-8cf6-6ddb06333399/",
-     "context": "Hier Data Engineer (w/m/d) Lieu de travail : Sursee Taux d'activité : 80 – 100% Type de contrat : Durée indéterminée Bison Schweiz AG Nouveau Offre pertinente ?"
-    },
-    {
-     "title": "PIM & Master Data Specialist (80-100 %)",
-     "url": "https://www.jobs.ch/fr/offres-emplois/detail/6d8ea46d-325b-4405-a50e-b5114ddc4284/",
-     "context": "Il y a 3 jours PIM & Master Data Specialist (80-100 %) Lieu de travail : Altendorf Taux d'activité : 80 – 100% Type de contrat : Durée indéterminée Workmanagement AG Candidature simplifiée Offre perti"
-    },
-    {
-     "title": "Senior Consultant - Consulting - Data Management & Governance",
-     "url": "https://www.jobs.ch/fr/offres-emplois/detail/2a950003-8f6c-4b18-b933-614228140b99/",
-     "context": "Il y a 3 semaines Senior Consultant - Consulting - Data Management & Governance Lieu de travail : Zurich Taux d'activité : 100% Type de contrat : Durée indéterminée EY (Ernst & Young AG) Offre pertine"
-    },
-    {
-     "title": "(Senior) Consultant Data & Analytics",
-     "url": "https://www.jobs.ch/fr/offres-emplois/detail/40747050-d331-4fb1-8105-cca61f3b3b45/",
-     "context": "Il y a 4 semaines (Senior) Consultant Data & Analytics Lieu de travail : Zürich Taux d'activité : 80 – 100% Type de contrat : Durée indéterminée ti&m AG Offre pertinente ?"
-    },
-    {
-     "title": "Data Architect 80-100%",
-     "url": "https://www.jobs.ch/fr/offres-emplois/detail/5ba18304-8e80-4b25-a309-994d1263bd6f/",
-     "context": "Avant-hier Data Architect 80-100% Lieu de travail : Gisikon Taux d'activité : 80 – 100% Type de contrat : Durée indéterminée Sabag AG Offre pertinente ?"
-    },
-    {
-     "title": "Master Data Administrator (w/m/d) 100%",
-     "url": "https://www.jobs.ch/fr/offres-emplois/detail/5d2c1cc4-588e-49ca-b21f-a1ce7554d45f/",
-     "context": "La semaine dernière Master Data Administrator (w/m/d) 100% Lieu de travail : Root D4 Taux d'activité : 100% Type de contrat : Durée indéterminée Sealed Air GmbH Offre pertinente ?"
-    },
-    {
-     "title": "Senior Data Engineer",
-     "url": "https://www.jobs.ch/fr/offres-emplois/detail/ad98dd37-053d-41c9-af5b-ca84f62fdcb1/",
-     "context": "Il y a 3 semaines Senior Data Engineer Lieu de travail : Langenthal Taux d'activité : 80 – 100% Type de contrat : Durée indéterminée Avesco Offre pertinente ?"
-    },
-    {
-     "title": "Principal Data Architect",
-     "url": "https://www.jobs.ch/fr/offres-emplois/detail/79ad8494-a4c2-424f-8f3d-30e2c81c5ecb/",
-     "context": "Il y a 2 semaines Principal Data Architect Lieu de travail : Schlieren Taux d'activité : 80 – 100% Type de contrat : Durée indéterminée Zühlke Engineering AG Offre pertinente ?"
-    },
-    {
-     "title": "Data manager clinique",
-     "url": "https://www.jobs.ch/fr/offres-emplois/detail/f758e181-956b-40e7-ba88-bd74d9acf0e7/",
-     "context": "Avant-hier Data manager clinique Lieu de travail : 1004 Lausanne Taux d'activité : 80% Type de contrat : Durée indéterminée Clinique de La Source Offre pertinente ?"
-    }
-   ],
-   "json": []
-  },
-  "jobup.ch": {
-   "links_found": 78,
-   "keyword_matches": 47,
-   "errors": [],
-   "sample_all": [
-    "Business Analyst senior Data (h/f/x) - 80-100%",
-    "Data manager clinique",
-    "Data Analyst (H/F), CDD 12 mois",
-    "ERP, Data Digitalisation Specialist CDI 100 (H/F)",
-    "Online Data Analyst - German speakers in Switzerland",
-    "Marketing Data Scientist",
-    "Stagiaire - Data, IA & Développement",
-    "NAT SEC - Technical Coordinator / Data Specialist - 400 031 (M/F)",
-    "Data Quality Manager (AI)",
-    "Sovereign Data Program Intern"
-   ],
-   "sample_matching": [
-    {
-     "title": "Business Analyst senior Data (h/f/x) - 80-100%",
-     "url": "https://www.jobup.ch/fr/emplois/detail/94dbac24-2b13-40f0-a2a4-2c2db2a8445e/",
-     "context": "Il y a 2 semaines Business Analyst senior Data (h/f/x) - 80-100% Lieu de travail : Lausanne Taux d'activité : 80 – 100% Type de contrat : Durée indéterminée Vaudoise Assurances Offre pertinente ?"
-    },
-    {
-     "title": "Data manager clinique",
-     "url": "https://www.jobup.ch/fr/emplois/detail/8a421378-920f-4521-8252-154730e3b507/",
-     "context": "Il y a 3 jours Data manager clinique Lieu de travail : Lausanne Taux d'activité : 80% Type de contrat : Durée indéterminée Clinique de La Source Offre pertinente ?"
-    },
-    {
-     "title": "Data Analyst (H/F), CDD 12 mois",
-     "url": "https://www.jobup.ch/fr/emplois/detail/4f454c0c-a9e5-48f7-bac0-287795532eaa/",
-     "context": "Il y a 4 jours Data Analyst (H/F), CDD 12 mois Lieu de travail : Les Acacias Taux d'activité : 100% Type de contrat : Temporaire Accès Personnel SA Candidature simplifiée Offre pertinente ?"
-    },
-    {
-     "title": "ERP, Data Digitalisation Specialist CDI 100 (H/F)",
-     "url": "https://www.jobup.ch/fr/emplois/detail/d825b889-f4ff-405c-be2b-d723d200619f/",
-     "context": "Il y a 24 minutes ERP, Data Digitalisation Specialist CDI 100 (H/F) Lieu de travail : Le Landeron Taux d'activité : 100% Type de contrat : Stage Rollomatic SA Candidature simplifiée Nouveau Offre pert"
-    },
-    {
-     "title": "Online Data Analyst - German speakers in Switzerland",
-     "url": "https://www.jobup.ch/fr/emplois/detail/bdeb5475-2eed-422f-b4d4-faa1c16520d8/",
-     "context": "Il y a 3 semaines Online Data Analyst - German speakers in Switzerland Lieu de travail : Zurich Taux d'activité : 100% Type de contrat : Indépendant Telus Digital Offre pertinente ?"
-    },
-    {
-     "title": "Marketing Data Scientist",
-     "url": "https://www.jobup.ch/fr/emplois/detail/eb0fd6ec-fde8-4f4a-b03a-8bd1d99687c8/",
-     "context": "Hier Marketing Data Scientist Lieu de travail : Prilly Taux d'activité : 100% Type de contrat : Durée indéterminée Salt Mobile SA Candidature simplifiée Nouveau Offre pertinente ?"
-    },
-    {
-     "title": "Stagiaire - Data, IA & Développement",
-     "url": "https://www.jobup.ch/fr/emplois/detail/d277dd5c-3004-4128-b287-7caa36785d20/",
-     "context": "Il y a 2 semaines Stagiaire - Data, IA & Développement Lieu de travail : Zürich Taux d'activité : 100% Type de contrat : Temporaire Losinger Marazzi Offre pertinente ?"
-    },
-    {
-     "title": "NAT SEC - Technical Coordinator / Data Specialist - 400 031 (M/F)",
-     "url": "https://www.jobup.ch/fr/emplois/detail/46a7cd7c-fcc0-4cf6-8939-bfd76b2e8d2c/",
-     "context": "Il y a 3 jours NAT SEC - Technical Coordinator / Data Specialist - 400 031 (M/F) Lieu de travail : Le Grand-Saconnex Taux d'activité : 60 – 65% Type de contrat : Temporaire Ecolint Offre pertinente ?"
-    },
-    {
-     "title": "Data Quality Manager (AI)",
-     "url": "https://www.jobup.ch/fr/emplois/detail/3c0f77d5-7f80-47a4-816b-da37540a4f80/",
-     "context": "Il y a 3 semaines Data Quality Manager (AI) Lieu de travail : Wallisellen Taux d'activité : 80 – 100% Type de contrat : Durée indéterminée Migros Bank Offre pertinente ?"
-    },
-    {
-     "title": "Sovereign Data Program Intern",
-     "url": "https://www.jobup.ch/fr/emplois/detail/1cb9f955-33a8-4d95-90c8-3914e04dc201/",
-     "context": "Il y a 2 semaines Sovereign Data Program Intern Lieu de travail : Prilly Taux d'activité : 100% Type de contrat : Stage SICPA SA Offre pertinente ?"
-    }
-   ],
-   "json": []
-  },
-  "Reed (Londres)": {
-   "links_found": 0,
-   "keyword_matches": 0,
-   "errors": [
-    "Reed : pas de clé (secret GitHub REED_API_KEY) — source ignorée"
-   ],
-   "sample_all": [],
-   "sample_matching": [],
-   "json": []
-  },
   "L'Oréal": {
-   "links_found": 0,
-   "keyword_matches": 0,
-   "errors": [],
-   "sample_all": [],
-   "sample_matching": [],
-   "json": []
-  },
-  "Julius Baer": {
-   "links_found": 64,
-   "keyword_matches": 16,
+   "links_found": 102,
+   "keyword_matches": 9,
    "errors": [],
    "sample_all": [
-    "Data Scientist 100% (f/m/d)",
-    "Head Data Office-100% (m/f/d)",
-    "Data Platform Responsible 100% (f/m/d)",
-    "EuroHUB Senior Data Engineer 100% (f/m/d)",
-    "Exposure Management Data Analyst 100% (f/m/d)",
-    "Business & Data Manager – Technology Operating Office - 100% (f/m/d)",
-    "Data Governance & Lifecycle Enablement Lead 80-100% (f/m/d)",
-    "Senior Data Engineer – Data Analytics Platform 80-100% (f/m/d) - (Contract through our external payroll partner with immediate start for 12 months with possible extension)",
-    "Internship: Data Analytics Intern - Product Control 100% (f/m/d) - [6–12-month Internship Programme]",
-    "Test Environment and Data Specialist 100% (f/m/d) (Contract through our external payroll partner with immediate start for 11 months, possible extension)"
+    "Data Product Owner",
+    "Cloud Security Engineer, Data & Agentic Platform",
+    "6-MONTH INTERNSHIP - Starting January 2027 – Data – Master's ½ - €1700/month",
+    "STAGE 6 MOIS - À partir de juillet 2027 – Direction Juridique Conformité : Data Privacy, Cybersécurité & AI – Master 2 ou PPI",
+    "6-MONTH INTERNSHIP - Starting January 2027 – HR Data & AI – Master's ½ - €1700/month",
+    "CDD 12 mois Bioinformatician, Spatial & Single-Cell Multi-omics",
+    "6-MONTH INTERNSHIP - Starting January 2027 – Talent Acquisition – Master's ½ - €1700/month",
+    "EPM Platform Lead – COMPASS & Planning Analytics @ L'Oréal Global Finance",
+    "Senior LCA Methodology Engineer – Ingredients & Bioresources",
+    "CDD 12 MOIS - Proxy Product Owner Bioinformatique - Transformation Digitale Recherche Avancée"
    ],
    "sample_matching": [
     {
-     "title": "Data Scientist 100% (f/m/d)",
-     "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Data-Scientist-100---f-m-d-_r-17167-2",
-     "context": "Zurich r-17167"
+     "title": "Data Product Owner",
+     "url": "https://careers.loreal.com/fr/emploi/paris/data-product-owner/3456/46757027584",
+     "context": "Data Product Owner Paris, Île-de-France, France Sauvegarder l'offre"
     },
     {
-     "title": "Head Data Office-100% (m/f/d)",
-     "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Team-Head---Data-Platform---Analytics-100---m-f-d-_r-16704-2",
-     "context": "Zurich r-16704"
+     "title": "Cloud Security Engineer, Data & Agentic Platform",
+     "url": "https://careers.loreal.com/fr/emploi/saint-ouen/cloud-security-engineer-data-and-agentic-platform/3456/45668731904",
+     "context": "Cloud Security Engineer, Data & Agentic Platform Saint-Ouen, Île-de-France, France Sauvegarder l'offre"
     },
     {
-     "title": "Data Platform Responsible 100% (f/m/d)",
-     "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Data-Platform-Responsible-100---f-m-d-_r-17774-2",
-     "context": "Zurich r-17774"
+     "title": "6-MONTH INTERNSHIP - Starting January 2027 – Data – Master's ½ - €1700/month",
+     "url": "https://careers.loreal.com/fr/emploi/paris/6-month-internship-starting-january-2027-data-master-s-1700-month/3456/43673770368",
+     "context": "6-MONTH INTERNSHIP - Starting January 2027 – Data – Master's ½ - €1700/month Paris, Île-de-France, France Sauvegarder l'offre"
     },
     {
-     "title": "EuroHUB Senior Data Engineer 100% (f/m/d)",
-     "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Madrid/EuroHUB-Senior-Data-Engineer-100---f-m-d-_r-20098-1",
-     "context": "Madrid r-20098"
+     "title": "STAGE 6 MOIS - À partir de juillet 2027 – Direction Juridique Conformité : Data Privacy, Cybersécurité & AI – Master 2 ou PPI",
+     "url": "https://careers.loreal.com/fr/emploi/clichy/stage-6-mois-a-partir-de-juillet-2027-direction-juridique-conformite-data-privacy-cybersecurite-and/3456/45424995520",
+     "context": "STAGE 6 MOIS - À partir de juillet 2027 – Direction Juridique Conformité : Data Privacy, Cybersécurité & AI – Master 2 ou PPI Clichy, Île-de-France, France Sauvegarder l'offre"
     },
     {
-     "title": "Exposure Management Data Analyst 100% (f/m/d)",
-     "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Madrid/Exposure-Management-Data-Analyst-100---f-m-d-_r-20114-1",
-     "context": "Madrid r-20114"
+     "title": "6-MONTH INTERNSHIP - Starting January 2027 – HR Data & AI – Master's ½ - €1700/month",
+     "url": "https://careers.loreal.com/fr/emploi/paris/6-month-internship-starting-january-2027-hr-data-and-ai-master-s-1700-month/3456/46288517376",
+     "context": "6-MONTH INTERNSHIP - Starting January 2027 – HR Data & AI – Master's ½ - €1700/month Paris, Île-de-France, France Sauvegarder l'offre"
     },
     {
-     "title": "Business & Data Manager – Technology Operating Office - 100% (f/m/d)",
-     "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Madrid/Business---Data-Manager---Technology-Operating-Office---100---f-m-d-_r-19459",
-     "context": "Madrid r-19459"
+     "title": "IT Business Analyst WMS Manhattan Active (H/F)",
+     "url": "https://careers.loreal.com/fr/emploi/france/it-business-analyst-wms-manhattan-active-h-f/3456/42700078784",
+     "context": "IT Business Analyst WMS Manhattan Active (H/F) France Sauvegarder l'offre"
     },
     {
-     "title": "Data Governance & Lifecycle Enablement Lead 80-100% (f/m/d)",
-     "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Data-Governance---Lifecycle-Enablement-Lead-80-100---f-m-d-_r-19741-1",
-     "context": "Zurich r-19741"
+     "title": "Stage 6 mois - BAC+3 | Chef de Projet Digital Process & AI Companion - Référencement Matières Premières & Parfums (F/H) - 1300€/ mois",
+     "url": "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/stage-6-mois-bac-3-chef-de-projet-digital-process-and-ai-companion-referencement-matieres-premieres/3456/47407391744",
+     "context": "Stage 6 mois - BAC+3 | Chef de Projet Digital Process & AI Companion - Référencement Matières Premières & Parfums (F/H) - 1300€/ mois Aulnay-sous-Bois, Île-de-France, France Sauvegarder l'offre"
     },
     {
-     "title": "Senior Data Engineer – Data Analytics Platform 80-100% (f/m/d) - (Contract through our external payroll partner with immediate start for 12 months with possible extension)",
-     "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Senior-Data-Engineer---Data-Analytics-Platform-80-100---f-m-d-----Contract-through-our-external-payroll-partner-with-immediate-start-for-12-months-with-possible-extension-_r-19553-1",
-     "context": "Zurich r-19553"
+     "title": "CSIRT Senior Analyst",
+     "url": "https://careers.loreal.com/fr/emploi/saint-ouen/csirt-senior-analyst/3456/46756981056",
+     "context": "CSIRT Senior Analyst Saint-Ouen, Île-de-France, France Sauvegarder l'offre"
     },
     {
-     "title": "Internship: Data Analytics Intern - Product Control 100% (f/m/d) - [6–12-month Internship Programme]",
-     "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Internship--Data-Analytics-Intern---Product-Control-100---f-m-d-----6-12-month-Internship-Programme-_r-19706-2",
-     "context": "Zurich r-19706"
-    },
-    {
-     "title": "Test Environment and Data Specialist 100% (f/m/d) (Contract through our external payroll partner with immediate start for 11 months, possible extension)",
-     "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Test-Environment-and-Data-Specialist-100---f-m-d---Contract-through-our-external-payroll-partner-with-immediate-start-for-11-months--possible-extension-_r-20062-1",
-     "context": "Zurich r-20062"
+     "title": "Senior HR Finance Analyst",
+     "url": "https://careers.loreal.com/fr/emploi/levallois-perret/senior-hr-finance-analyst/3456/43517279808",
+     "context": "Senior HR Finance Analyst Levallois-Perret, Île-de-France, France Sauvegarder l'offre"
     }
    ],
    "json": [
-    "[workday] 64 offres via l'API"
+    "[json-offres] 50 offres dans https://careers.loreal.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusUnit (ex. « Data Product Owner » → https://careers.loreal.com/fr/emploi/paris/data-product-owner/3456/46757027584, publiée ?)",
+    "[json-offres] 6 offres dans https://careers.loreal.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusUnit (ex. « CSIRT Senior Analyst » → https://careers.loreal.com/fr/emploi/saint-ouen/csirt-senior-analyst/3456/46756981056, publiée ?)",
+    "[json-offres] 3 offres dans https://careers.loreal.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusUnit (ex. « Senior HR Finance Analyst » → https://careers.loreal.com/fr/emploi/levallois-perret/senior-hr-finance-analyst/3456/43517279808, publiée ?)",
+    "[json-offres] 11 offres dans https://careers.loreal.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusUnit (ex. « Technicien de production » → https://careers.loreal.com/fr/emploi/caudry/technicien-de-production/3456/47398314048, publiée ?)",
+    "[json-offres] 33 offres dans https://careers.loreal.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusUnit (ex. « Portfolio Manager - Recherche Avancée » → https://careers.loreal.com/fr/emploi/paris/portfolio-manager-recherche-avancee/3456/46884172032, publiée ?)",
+    "[json-offres] 34 offres dans https://careers.loreal.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusUnit (ex. « 6-MONTH INTERNSHIP - Starting January 2027 – HR Data & AI – Master's ½ - €1700/month » → https://careers.loreal.com/fr/emploi/paris/6-month-internship-starting-january-2027-hr-data-and-ai-master-s-1700-month/3456/46288517376, publiée ?)",
+    "[json-offres] 50 offres dans https://careers.loreal.com/fr/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=50&Distance=50&RadiusUnit (ex. « 6-MONTH INTERNSHIP - Starting January 2027 – Learning – Master's ½ - €1700/month » → https://careers.loreal.com/fr/emploi/paris/6-month-internship-starting-january-2027-learning-master-s-1700-month/3456/45617213568, publiée ?)"
    ]
   },
   "UBS": {
-   "links_found": 14,
-   "keyword_matches": 1,
+   "links_found": 16,
+   "keyword_matches": 2,
    "errors": [],
    "sample_all": [
-    "Premium Advisory Specialist",
-    "Wealth Planner",
+    "Intern",
+    "Product Manager – X-Asset Financing Platform",
+    "Registered Client Associate",
+    "Transaction Monitoring Models - Internship",
+    "Group Treasury – Capital and Funding Forecasting Specialist",
+    "Group Treasury – Capital and Funding Forecasting Specialist",
+    "Group Treasury - L&F Management and Forecasting Specialist",
     "Securities Specialist",
-    "Payments & Cash Specialist (Operations)",
-    "Software Engineer / Chapter Lead – Japan Platform",
-    "Corporate Action Specialist",
-    "IB Operations - Securities Specialist",
-    "Research - APAC Equity - SMID Research Associate",
-    "Audit Expert (AO), Group Finance and Group Treasury Audit team",
-    "Collateral Specialist"
+    "Group Treasury – ICAAP & Capital Management Senior Specialist",
+    "Internship in AM Sales Insights & Technology (Data Scientist)"
    ],
    "sample_matching": [
     {
-     "title": "Trade Support Analyst – Australia & New Zealand Equities",
-     "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=352917",
+     "title": "Internship in AM Sales Insights & Technology (Data Scientist)",
+     "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=354994",
+     "context": ""
+    },
+    {
+     "title": "Group Treasury – Liquidity & Funding Management & Forecasting Analyst",
+     "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=350665",
      "context": ""
     }
    ],
    "json": [],
-   "page_info": "titre « Search Jobs at UBS - Experienced professionals - job boards », 67 liens <a>",
+   "page_info": "titre « Search Jobs at UBS - Experienced professionals - job boards », 69 liens <a>",
    "json_calls": [
     "GET 200 https://jobs.ubs.com/TgNewUI/CandidateZone/Ajax/AngularTgsettingLoad?partnerId=25008&siteId=5012",
     "POST 200 https://jobs.ubs.com/TgNewUI/Search/Ajax/HomeSearch",
@@ -1038,144 +1504,130 @@
    ]
   },
   "SIX Group": {
-   "links_found": 48,
-   "keyword_matches": 19,
+   "links_found": 80,
+   "keyword_matches": 18,
    "errors": [],
    "sample_all": [
+    "Senior Data Compliance Officer",
+    "Senior Attestation Specialist",
+    "QA Tester",
+    "Cyber Security Engineer",
     "Product Manager",
-    "Python Software Engineer",
-    "Senior Tax Expert",
-    "Senior Business Analyst",
-    "Working Student Asset Servicing 40-60%",
-    "AI Engineer - AI SDLC Tooling & Guardrails",
-    "AI Engineer Internship",
-    "Analytics Engineer",
-    "Senior Data Acquisition Manager (80-100%)",
-    "Senior Security Platforms Engineer"
+    "Finance Lecturer & Training Coordinator",
+    "Senior Product Manager",
+    "Senior IT Project Manager",
+    "Product Manager",
+    "Senior Tax Expert"
    ],
    "sample_matching": [
     {
-     "title": "Senior Business Analyst",
-     "url": "https://jobs.six-group.com/job/Las-Rozas-de-Madrid-Senior-Business-Analyst/1441842933/",
-     "context": "Senior Business Analyst Senior Business Analyst Las Rozas de Madrid, ES Las Rozas de Madrid, ES"
+     "title": "Senior Data Compliance Officer",
+     "url": "https://jobs.six-group.com/job/Warsaw-Senior-Data-Compliance-Officer/1454711333/",
+     "context": "Senior Data Compliance Officer Senior Data Compliance Officer Warsaw, PL Warsaw, PL"
     },
     {
-     "title": "Senior Data Acquisition Manager (80-100%)",
-     "url": "https://jobs.six-group.com/job/Zurich-Senior-Data-Acquisition-Manager-%2880-100%29/1450317433/",
-     "context": "Senior Data Acquisition Manager (80-100%) Senior Data Acquisition Manager (80-100%) Zurich, CH Zurich, CH"
+     "title": "AI Operations Specialist (80-100%)",
+     "url": "https://jobs.six-group.com/job/Zurich-AI-Operations-Specialist-%2880-100%29/1460756533/",
+     "context": "AI Operations Specialist (80-100%) AI Operations Specialist (80-100%) Zurich, CH Zurich, CH"
     },
     {
-     "title": "Data Transformation Manager",
-     "url": "https://jobs.six-group.com/job/Warsaw-Data-Transformation-Manager/1449676433/",
-     "context": "Data Transformation Manager Data Transformation Manager Warsaw, PL Warsaw, PL"
+     "title": "Fund Data Analyst",
+     "url": "https://jobs.six-group.com/job/Warsaw-Fund-Data-Analyst/1460712333/",
+     "context": "Fund Data Analyst Fund Data Analyst Warsaw, PL Warsaw, PL"
     },
     {
-     "title": "Data Quality Analyst",
-     "url": "https://jobs.six-group.com/job/Warsaw-Data-Quality-Analyst/1449916133/",
-     "context": "Data Quality Analyst Data Quality Analyst Warsaw, PL Warsaw, PL"
+     "title": "Real-time Data Service Specialist",
+     "url": "https://jobs.six-group.com/job/Warsaw-Real-time-Data-Service-Specialist/1460115333/",
+     "context": "Real-time Data Service Specialist Real-time Data Service Specialist Warsaw, PL Warsaw, PL"
     },
     {
-     "title": "Data Analyst",
-     "url": "https://jobs.six-group.com/job/Las-Rozas-de-Madrid-Data-Analyst/1439649333/",
-     "context": "Data Analyst Data Analyst Las Rozas de Madrid, ES Las Rozas de Madrid, ES"
+     "title": "Data Licensing Specialist",
+     "url": "https://jobs.six-group.com/job/London-Data-Licensing-Specialist/1460235133/",
+     "context": "Data Licensing Specialist Data Licensing Specialist London, GB London, GB"
     },
     {
-     "title": "Data Analyst",
-     "url": "https://jobs.six-group.com/job/Singapore-Data-Analyst/1448871033/",
-     "context": "Data Analyst Data Analyst Singapore, SG Singapore, SG"
+     "title": "Data Engineer, Databricks Platform & Cloud",
+     "url": "https://jobs.six-group.com/job/Las-Rozas-de-Madrid-Data-Engineer%2C-Databricks-Platform-&-Cloud/1459295633/",
+     "context": "Data Engineer, Databricks Platform & Cloud Data Engineer, Databricks Platform & Cloud Las Rozas de Madrid, ES Las Rozas de Madrid, ES"
     },
     {
-     "title": "Customer Support Agent & Market Data Platform Specialist",
-     "url": "https://jobs.six-group.com/job/Copenhagen-Customer-Support-Agent-&-Market-Data-Platform-Specialist/1448413133/",
-     "context": "Customer Support Agent & Market Data Platform Specialist Customer Support Agent & Market Data Platform Specialist Copenhagen, DK Copenhagen, DK"
+     "title": "Data Scientist - LLM & AI Extraction",
+     "url": "https://jobs.six-group.com/job/Las-Rozas-de-Madrid-Data-Scientist-LLM-&-AI-Extraction/1459290333/",
+     "context": "Data Scientist - LLM & AI Extraction Data Scientist - LLM & AI Extraction Las Rozas de Madrid, ES Las Rozas de Madrid, ES"
     },
     {
      "title": "Business Analyst",
-     "url": "https://jobs.six-group.com/job/Warsaw-Business-Analyst/1448087833/",
-     "context": "Business Analyst Business Analyst Warsaw, PL Warsaw, PL"
+     "url": "https://jobs.six-group.com/job/Luxembourg-Business-Analyst/1459288533/",
+     "context": "Business Analyst Business Analyst Luxembourg, LU Luxembourg, LU"
     },
     {
-     "title": "Data Licensing Specialist (100%)",
-     "url": "https://jobs.six-group.com/job/Zurich-Data-Licensing-Specialist-%28100%29/1448061833/",
-     "context": "Data Licensing Specialist (100%) Data Licensing Specialist (100%) Zurich, CH Zurich, CH"
+     "title": "Data Engineer, Funds Data Products & Data Quality",
+     "url": "https://jobs.six-group.com/job/Las-Rozas-de-Madrid-Data-Engineer%2C-Funds-Data-Products-&-Data-Quality/1459287733/",
+     "context": "Data Engineer, Funds Data Products & Data Quality Data Engineer, Funds Data Products & Data Quality Las Rozas de Madrid, ES Las Rozas de Madrid, ES"
     },
     {
-     "title": "CMC Data & Process Governance Manager",
-     "url": "https://jobs.six-group.com/job/Warsaw-CMC-Data-&-Process-Governance-Manager/1447459033/",
-     "context": "CMC Data & Process Governance Manager CMC Data & Process Governance Manager Warsaw, PL Warsaw, PL"
+     "title": "Senior Market Data Sales Manager (80-100%)",
+     "url": "https://jobs.six-group.com/job/Zurich-Senior-Market-Data-Sales-Manager-%2880-100%29/1458546933/",
+     "context": "Senior Market Data Sales Manager (80-100%) Senior Market Data Sales Manager (80-100%) Zurich, CH Zurich, CH"
     }
    ],
    "json": []
   },
   "Advanzia Bank": {
-   "links_found": 12,
-   "keyword_matches": 3,
+   "links_found": 7,
+   "keyword_matches": 1,
    "errors": [],
    "sample_all": [
-    "Customers Service & Complaints Officer – German Speaker",
     "Customer Service Trainee – Internship opportunities for German speakers",
     "Customer Service Trainee – Italian & Spanish speaker",
-    "Corporate Finance Analyst",
+    "Customer Service & Complaints Trainee – German speaker",
     "Financial Reporting Analyst",
-    "Junior Data Analyst",
-    "Payment Systems & Automation Associate Director",
     "Risk Management Officer",
-    "Internal Audit Officer (full/part-time)",
-    "Azure DevOps Infrastructure-as-Code Engineer"
+    "Azure DevOps Infrastructure-as-Code Engineer",
+    "Compliance Trainee"
    ],
    "sample_matching": [
     {
-     "title": "Corporate Finance Analyst",
-     "url": "https://www.advanzia.com/en/job/corporate-finance-analyst",
-     "context": "Customers Service & Complaints Officer – German Speaker Customer Service Customer Service Customer Service Trainee – Internship opportunities for German speakers Customer Service Customer Service Cust"
-    },
-    {
      "title": "Financial Reporting Analyst",
      "url": "https://www.advanzia.com/en/job/financial-reporting-analyst",
-     "context": "Customers Service & Complaints Officer – German Speaker Customer Service Customer Service Customer Service Trainee – Internship opportunities for German speakers Customer Service Customer Service Cust"
-    },
-    {
-     "title": "Junior Data Analyst",
-     "url": "https://www.advanzia.com/en/job/junior-data-analyst",
-     "context": "Customers Service & Complaints Officer – German Speaker Customer Service Customer Service Customer Service Trainee – Internship opportunities for German speakers Customer Service Customer Service Cust"
+     "context": "Our vacancies Customer Service Trainee – Internship opportunities for German speakers Customer Service Customer Service Customer Service Trainee – Italian & Spanish speaker Customer Service Customer S"
     }
    ],
    "json": [
     "[json-sans-lien] https://mkiw82r3.apicdn.sanity.io/v2025-09-20/data/query/production?query=%0A++*%5B_type+%3D%3D+%22navigation%22+%26%26+ — clés : internalLink, label, openInNewTab, submenu, url — exemple : {\"internalLink\": {\"slug\": {\"_type\": \"slug\", \"current\": \"private-customers\"}}, \"label\": \"Private  customers\", \"openInNewTab\": false, \"submenu\": null, \"url\": null}",
     "[json-sans-lien] https://tiles.openfreemap.org/planet — clés : class, ele, ele_ft, iata, icao, name, name:af, name:am, name:ar, name:az, name:be, name:bg, name:bn, name:br, name:bs, name:ca, name:co, name:cs, name:cy, name:da, name:de, name:el, name:en, name:eo, name:es — exemple : {\"class\": \"String\", \"ele\": \"Number\", \"ele_ft\": \"Number\", \"iata\": \"String\", \"icao\": \"String\", \"name\": \"String\", \"name:af\": \"String\", \"name:am\": \"String\", \"name:ar\": \"String\", \"name:az\": \"String\", \"name:be\": \"String\", \"name:bg\": \"String\", \"name:bn\": \"String\", \"name:br\": \"String\", \"name:bs\": \"String\", \"name:ca\": \"String\", \"name:co\": \"String\", \"name:cs\": \"String\", \"name:cy\": \"String\", \"name:da\": \"String\", \"name:de\": \"String\", \"name:el\": \"String\", \"name:en\": \"String\", \"name:eo\": \"String\", \"name:es\": "
+   ],
+   "page_info": "titre « Careers · Advanzia Bank S.A. », 53 liens <a>",
+   "json_calls": [
+    "GET 200 https://mkiw82r3.apicdn.sanity.io/v2025-09-20/data/query/production?query=%0A++*%5B_type+%3D%3D+%22navigation%22+%26%26+type+%3D%3D+%24type+%26%26+language+%3D%3D+%24language%5D%5B0%5D%7B%0A++++title%2C%0A++++type%2C%0A++++language%2C%0A++++items%5B%",
+    "GET 200 https://mkiw82r3.apicdn.sanity.io/v2025-09-20/data/query/production?query=%0A++++++++++*%5B_type+%3D%3D+%22translation%22%5D+%7B%0A++++++++++++key%2C%0A++++++++++++en%0A++++++++++%7D%0A++++++++&returnQuery=false&perspective=published",
+    "GET 200 https://advanzia.containers.piwik.pro/8cf81d25-2866-41cd-9aae-76c888e5bff7/privacy-templates.json",
+    "GET 200 https://tiles.openfreemap.org/styles/positron",
+    "GET 200 https://tiles.openfreemap.org/sprites/ofm_f384/ofm.json",
+    "GET 200 https://tiles.openfreemap.org/planet"
    ]
   },
   "ING": {
-   "links_found": 27,
-   "keyword_matches": 27,
+   "links_found": 84,
+   "keyword_matches": 54,
    "errors": [],
    "sample_all": [
-    "Data Analist",
     "Data Analyst (Data Modelling)",
-    "Data Governance Expert",
     "Data Governance Circle Lead, Scalable Data Services",
-    "Data Modeling Analyst",
+    "Data Quality Expert",
     "Data Protection Professional",
-    "Principal Data Scientist",
-    "Data Analyst (Credit Risk)",
-    "Data Quality Expert II",
-    "Data Analyst / Data Modeler | GKYC @ING Hubs Romania"
+    "Data Analyst",
+    "Associate, Data Governance Expert",
+    "Data Analyst / Data Modeler | GKYC @ING Hubs Romania",
+    "Data Scientist Specialist",
+    "Senior Data Analyst (GenAI)",
+    "Compliance Data Methodology"
    ],
    "sample_matching": [
-    {
-     "title": "Data Analist",
-     "url": "https://careers.ing.com/en/job/amsterdam/data-analist/3121/46369312128",
-     "context": "Data Analist Amsterdam, Netherlands Data Analysis Full time Professional ING Bank Save for Later Show job"
-    },
     {
      "title": "Data Analyst (Data Modelling)",
      "url": "https://careers.ing.com/en/job/makati-city/data-analyst-data-modelling/3121/46281037632",
      "context": "Data Analyst (Data Modelling) Makati City, Philippines Customer Journey Full time Professional ING Hubs Save for Later Show job"
-    },
-    {
-     "title": "Data Governance Expert",
-     "url": "https://careers.ing.com/en/job/singapore/data-governance-expert/3121/46155027200",
-     "context": "Data Governance Expert Singapore, Singapore Data Governance Full time Professional ING Bank Save for Later Show job"
     },
     {
      "title": "Data Governance Circle Lead, Scalable Data Services",
@@ -1183,109 +1635,56 @@
      "context": "Data Governance Circle Lead, Scalable Data Services Makati City, Philippines Data Governance Full time Professional ING Hubs Save for Later Show job"
     },
     {
-     "title": "Data Modeling Analyst",
-     "url": "https://careers.ing.com/en/job/makati-city/data-modeling-analyst/3121/43998316160",
-     "context": "Data Modeling Analyst Makati City, Philippines Meta Data Management & Data Modelling Full time Professional ING Hubs Save for Later Show job"
+     "title": "Data Quality Expert",
+     "url": "https://careers.ing.com/en/job/makati-city/data-quality-expert/3121/47050049472",
+     "context": "Data Quality Expert Makati City, Philippines Data Governance Full time Professional ING Hubs Save for Later Show job"
     },
     {
      "title": "Data Protection Professional",
-     "url": "https://careers.ing.com/en/job/makati-city/data-protection-professional/3121/45386467904",
+     "url": "https://careers.ing.com/en/job/makati-city/data-protection-professional/3121/44659393920",
      "context": "Data Protection Professional Makati City, Philippines Data Governance Full time Professional ING Hubs Save for Later Show job"
     },
     {
-     "title": "Principal Data Scientist",
-     "url": "https://careers.ing.com/en/job/istanbul/principal-data-scientist/3121/31474962112",
-     "context": "Principal Data Scientist Istanbul, Turkiye Data Science Full time Professional ING Hubs Save for Later Show job"
+     "title": "Data Analyst",
+     "url": "https://careers.ing.com/en/job/slovakia/data-analyst/3121/46995907136",
+     "context": "Data Analyst Slovakia Customer Loyalty Full time Professional ING Hubs Save for Later Show job"
     },
     {
-     "title": "Data Analyst (Credit Risk)",
-     "url": "https://careers.ing.com/en/job/city-of-taguig/data-analyst-credit-risk/3121/45167336448",
-     "context": "Data Analyst (Credit Risk) City of Taguig, Philippines Data Analysis Full time Starter / Graduate ING Hubs Save for Later Show job"
-    },
-    {
-     "title": "Data Quality Expert II",
-     "url": "https://careers.ing.com/en/job/makati-city/data-quality-expert-ii/3121/46185946624",
-     "context": "Data Quality Expert II Makati City, Philippines Data Governance Full time Professional ING Hubs Save for Later Show job"
+     "title": "Associate, Data Governance Expert",
+     "url": "https://careers.ing.com/en/job/singapore/associate-data-governance-expert/3121/46155027200",
+     "context": "Associate, Data Governance Expert Singapore, Singapore Data Governance Full time Professional ING Bank Save for Later Show job"
     },
     {
      "title": "Data Analyst / Data Modeler | GKYC @ING Hubs Romania",
      "url": "https://careers.ing.com/en/job/bucharest/data-analyst-data-modeler-gkyc-ing-hubs-romania/3121/46193006464",
      "context": "Data Analyst / Data Modeler | GKYC @ING Hubs Romania Bucharest, Romania Meta Data Management & Data Modelling Full time Professional ING Hubs Save for Later Show job"
+    },
+    {
+     "title": "Data Scientist Specialist",
+     "url": "https://careers.ing.com/en/job/silesia/data-scientist-specialist/3121/46131517440",
+     "context": "Data Scientist Specialist Poland Data Science Full time Professional ING Bank Save for Later Show job"
+    },
+    {
+     "title": "Senior Data Analyst (GenAI)",
+     "url": "https://careers.ing.com/en/job/istanbul/senior-data-analyst-genai/3121/46208587072",
+     "context": "Senior Data Analyst (GenAI) Istanbul, Turkiye Data Analysis Full time Professional ING Hubs Save for Later Show job"
+    },
+    {
+     "title": "Compliance Data Methodology",
+     "url": "https://careers.ing.com/en/job/warsaw/compliance-data-methodology/3121/47255012864",
+     "context": "Compliance Data Methodology Warsaw, Poland Regulatory Compliance Full time Professional ING Hubs Save for Later Show job"
     }
    ],
    "json": [
     "[json-sans-lien] https://sidebar.bugherd.com/sidebar/resources?apikey=6d6ra2droxxmeejg0qjrhq — clés : id, project_id, name, task_count, created_at, updated_at, archived_at, deleted_at, inactive_count, active_count, active — exemple : {\"id\": 1052969, \"project_id\": 412844, \"name\": \"Back-End\", \"task_count\": 6, \"created_at\": \"2025-02-03T14:49:18.085Z\", \"updated_at\": \"2025-02-10T15:06:30.586Z\", \"archived_at\": null, \"deleted_at\": null, \"inactive_count\": 0, \"active_count\": 6, \"active\": true}",
-    "[json-offres] 15 offres dans https://careers.ing.com/en/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=15&TotalContentResults=58&Di (ex. « Data Analist » → https://careers.ing.com/en/job/amsterdam/data-analist/3121/46369312128, publiée ?)",
+    "[json-offres] 15 offres dans https://careers.ing.com/en/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPage=15&TotalContentResults=58&Di (ex. « Data Analyst (Data Modelling) » → https://careers.ing.com/en/job/makati-city/data-analyst-data-modelling/3121/46281037632, publiée ?)",
+    "[json-sans-lien] https://sidebar.bugherd.com/sidebar/resources?apikey=6d6ra2droxxmeejg0qjrhq — clés : id, project_id, name, task_count, created_at, updated_at, archived_at, deleted_at, inactive_count, active_count, active — exemple : {\"id\": 1052969, \"project_id\": 412844, \"name\": \"Back-End\", \"task_count\": 6, \"created_at\": \"2025-02-03T14:49:18.085Z\", \"updated_at\": \"2025-02-10T15:06:30.586Z\", \"archived_at\": null, \"deleted_at\": null, \"inactive_count\": 0, \"active_count\": 6, \"active\": true}",
+    "[json-sans-lien] https://sidebar.bugherd.com/sidebar/resources?apikey=6d6ra2droxxmeejg0qjrhq — clés : id, project_id, name, task_count, created_at, updated_at, archived_at, deleted_at, inactive_count, active_count, active — exemple : {\"id\": 1052969, \"project_id\": 412844, \"name\": \"Back-End\", \"task_count\": 6, \"created_at\": \"2025-02-03T14:49:18.085Z\", \"updated_at\": \"2025-02-10T15:06:30.586Z\", \"archived_at\": null, \"deleted_at\": null, \"inactive_count\": 0, \"active_count\": 6, \"active\": true}",
+    "[json-sans-lien] https://sidebar.bugherd.com/sidebar/resources?apikey=6d6ra2droxxmeejg0qjrhq — clés : id, project_id, name, task_count, created_at, updated_at, archived_at, deleted_at, inactive_count, active_count, active — exemple : {\"id\": 1052969, \"project_id\": 412844, \"name\": \"Back-End\", \"task_count\": 6, \"created_at\": \"2025-02-03T14:49:18.085Z\", \"updated_at\": \"2025-02-10T15:06:30.586Z\", \"archived_at\": null, \"deleted_at\": null, \"inactive_count\": 0, \"active_count\": 6, \"active\": true}",
+    "[json-sans-lien] https://sidebar.bugherd.com/sidebar/resources?apikey=6d6ra2droxxmeejg0qjrhq — clés : id, project_id, name, task_count, created_at, updated_at, archived_at, deleted_at, inactive_count, active_count, active — exemple : {\"id\": 1052969, \"project_id\": 412844, \"name\": \"Back-End\", \"task_count\": 6, \"created_at\": \"2025-02-03T14:49:18.085Z\", \"updated_at\": \"2025-02-10T15:06:30.586Z\", \"archived_at\": null, \"deleted_at\": null, \"inactive_count\": 0, \"active_count\": 6, \"active\": true}",
+    "[json-sans-lien] https://sidebar.bugherd.com/sidebar/resources?apikey=6d6ra2droxxmeejg0qjrhq — clés : id, project_id, name, task_count, created_at, updated_at, archived_at, deleted_at, inactive_count, active_count, active — exemple : {\"id\": 1052969, \"project_id\": 412844, \"name\": \"Back-End\", \"task_count\": 6, \"created_at\": \"2025-02-03T14:49:18.085Z\", \"updated_at\": \"2025-02-10T15:06:30.586Z\", \"archived_at\": null, \"deleted_at\": null, \"inactive_count\": 0, \"active_count\": 6, \"active\": true}",
+    "[json-sans-lien] https://sidebar.bugherd.com/sidebar/resources?apikey=6d6ra2droxxmeejg0qjrhq — clés : id, project_id, name, task_count, created_at, updated_at, archived_at, deleted_at, inactive_count, active_count, active — exemple : {\"id\": 1052969, \"project_id\": 412844, \"name\": \"Back-End\", \"task_count\": 6, \"created_at\": \"2025-02-03T14:49:18.085Z\", \"updated_at\": \"2025-02-10T15:06:30.586Z\", \"archived_at\": null, \"deleted_at\": null, \"inactive_count\": 0, \"active_count\": 6, \"active\": true}",
     "[json-sans-lien] https://sidebar.bugherd.com/sidebar/resources?apikey=6d6ra2droxxmeejg0qjrhq — clés : id, project_id, name, task_count, created_at, updated_at, archived_at, deleted_at, inactive_count, active_count, active — exemple : {\"id\": 1052969, \"project_id\": 412844, \"name\": \"Back-End\", \"task_count\": 6, \"created_at\": \"2025-02-03T14:49:18.085Z\", \"updated_at\": \"2025-02-10T15:06:30.586Z\", \"archived_at\": null, \"deleted_at\": null, \"inactive_count\": 0, \"active_count\": 6, \"active\": true}"
-   ]
-  },
-  "Swiss Life": {
-   "links_found": 0,
-   "keyword_matches": 0,
-   "errors": [],
-   "sample_all": [],
-   "sample_matching": [],
-   "json": [],
-   "page_info": "titre « Attention Required! | Cloudflare », 1 liens <a>",
-   "json_calls": []
-  },
-  "SII Group": {
-   "links_found": 1,
-   "keyword_matches": 0,
-   "errors": [],
-   "sample_all": [
-    "Nos entités"
-   ],
-   "sample_matching": [],
-   "json": [],
-   "page_info": "titre « Page not found | Groupe SII », 215 liens <a>",
-   "json_calls": []
-  },
-  "EPAM Systems": {
-   "links_found": 0,
-   "keyword_matches": 0,
-   "errors": [],
-   "sample_all": [],
-   "sample_matching": [],
-   "json": [],
-   "page_info": "titre « Un instant… », 2 liens <a>",
-   "json_calls": []
-  },
-  "AIA Digital": {
-   "links_found": 0,
-   "keyword_matches": 0,
-   "errors": [
-    "https://careers.aia.com/search/?q=data&locationsearch=Malaysia → Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.aia.com/search/?q=data&locationsearch=Malaysia\nCall log:\nnavigating to \"https://careers.aia.com/search/",
-    "https://careers.aia.com/search/?q=analyst&locationsearch=Malaysia → Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.aia.com/search/?q=analyst&locationsearch=Malaysia\nCall log:\nnavigating to \"https://careers.aia.com/sear"
-   ],
-   "sample_all": [],
-   "sample_matching": [],
-   "json": [],
-   "page_info": "titre « Un instant… », 2 liens <a>",
-   "json_calls": []
-  },
-  "OQ": {
-   "links_found": 0,
-   "keyword_matches": 0,
-   "errors": [
-    "https://oq.com/en/careers → Error: Page.goto: net::ERR_CONNECTION_RESET at https://oq.com/en/careers\nCall log:\nnavigating to \"https://oq.com/en/careers\", waiting until \"domcontentloaded\"\n"
-   ],
-   "sample_all": [],
-   "sample_matching": [],
-   "json": [],
-   "page_info": "titre « Un instant… », 2 liens <a>",
-   "json_calls": []
-  },
-  "Rihal": {
-   "links_found": 0,
-   "keyword_matches": 0,
-   "errors": [],
-   "sample_all": [],
-   "sample_matching": [],
-   "json": [],
-   "page_info": "titre « Careers at Rihal | Technology Jobs in Oman », 31 liens <a>",
-   "json_calls": [
-    "GET 200 https://api.framer.com/auth/web/access-token?source=editorbar"
    ]
   }
  }
