@@ -1,6 +1,1222 @@
 {
- "updated": "2026-12-04T07:03:02+00:00",
+ "updated": "2026-12-04T16:05:50+00:00",
  "items": [
+  {
+   "id": "b274f162a431",
+   "company": "jobup.ch",
+   "title": "Sales Specialist - AI, Data & Analytics",
+   "url": "https://www.jobup.ch/fr/emplois/detail/4a822a5c-0e88-4f30-a825-c88824f40999/",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T16:05:21+00:00"
+  },
+  {
+   "id": "b6b48686045c",
+   "company": "jobup.ch",
+   "title": "AI Deployment Specialist",
+   "url": "https://www.jobup.ch/fr/emplois/detail/ca8f9cde-72b7-4951-83c7-38ca2fce2066/",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T16:05:19+00:00"
+  },
+  {
+   "id": "0e8721947772",
+   "company": "jobup.ch",
+   "title": "Senior AI Process Consultant (80 - 100%)",
+   "url": "https://www.jobup.ch/fr/emplois/detail/499665d5-09f5-4e76-901a-9bc74fc47a32/",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T16:05:19+00:00"
+  },
+  {
+   "id": "ec5ab768513b",
+   "company": "jobup.ch",
+   "title": "ML/AI Validation Engineer",
+   "url": "https://www.jobup.ch/fr/emplois/detail/341338be-362d-4615-a71b-e8f3edafa0ff/",
+   "reason": "expérience demandée ≥ 3 ans (lu par l'IA) « Expérience démontrée en validation, vérification et tests systématiques de modèles IA/ML, de préférence dans d »",
+   "at": "2026-12-04T16:05:18+00:00"
+  },
+  {
+   "id": "2ab3a1300c32",
+   "company": "jobup.ch",
+   "title": "Scientific AI Platform Lead, Data Science, Disease Area X",
+   "url": "https://www.jobup.ch/fr/emplois/detail/86d10568-c965-4306-9702-38b563722944/",
+   "reason": "titre exclu (lead)",
+   "at": "2026-12-04T16:05:18+00:00"
+  },
+  {
+   "id": "d50f65c2916b",
+   "company": "jobup.ch",
+   "title": "AI Engineer – Production Applications and Systems",
+   "url": "https://www.jobup.ch/fr/emplois/detail/74298fa4-91ee-4323-9147-477aae2b69df/",
+   "reason": "expérience demandée ≥ 3 ans (lu par l'IA) « Une expérience pratique dans plusieurs des domaines suivants : Développement ou maintenance de services backen »",
+   "at": "2026-12-04T16:05:16+00:00"
+  },
+  {
+   "id": "9a133ae2ead0",
+   "company": "jobup.ch",
+   "title": "Pricing Manager:in 80-100%",
+   "url": "https://www.jobup.ch/fr/emplois/detail/e63c4021-1d08-4e98-8aeb-e6eaf043fb42/",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-04T16:05:16+00:00"
+  },
+  {
+   "id": "fc37cf42681b",
+   "company": "jobup.ch",
+   "title": "Global Pricing Lead, Global Pricing & Innovative Contracting",
+   "url": "https://www.jobup.ch/fr/emplois/detail/b081fc24-0212-4240-9871-3e72e9f51893/",
+   "reason": "titre exclu (lead)",
+   "at": "2026-12-04T16:05:16+00:00"
+  },
+  {
+   "id": "f747906ad95d",
+   "company": "jobup.ch",
+   "title": "Senior Group Insurance Pricing & Underwriting Specialist 80-100%",
+   "url": "https://www.jobup.ch/fr/emplois/detail/b4608e9b-66e3-45b1-a9ce-6cb0c6e8ec11/",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T16:05:16+00:00"
+  },
+  {
+   "id": "2e9e0ff8f855",
+   "company": "jobup.ch",
+   "title": "Internship in Offer Pricing Switzerland (limited to 8-9 months, 70-80%, all genders)",
+   "url": "https://www.jobup.ch/fr/emplois/detail/8f7db1b9-5480-4b59-b31e-f3e4037ae0c8/",
+   "reason": "titre exclu (internship)",
+   "at": "2026-12-04T16:05:16+00:00"
+  },
+  {
+   "id": "52180bb6dbc4",
+   "company": "jobup.ch",
+   "title": "Data Engineer (AI Projects)",
+   "url": "https://www.jobup.ch/fr/emplois/detail/05f18c21-8e75-4b86-81f5-90ed838468e3/",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T16:05:16+00:00"
+  },
+  {
+   "id": "3d428f5c42d7",
+   "company": "jobup.ch",
+   "title": "Analyste développeur Java full stack et front-end senior - IT Distribution Marketing",
+   "url": "https://www.jobup.ch/fr/emplois/detail/736d50fa-ce28-4edb-968e-69950c3c0ab7/",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T16:05:14+00:00"
+  },
+  {
+   "id": "8b3683d2a1e9",
+   "company": "jobup.ch",
+   "title": "Business Analyst w/m/d 80 - 100%",
+   "url": "https://www.jobup.ch/fr/emplois/detail/8a502868-6291-4ec2-b58e-83135523239f/",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T16:05:12+00:00"
+  },
+  {
+   "id": "c4097c346b4f",
+   "company": "jobup.ch",
+   "title": "Senior Business Analyst Softwarelösungen 80-100% (a)",
+   "url": "https://www.jobup.ch/fr/emplois/detail/489e31bc-c89f-463b-815a-4aaec82e1b3e/",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T16:05:12+00:00"
+  },
+  {
+   "id": "7a9581a16cdf",
+   "company": "jobup.ch",
+   "title": "Senior IT Business Analyst (Software Engineering)",
+   "url": "https://www.jobup.ch/fr/emplois/detail/d44b4760-6130-4381-a919-b1a6b358943e/",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T16:05:12+00:00"
+  },
+  {
+   "id": "e1537b5e4bd2",
+   "company": "jobup.ch",
+   "title": "Business Intelligence Analyst",
+   "url": "https://www.jobup.ch/fr/emplois/detail/b3bea29e-60f4-4849-8958-05c0a05e1823/",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T16:05:10+00:00"
+  },
+  {
+   "id": "c3179a6a62b1",
+   "company": "jobup.ch",
+   "title": "Business Intelligence Analyst",
+   "url": "https://www.jobup.ch/fr/emplois/detail/475d2fd0-51ce-4fde-b11b-a97f4df3e2b3/",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T16:05:09+00:00"
+  },
+  {
+   "id": "b5c4f524e88a",
+   "company": "jobup.ch",
+   "title": "Business Analyst - Cash Operations",
+   "url": "https://www.jobup.ch/fr/emplois/detail/f5e9f535-5398-46b4-aa05-6f61874eacbf/",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T16:05:07+00:00"
+  },
+  {
+   "id": "4533cf8ed001",
+   "company": "jobup.ch",
+   "title": "Senior Credit Risk Analyst - Permanent position - 100%",
+   "url": "https://www.jobup.ch/fr/emplois/detail/18d9eff6-a998-465c-894a-3d74698d9a32/",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T16:05:07+00:00"
+  },
+  {
+   "id": "ae8346de014a",
+   "company": "jobup.ch",
+   "title": "Client Data Services Officer 100% ( w/m/d)",
+   "url": "https://www.jobup.ch/fr/emplois/detail/672ed9c1-e848-46a7-af5e-8d9507bc74d7/",
+   "reason": "expérience demandée ≥ 3 ans « chtenstein, nous vous convainquons par notre longue experience dans la gestion de grand »",
+   "at": "2026-12-04T16:05:06+00:00"
+  },
+  {
+   "id": "668d934bc671",
+   "company": "jobup.ch",
+   "title": "Senior Data Engineer (MSSQL) mit Data Lakehouse Perspektive",
+   "url": "https://www.jobup.ch/fr/emplois/detail/d82aa6e9-f385-4885-83e1-024277246e89/",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T16:05:06+00:00"
+  },
+  {
+   "id": "f70e9aa6063b",
+   "company": "jobup.ch",
+   "title": "Data Engineer 100%",
+   "url": "https://www.jobup.ch/fr/emplois/detail/6d675b40-b98b-4260-870c-b8d84921d082/",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T16:05:04+00:00"
+  },
+  {
+   "id": "27bffaab6741",
+   "company": "jobup.ch",
+   "title": "Stage de Master : Du Lakehouse aux Data Products cliniques gouvernés (Data Contracts, Modèle Sémantique) - 100%",
+   "url": "https://www.jobup.ch/fr/emplois/detail/ea4bb5f9-57e4-4c41-958b-b900fcefba9c/",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:05:03+00:00"
+  },
+  {
+   "id": "5df1bbb86118",
+   "company": "jobs.ch",
+   "title": "Data Engineer (AI Projects)",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/05f18c21-8e75-4b86-81f5-90ed838468e3/",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T16:04:38+00:00"
+  },
+  {
+   "id": "7093f69fb86d",
+   "company": "jobs.ch",
+   "title": "AI First Data Engineer",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/aba1b914-f927-4753-a344-0c993867e445/",
+   "reason": "expérience demandée ≥ 3 ans (lu par l'IA) « Une expérience pratique en ingénierie des données avec Databricks ou Microsoft Fabric ainsi que de solides com »",
+   "at": "2026-12-04T16:04:37+00:00"
+  },
+  {
+   "id": "8c0048aadb2b",
+   "company": "jobs.ch",
+   "title": "Leiter (m/w/d) Pricing & Analytics Vorsorge Schweiz | Teilzeit / Vollzeit",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/487579b1-30d0-45ec-ab26-49a9114760f2/",
+   "reason": "expérience demandée ≥ 3 ans « estion de projets complexes et transversaux. experience averee dans la gestion de speci »",
+   "at": "2026-12-04T16:04:35+00:00"
+  },
+  {
+   "id": "7b6e7ff15f3e",
+   "company": "jobs.ch",
+   "title": "Head of AI Lab (w/m/d)",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/cc0bfbbd-b50b-4c8a-83e8-27fe16e4e041/",
+   "reason": "titre exclu (head)",
+   "at": "2026-12-04T16:04:35+00:00"
+  },
+  {
+   "id": "377d2b32bd8c",
+   "company": "jobs.ch",
+   "title": "Werkstudent AI Engineering (m/w/d)",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/beeb52f8-03cc-4dd4-b001-5cf7f547c55f/",
+   "reason": "titre exclu (werkstudent)",
+   "at": "2026-12-04T16:04:35+00:00"
+  },
+  {
+   "id": "dce4e2465c1d",
+   "company": "jobs.ch",
+   "title": "Produktmanager Pricing (w/m/d)",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/3724d3a1-7a34-4f44-a4ab-25dc2169d9c5/",
+   "reason": "expérience demandée ≥ 3 ans « pportunitaten ihr arbeitsort bern ihr profil mehrjahrige berufserfahrung im preis »",
+   "at": "2026-12-04T16:04:33+00:00"
+  },
+  {
+   "id": "6a1afada7e63",
+   "company": "jobs.ch",
+   "title": "Global Pricing Lead, Global Pricing & Innovative Contracting",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/b081fc24-0212-4240-9871-3e72e9f51893/",
+   "reason": "titre exclu (lead)",
+   "at": "2026-12-04T16:04:33+00:00"
+  },
+  {
+   "id": "32d05568212d",
+   "company": "jobs.ch",
+   "title": "Senior Group Insurance Pricing & Underwriting Specialist 80-100%",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/b4608e9b-66e3-45b1-a9ce-6cb0c6e8ec11/",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T16:04:33+00:00"
+  },
+  {
+   "id": "41a08dde0d3e",
+   "company": "jobs.ch",
+   "title": "Internship in Offer Pricing Switzerland (limited to 8-9 months, 70-80%, all genders)",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/8f7db1b9-5480-4b59-b31e-f3e4037ae0c8/",
+   "reason": "titre exclu (internship)",
+   "at": "2026-12-04T16:04:33+00:00"
+  },
+  {
+   "id": "14dc3c815442",
+   "company": "jobs.ch",
+   "title": "Service Support Analyst - Fixnet",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/dce51db8-094c-44a3-ab04-6a3401d63341/",
+   "reason": "expérience non précisée (ni sur la fiche, ni par l'IA)",
+   "at": "2026-12-04T16:04:32+00:00"
+  },
+  {
+   "id": "edee9fda99f0",
+   "company": "jobs.ch",
+   "title": "Analyste développeur Java full stack et front-end senior - IT Distribution Marketing",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/736d50fa-ce28-4edb-968e-69950c3c0ab7/",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T16:04:32+00:00"
+  },
+  {
+   "id": "307b8ebe72fb",
+   "company": "jobs.ch",
+   "title": "PRICING MANAGER:IN 80-100%",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/a72f39fb-5dc4-4dbe-ba35-b1a61c695605/",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-04T16:04:32+00:00"
+  },
+  {
+   "id": "ed2e117bce21",
+   "company": "jobs.ch",
+   "title": "Transfer Pricing Manager (m/w/d)",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/90776ae8-584c-4ab5-a409-8f797e7db39d/",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-04T16:04:32+00:00"
+  },
+  {
+   "id": "8c1128a832f5",
+   "company": "jobs.ch",
+   "title": "Pricing Manager:in 80-100%",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/e63c4021-1d08-4e98-8aeb-e6eaf043fb42/",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-04T16:04:32+00:00"
+  },
+  {
+   "id": "a5aaf4ca85ce",
+   "company": "jobs.ch",
+   "title": "ERP Application Specialist / Business Analyst 80–100 %",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/9baf71ae-8d45-4a1d-94b3-85811df05e92/",
+   "reason": "allemand exigé « utilisateurs tres bonnes connaissances en allemand et anglais techniqu »",
+   "at": "2026-12-04T16:04:30+00:00"
+  },
+  {
+   "id": "5d1f69cb2b4a",
+   "company": "jobs.ch",
+   "title": "Informatikmitarbeiter/in Applikationsbetreuung Data Warehouse",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/fcf0da9a-c424-4f8f-9fd2-37e367503f00/",
+   "reason": "expérience demandée ≥ 3 ans « dans l'environnement erp et bi votre profil experience averee dans le support et le de »",
+   "at": "2026-12-04T16:04:29+00:00"
+  },
+  {
+   "id": "8b74b0a497e5",
+   "company": "jobs.ch",
+   "title": "Business Analyst & Lead Key User RMP (m/w/d)",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/f09b3ab6-4a95-4dc7-b8b2-98852a3dc952/",
+   "reason": "titre exclu (lead)",
+   "at": "2026-12-04T16:04:29+00:00"
+  },
+  {
+   "id": "ea1f5beb0de1",
+   "company": "jobs.ch",
+   "title": "IT Platform Engineer for Data and Collaboration",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/416e8df1-7a3b-4ab8-861d-114bd4c9d10a/",
+   "reason": "expérience demandée ≥ 3 ans (lu par l'IA) « Vous avez de l'expérience dans l'exploitation et le développement de plateformes IT »",
+   "at": "2026-12-04T16:04:28+00:00"
+  },
+  {
+   "id": "333f676156c8",
+   "company": "jobs.ch",
+   "title": "Team Lead Data & AI Foundation (m/w/d), 80–100 %",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/d5472aed-e556-4d69-8f45-08c40cc5cf73/",
+   "reason": "titre exclu (lead)",
+   "at": "2026-12-04T16:04:28+00:00"
+  },
+  {
+   "id": "01ded2ffbdc2",
+   "company": "jobs.ch",
+   "title": "Specialist Datenschutz / Data Protection (m/w/d)",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/8696ecb5-6f05-43e6-bf01-f5e9672882c2/",
+   "reason": "annonce en allemand (titre)",
+   "at": "2026-12-04T16:04:26+00:00"
+  },
+  {
+   "id": "e95094d76d40",
+   "company": "jobs.ch",
+   "title": "Product Data Manager (m/w/d), 50-60%",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/ff79aa76-180c-43f7-839a-2f4f4c6c2e30/",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-04T16:04:26+00:00"
+  },
+  {
+   "id": "164a26ddbb59",
+   "company": "HelloWork (ferroviaire et ingénierie)",
+   "title": "Responsable Data Engineering H/F Siemens France",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85698645.html",
+   "reason": "expérience demandée ≥ 3 ans (lu par l'IA) « vous justifiez d'une expérience réussie dans un environnement contraint tel que le ferroviaire, l'aéronautique »",
+   "at": "2026-12-04T16:03:47+00:00"
+  },
+  {
+   "id": "54c30ecf57ca",
+   "company": "HelloWork (ferroviaire et ingénierie)",
+   "title": "Responsable Systèmes Embarqués et Data Manager H/F RATP Cap Île-de-France",
+   "url": "https://www.hellowork.com/fr-fr/emplois/84950986.html",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-04T16:03:47+00:00"
+  },
+  {
+   "id": "7911373a7b21",
+   "company": "HelloWork (ferroviaire et ingénierie)",
+   "title": "Senior ai Solution Architect H/F Akkodis",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85996737.html",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T16:03:45+00:00"
+  },
+  {
+   "id": "e0d69d5dc0a8",
+   "company": "HelloWork (ferroviaire et ingénierie)",
+   "title": "Expert Data et IA H/F Siemens France",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85913134.html",
+   "reason": "titre exclu (expert)",
+   "at": "2026-12-04T16:03:45+00:00"
+  },
+  {
+   "id": "494cd82bd09f",
+   "company": "HelloWork (ferroviaire et ingénierie)",
+   "title": "Business Analyst CRM Salesforce H/F Akkodis",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86192435.html",
+   "reason": "expérience demandée ≥ 3 ans « arketing, vous justifiez d'une experience de 3 a 5 ans sur un poste similaire, »",
+   "at": "2026-12-04T16:03:43+00:00"
+  },
+  {
+   "id": "ddaaa25a8483",
+   "company": "HelloWork (ferroviaire et ingénierie)",
+   "title": "Product Owner Data H/F Segula Technologies",
+   "url": "https://www.hellowork.com/fr-fr/emplois/84912637.html",
+   "reason": "expérience demandée ≥ 5 ans « 5 ou diplome d'ingenieur, vous avez au moins 5ans experience sur le meme t »",
+   "at": "2026-12-04T16:03:42+00:00"
+  },
+  {
+   "id": "29207cff33c3",
+   "company": "HelloWork",
+   "title": "Analyste Risques Opérationnels - Risques Cryptoactifs H/F Boursorama",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85007533.html",
+   "reason": "expérience demandée ≥ 3 ans « perieure bac +4/5, vous justifiez d'au moins 3 ans d'experience dans le dom »",
+   "at": "2026-12-04T16:03:16+00:00"
+  },
+  {
+   "id": "5263d9ad7bbe",
+   "company": "HelloWork",
+   "title": "Senior Data Scientist ai H/F Inetum",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85706455.html",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T16:03:16+00:00"
+  },
+  {
+   "id": "148742e90559",
+   "company": "HelloWork",
+   "title": "Lead ai - Llm Engineer H/F ITINOV (Information, Technology & Innovation)",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85731758.html",
+   "reason": "titre exclu (lead)",
+   "at": "2026-12-04T16:03:16+00:00"
+  },
+  {
+   "id": "993de8f506e4",
+   "company": "HelloWork",
+   "title": "Architecte Google Cloud Platform & Agentic ai H/F Devoteam France",
+   "url": "https://www.hellowork.com/fr-fr/emplois/81534790.html",
+   "reason": "titre exclu (architecte)",
+   "at": "2026-12-04T16:03:16+00:00"
+  },
+  {
+   "id": "808aec857aa6",
+   "company": "HelloWork",
+   "title": "Développeur Python IA Senior H/F ALTEN",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86188053.html",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T16:03:16+00:00"
+  },
+  {
+   "id": "0c267b7e2fc5",
+   "company": "HelloWork",
+   "title": "Paris Analyste Pricing CDI H/F MARIONNAUD LAFAYETTE",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85124727.html",
+   "reason": "expérience demandée ≥ 3 ans « ntrole de gestion). vous disposez minimum de 3 ans d'experience a un poste »",
+   "at": "2026-12-04T16:03:15+00:00"
+  },
+  {
+   "id": "badedbdabf60",
+   "company": "HelloWork",
+   "title": "Data Scientist - Projets Pricing & Segmentation Practice IA H/F",
+   "url": "https://www.hellowork.com/fr-fr/emplois/82031250.html",
+   "reason": "expérience demandée ≥ 3 ans (lu par l'IA) « Expérience en projets industriels à grande échelle, idéalement avec des équipes pluridisciplinaires »",
+   "at": "2026-12-04T16:03:14+00:00"
+  },
+  {
+   "id": "e808006342e4",
+   "company": "HelloWork",
+   "title": "Responsable Pricing H/F GROUPE SAINT-GOBAIN",
+   "url": "https://www.hellowork.com/fr-fr/emplois/84816060.html",
+   "reason": "expérience demandée ≥ 3 ans « poste est-il fait pour vous ? fort(e) d'une experience confirmee sur des fonctions pricin »",
+   "at": "2026-12-04T16:03:12+00:00"
+  },
+  {
+   "id": "c535840f3fe7",
+   "company": "HelloWork",
+   "title": "Architecte Data - IA - Services Financiers H/F Scalian",
+   "url": "https://www.hellowork.com/fr-fr/emplois/84643222.html",
+   "reason": "titre exclu (architecte)",
+   "at": "2026-12-04T16:03:12+00:00"
+  },
+  {
+   "id": "e414bacde34a",
+   "company": "HelloWork",
+   "title": "Pricing - Tender Specialist - Transport Maritime & Aérien - Roissy en France 95 - CDI H/F XR Groupe",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85344107.html",
+   "reason": "expérience demandée ≥ 3 ans « e ou supply chain. - experience confirmee de 3 a 5 ans minimum en pricing, tend »",
+   "at": "2026-12-04T16:03:10+00:00"
+  },
+  {
+   "id": "78fb3bd70c4a",
+   "company": "HelloWork",
+   "title": "Responsable Pricing et Fidélité H/F LOGISTA RETAIL",
+   "url": "https://www.hellowork.com/fr-fr/emplois/83862498.html",
+   "reason": "expérience demandée ≥ 5 ans (lu par l'IA) « Exp. 5 à 10 ans »",
+   "at": "2026-12-04T16:03:09+00:00"
+  },
+  {
+   "id": "06dc02ed4976",
+   "company": "HelloWork",
+   "title": "Manager Pricing Boissons H/F Carrefour",
+   "url": "https://www.hellowork.com/fr-fr/emplois/84737831.html",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-04T16:03:09+00:00"
+  },
+  {
+   "id": "80d5603fb860",
+   "company": "HelloWork",
+   "title": "Architectural Trades Pricing Specialist M - F H/F Bouygues Construction",
+   "url": "https://www.hellowork.com/fr-fr/emplois/84627654.html",
+   "reason": "expérience demandée ≥ 8 ans « t university qualification and have at least 8 years of experience in cost es »",
+   "at": "2026-12-04T16:03:09+00:00"
+  },
+  {
+   "id": "164c31759f8e",
+   "company": "HelloWork",
+   "title": "Spécialiste Pricing Epicerie H/F Carrefour",
+   "url": "https://www.hellowork.com/fr-fr/emplois/84737681.html",
+   "reason": "expérience non précisée (ni sur la fiche, ni par l'IA)",
+   "at": "2026-12-04T16:02:56+00:00"
+  },
+  {
+   "id": "8dce126cd8ab",
+   "company": "HelloWork",
+   "title": "Senior Pricing Actuary Data Modelling H/F AXA Partners",
+   "url": "https://www.hellowork.com/fr-fr/emplois/84665185.html",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T16:02:56+00:00"
+  },
+  {
+   "id": "ad306e030f57",
+   "company": "HelloWork",
+   "title": "Responsable Revenue Management Stratégie Commerciale CDI H/F Pepsico",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85741780.html",
+   "reason": "expérience demandée ≥ 10 ans « r's degree in finance or economics. at least 10 years of experience in rgm, co »",
+   "at": "2026-12-04T16:02:54+00:00"
+  },
+  {
+   "id": "c5bdabb95870",
+   "company": "HelloWork",
+   "title": "Senior Product Manager - Agentic ai & Platform Monetization H/F Arrow ECS",
+   "url": "https://www.hellowork.com/fr-fr/emplois/83700756.html",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T16:02:54+00:00"
+  },
+  {
+   "id": "b29b1a7b36e5",
+   "company": "HelloWork",
+   "title": "Quant Analyst Intern H/F Euronext",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85607482.html",
+   "reason": "titre exclu (intern)",
+   "at": "2026-12-04T16:02:54+00:00"
+  },
+  {
+   "id": "bee4a04b3560",
+   "company": "HelloWork",
+   "title": "Head Of ai & System - Spendesk H/F Spendesk",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85091528.html",
+   "reason": "titre exclu (head)",
+   "at": "2026-12-04T16:02:54+00:00"
+  },
+  {
+   "id": "bef7a5a1bfe8",
+   "company": "HelloWork",
+   "title": "Analyste Cybersécurité - Cert H/F EURO INFORMATION",
+   "url": "https://www.hellowork.com/fr-fr/emplois/80887130.html",
+   "reason": "expérience demandée ≥ 3 ans (lu par l'IA) « Vous bénéficiez d'une expérience dans le domaine de la gestion des incidents de sécurité. Une expérience réuss »",
+   "at": "2026-12-04T16:02:53+00:00"
+  },
+  {
+   "id": "c12c5a3a3c6b",
+   "company": "HelloWork",
+   "title": "Analyste Programmeur H/F Ministère des armées - Civils de la Défense",
+   "url": "https://www.hellowork.com/fr-fr/emplois/84681056.html",
+   "reason": "expérience demandée ≥ 5 ans « et/ou souhaitee : une experience d'au moins 5 ans dans le domaine du devel »",
+   "at": "2026-12-04T16:02:51+00:00"
+  },
+  {
+   "id": "abbce3364e9a",
+   "company": "HelloWork",
+   "title": "Analyste Soc H/F Equans France",
+   "url": "https://www.hellowork.com/fr-fr/emplois/83548973.html",
+   "reason": "expérience demandée ≥ 6 ans « ation bac +5, et vous avez une experience de plus de 5 ans dans le domaine de la cy »",
+   "at": "2026-12-04T16:02:49+00:00"
+  },
+  {
+   "id": "24559b15669a",
+   "company": "HelloWork",
+   "title": "Analystes Fonctionnels H/F Sinclair Ressources",
+   "url": "https://www.hellowork.com/fr-fr/emplois/84755572.html",
+   "reason": "expérience demandée ≥ 5 ans « on, gestion ou domaine equivalent. - minimum 5 ans d'experience en analyse »",
+   "at": "2026-12-04T16:02:48+00:00"
+  },
+  {
+   "id": "be14d501f56b",
+   "company": "HelloWork",
+   "title": "Analyste Soc H/F Devoteam France",
+   "url": "https://www.hellowork.com/fr-fr/emplois/81534906.html",
+   "reason": "expérience demandée ≥ 3 ans « tu disposes d'une experience significative (3 a 5 ans minimum) au sein d'un so »",
+   "at": "2026-12-04T16:02:46+00:00"
+  },
+  {
+   "id": "acaf1929489f",
+   "company": "HelloWork",
+   "title": "Analyste Financement H/F InVivo Group",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85740580.html",
+   "reason": "expérience demandée ≥ 5 ans « otre champ des possibles. vous avez au moins 5 ans d'experience en financem »",
+   "at": "2026-12-04T16:02:45+00:00"
+  },
+  {
+   "id": "fddf19965cdb",
+   "company": "HelloWork",
+   "title": "Analyste Confirmé Transaction Services - Full Remote Possible H/F Goldman search",
+   "url": "https://www.hellowork.com/fr-fr/emplois/84708577.html",
+   "reason": "titre exclu (confirme)",
+   "at": "2026-12-04T16:02:43+00:00"
+  },
+  {
+   "id": "26e46d722dd6",
+   "company": "HelloWork",
+   "title": "Analyste Fonctionnel H/F ARCESI",
+   "url": "https://www.hellowork.com/fr-fr/emplois/84744534.html",
+   "reason": "expérience demandée ≥ 11 ans « rsite, engagement. forte d'une experience de plus de 10 ans dans le secteur du numer »",
+   "at": "2026-12-04T16:02:43+00:00"
+  },
+  {
+   "id": "09049881f996",
+   "company": "HelloWork",
+   "title": "Analyste Conseil Crédit Immobilier H/F Crédit Coopératif",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85706921.html",
+   "reason": "expérience demandée ≥ 3 ans « et competences requises vous justifiez d'une experience significative sur la gestion des clien »",
+   "at": "2026-12-04T16:02:30+00:00"
+  },
+  {
+   "id": "1b6b5452bf41",
+   "company": "HelloWork",
+   "title": "Business Analyst Waterp H/F Veolia",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86172855.html",
+   "reason": "expérience demandée ≥ 7 ans (lu par l'IA) « Exp. 7 ans min. »",
+   "at": "2026-12-04T16:02:17+00:00"
+  },
+  {
+   "id": "c035e78df034",
+   "company": "HelloWork",
+   "title": "Business Analyst H/F GROUPE ZEPHYR",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85755438.html",
+   "reason": "expérience demandée ≥ 3 ans « rmation, qualite, organisation ou equivalent.experience significative en amoa, gestion de proj »",
+   "at": "2026-12-04T16:02:15+00:00"
+  },
+  {
+   "id": "f92dd1b3d07b",
+   "company": "HelloWork",
+   "title": "Sales Ops Analyst Eurosam H/F MBDA",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85706710.html",
+   "reason": "expérience demandée ≥ 3 ans « r ou equivalent universitaire, vous avez une experience significative acquise dans le domaine »",
+   "at": "2026-12-04T16:02:10+00:00"
+  },
+  {
+   "id": "b4e02adbf90a",
+   "company": "HelloWork",
+   "title": "Reporting Analyst H/F IOTA GROUP",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86171720.html",
+   "reason": "expérience demandée ≥ 5 ans « management / gestion (ou equivalent)au moins 5 ans d'experience en project »",
+   "at": "2026-12-04T16:02:09+00:00"
+  },
+  {
+   "id": "8fcd9f5593b6",
+   "company": "HelloWork",
+   "title": "Product Owner Data H/F Edenred",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85776726.html",
+   "reason": "expérience demandée ≥ 3 ans « e niveau bac +5 minimum et avez acquis entre 3 et 5 ans d'experience dans un pos »",
+   "at": "2026-12-04T16:02:07+00:00"
+  },
+  {
+   "id": "4541934550b7",
+   "company": "HelloWork",
+   "title": "Data Plateform Manager H/F ATHEIA",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85727971.html",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-04T16:02:07+00:00"
+  },
+  {
+   "id": "e93213f312ed",
+   "company": "HelloWork",
+   "title": "Data Intelligence Manager H/F Seenovate",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85747288.html",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-04T16:02:07+00:00"
+  },
+  {
+   "id": "efb08c7a2b98",
+   "company": "Welcome to the Jungle",
+   "title": "CDD - Analyste pricing H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupement-les-mousquetaires/jobs/cdd-analyste-pricing-h-f_bondoufle",
+   "reason": "expérience demandée ≥ 3 ans (lu par l'IA) « vous avez une première expérience réussie sur un poste similaire d’au moins 3 ans »",
+   "at": "2026-12-04T16:01:41+00:00"
+  },
+  {
+   "id": "d94a2f5cbc18",
+   "company": "Welcome to the Jungle",
+   "title": "Manager Deal Structuring and Pricing – F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/accenture-france/jobs/manager-deal-structuring-and-pricing-f-h_paris",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-04T16:01:41+00:00"
+  },
+  {
+   "id": "ce937ebf94c7",
+   "company": "Welcome to the Jungle",
+   "title": "Senior AI Account Executive – US Retail Market (M/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/mytraffic/jobs/ai-senior-account-executive-us-retail-market-m-f_paris",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T16:01:41+00:00"
+  },
+  {
+   "id": "91b446f35bb6",
+   "company": "Welcome to the Jungle",
+   "title": "Stage – Qualité logicielle et automatisation des tests (Playwright & IA) (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/atexo/jobs/testeur-fonctionnel-qa_paris",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:01:41+00:00"
+  },
+  {
+   "id": "7f3823977d8b",
+   "company": "Welcome to the Jungle",
+   "title": "Architecte Infrastructure IA",
+   "url": "https://www.welcometothejungle.com/fr/companies/accenture-france/jobs/architecte-infrastructure-ia_paris",
+   "reason": "titre exclu (architecte)",
+   "at": "2026-12-04T16:01:41+00:00"
+  },
+  {
+   "id": "9069edc506c0",
+   "company": "Welcome to the Jungle",
+   "title": "Stage- Chef de projets IA et du pilotage de la performance F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/aphp/jobs/stage-chef-de-projets-ia-et-du-pilotage-de-la-performance-f-h_paris",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:01:41+00:00"
+  },
+  {
+   "id": "911abcd7bcf3",
+   "company": "Welcome to the Jungle",
+   "title": "Stage QA Automation – Tests whitebox & workflows IA",
+   "url": "https://www.welcometothejungle.com/fr/companies/opensee/jobs/stage-qa-automation-tests-whitebox-workflows-ia_puteaux",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:01:41+00:00"
+  },
+  {
+   "id": "caf0dda8f95c",
+   "company": "Welcome to the Jungle",
+   "title": "Stage Growth Marketing – Meta Ads, social media & créas IA",
+   "url": "https://www.welcometothejungle.com/fr/companies/little-cigogne/jobs/stage-growth-marketing-meta-ads-social-media-creas-ia_paris",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:01:41+00:00"
+  },
+  {
+   "id": "352f4eae96d8",
+   "company": "Welcome to the Jungle",
+   "title": "Stage - Assistant(e) Chef de projet IA H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-assistant-chef-de-projet-ia-h-f_montrouge_CA_GZo045p",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:01:41+00:00"
+  },
+  {
+   "id": "32c6413933bf",
+   "company": "Welcome to the Jungle",
+   "title": "Stage - Assistant(e) Chef de projet IA H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-assistant-chef-de-projet-ia-h-f_montrouge",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:01:41+00:00"
+  },
+  {
+   "id": "065fc7bd5d31",
+   "company": "Welcome to the Jungle",
+   "title": "Stage - Accompagnement de la Transformation IA H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-accompagnement-de-la-transformation-ia-h-f_montrouge",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:01:41+00:00"
+  },
+  {
+   "id": "c32a7fcd2eb3",
+   "company": "Welcome to the Jungle",
+   "title": "Stage – Modèles IA de fusion d'images multimodales pour l'inspection automatisée F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/safran/jobs/stage-modeles-ia-de-fusion-d-images-multimodales-pour-l-inspection-automatisee-f-h_itteville",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:01:41+00:00"
+  },
+  {
+   "id": "1e6d7cc8ba12",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste de gestion - Accompagnement des points de vente F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupement-les-mousquetaires/jobs/analyste-de-gestion-accompagnement-des-points-de-vente-f-h_beynost",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T16:01:35+00:00"
+  },
+  {
+   "id": "7c7076e271bd",
+   "company": "Welcome to the Jungle",
+   "title": "[VO2 Canada] - Analyste Qualité (QA) - Missions Ponctuelles",
+   "url": "https://www.welcometothejungle.com/fr/companies/vo2-group/jobs/vo2-canada-analyste-qualite-qa-missions-ponctuelles_montreal",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T16:01:34+00:00"
+  },
+  {
+   "id": "e591e418ea40",
+   "company": "Welcome to the Jungle",
+   "title": "[VO2 Canada] - Analyste d'Affaires (BA) – Missions Ponctuelle",
+   "url": "https://www.welcometothejungle.com/fr/companies/vo2-group/jobs/vo2-canada-analyste-d-affaires-ba-missions-ponctuelle_montreal",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T16:01:32+00:00"
+  },
+  {
+   "id": "bf99e1a666d5",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste Large venture F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/bpi-france-digital/jobs/analyste-large-venture-f-h_paris-9e_BPIFR_5GbYzbx",
+   "reason": "contrat hors CDI/CDD (stage, alternance…)",
+   "at": "2026-12-04T16:01:31+00:00"
+  },
+  {
+   "id": "90af721b0fe2",
+   "company": "Welcome to the Jungle",
+   "title": "Ingénieur Analyste Soutien Logistique (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/ingenieur-analyste-soutien-logistique-h-f_limours",
+   "reason": "expérience demandée ≥ 5 ans « ences dans : le domaine asl / fmdt (au moins 5 ans d'experience) les standa »",
+   "at": "2026-12-04T16:01:29+00:00"
+  },
+  {
+   "id": "a518987f4015",
+   "company": "Welcome to the Jungle",
+   "title": "Responsable Analyste Soutien Logistique",
+   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/responsable-analyste-soutien-logistique_velizy-villacoublay",
+   "reason": "expérience demandée ≥ 5 ans « ences dans : le domaine asl / fmdt (au moins 5 ans d'experience) les standa »",
+   "at": "2026-12-04T16:01:28+00:00"
+  },
+  {
+   "id": "6b757b7a3a02",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste développeur (F/H) - E-DEAL",
+   "url": "https://www.welcometothejungle.com/fr/companies/credit-mutuel-alliance-federale/jobs/analyste-developpeur-f-h-e-deal_montpellier",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T16:01:26+00:00"
+  },
+  {
+   "id": "cf654315bbaf",
+   "company": "Welcome to the Jungle",
+   "title": "Data Analyste",
+   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/data-analyste_velizy-villacoublay",
+   "reason": "expérience non précisée (ni sur la fiche, ni par l'IA)",
+   "at": "2026-12-04T16:01:25+00:00"
+  },
+  {
+   "id": "6fe8b6a40e02",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste développeur (F/H) - mainframe - Réglementation bâloise",
+   "url": "https://www.welcometothejungle.com/fr/companies/credit-mutuel-alliance-federale/jobs/analyste-developpeur-mainframe-reglementation-baloise-h-f_nantes",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T16:01:23+00:00"
+  },
+  {
+   "id": "c9a108c28d86",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste développeur (F/H)",
+   "url": "https://www.welcometothejungle.com/fr/companies/credit-mutuel-alliance-federale/jobs/analyste-developpeur-f-h_nantes_CMAF_MjLK0R8",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T16:01:22+00:00"
+  },
+  {
+   "id": "61fe7dfaaa76",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste développeur (F/H) - C# - Référentiels OPCVM",
+   "url": "https://www.welcometothejungle.com/fr/companies/credit-mutuel-alliance-federale/jobs/analyste-developpeur-f-h-c-referentiels-opcvm_cergy",
+   "reason": "expérience demandée ≥ 3 ans (lu par l'IA) « vous maitrisez parfaitement les langages C# et SQL grâce à 3 ans de pratique minimum. »",
+   "at": "2026-12-04T16:01:21+00:00"
+  },
+  {
+   "id": "53e6a0ae8f55",
+   "company": "Welcome to the Jungle",
+   "title": "CDI - Analyste Relations Investisseurs ESG (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/hermes/jobs/cdi-analyste-relations-investisseurs-esg-h-f_paris_HERMS_J2rbwo8",
+   "reason": "expérience demandée ≥ 8 ans « equivalent). le candidat justifie d'au moins 8 ans d'experience professionn »",
+   "at": "2026-12-04T16:01:18+00:00"
+  },
+  {
+   "id": "7d9e660626e0",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste SOC (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/algosecure/jobs/analyste-soc-lyon-h-f_lyon",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T16:01:16+00:00"
+  },
+  {
+   "id": "468a721dea2a",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste Fonctionnel H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/adventiel/jobs/analyste-fonctionnel-h-f_rennes_ADVEN_ZaR4R4L",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T16:01:14+00:00"
+  },
+  {
+   "id": "f93f2b9f6271",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste SOC L2/L3 F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/sii/jobs/analyste-soc-l2-l3-f-h_sophia-antipolis",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T16:01:13+00:00"
+  },
+  {
+   "id": "90283cef5a49",
+   "company": "Welcome to the Jungle",
+   "title": "Business Analyste Testeur H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/volkswagen-financial-services/jobs/business-analyste-testeur-h-f_roissy-en-france",
+   "reason": "expérience demandée ≥ 3 ans « omaine equivalent . vous disposez d'au moins 3 annees d'experience dans le dom »",
+   "at": "2026-12-04T16:01:11+00:00"
+  },
+  {
+   "id": "eb5adbe879bb",
+   "company": "Welcome to the Jungle",
+   "title": "Data Transformation Analyste H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/volkswagen-financial-services/jobs/data-transformation-analyste-h-f_roissy-en-france",
+   "reason": "expérience demandée ≥ 5 ans « omaine equivalent . vous disposez d'au moins 5 annees d'experience dans le dom »",
+   "at": "2026-12-04T16:01:10+00:00"
+  },
+  {
+   "id": "8d1fa6631b08",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste Sécurité Financière H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/analyste-securite-financiere-h-f_lyon",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T16:01:08+00:00"
+  },
+  {
+   "id": "6d00907e74d9",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste et contrôleur / contrôleuse de la donnée budgétaire",
+   "url": "https://www.welcometothejungle.com/fr/companies/ministere-de-l-interieur/jobs/analyste-et-controleur-controleuse-de-la-donnee-budgetaire_fort-de-france",
+   "reason": "lieu inconnu ou hors zones",
+   "at": "2026-12-04T16:01:07+00:00"
+  },
+  {
+   "id": "241cbea67e9f",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste d'exploitation H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/atos/jobs/analyste-d-exploitation-h-f_lille_ATOS_K3Pb9ez",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T16:01:05+00:00"
+  },
+  {
+   "id": "93aae7cbde6e",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste développeur (F/H) - Applications spécifiques - Monétique",
+   "url": "https://www.welcometothejungle.com/fr/companies/credit-mutuel-alliance-federale/jobs/analyste-developpeur-monetique-h-f_strasbourg",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T16:01:04+00:00"
+  },
+  {
+   "id": "421b1967ff4c",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste développeur (F/H) - Déclaratif Commerçant - Monétique",
+   "url": "https://www.welcometothejungle.com/fr/companies/credit-mutuel-alliance-federale/jobs/analyste-developpeur-cobol-c-monetique-h-f_strasbourg_CMAF_RA6x3lz",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T16:01:03+00:00"
+  },
+  {
+   "id": "98df86fc6c11",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste développeur (F/H) - domaine Flux Emission - Monétique",
+   "url": "https://www.welcometothejungle.com/fr/companies/credit-mutuel-alliance-federale/jobs/analyste-developpeur-chef-de-projet-monetique-h-f_strasbourg",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T16:01:01+00:00"
+  },
+  {
+   "id": "993b8f293b05",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste développeur (F/H) - Applications spécifiques - Monétique",
+   "url": "https://www.welcometothejungle.com/fr/companies/credit-mutuel-alliance-federale/jobs/analyste-developpeur-confirme-cobol-c-h-f_strasbourg",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T16:00:59+00:00"
+  },
+  {
+   "id": "6339fd27243e",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste Supports et Tests Applicatifs H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/analyste-supports-et-tests-applicatifs-h-f_lyon_CA_yWNyKD2",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T16:00:58+00:00"
+  },
+  {
+   "id": "c37624255a72",
+   "company": "Welcome to the Jungle",
+   "title": "Stage - Analyste Valorisation d'entreprise secteur financier H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-analyste-valorisation-d-entreprise-secteur-financier-h-f_montrouge_CA_25Nz0am",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:00:58+00:00"
+  },
+  {
+   "id": "72d330f862c5",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste Consolidation et Reporting Financier H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/bnp-paribas-real-estate/jobs/analyste-consolidation-et-reporting-financier-h-f_boulogne-billancourt",
+   "reason": "expérience demandée ≥ 5 ans « role de gestion et vous justifiez de minimum 5 annees d'experience professionn »",
+   "at": "2026-12-04T16:00:56+00:00"
+  },
+  {
+   "id": "fc5e82fe6c79",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste développeur (F/H) - Mainframe Cobol",
+   "url": "https://www.welcometothejungle.com/fr/companies/credit-mutuel-alliance-federale/jobs/analyste-developpeur-mainframe-cobol-h-f_montpellier",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T16:00:55+00:00"
+  },
+  {
+   "id": "a623751e9588",
+   "company": "Welcome to the Jungle",
+   "title": "Security Operations Analyst",
+   "url": "https://www.welcometothejungle.com/fr/companies/huntress/jobs/security-operations-analyst_ie_ippnot3s",
+   "reason": "lieu inconnu ou hors zones",
+   "at": "2026-12-04T16:00:53+00:00"
+  },
+  {
+   "id": "0cf2db466b27",
+   "company": "Welcome to the Jungle",
+   "title": "Stagiaire – Analyste en Recherche Stratégique - H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/accenture-france/jobs/stagiaire-analyste-en-recherche-strategique-h-f_paris_AF_q5Y4QAG",
+   "reason": "titre exclu (stagiaire)",
+   "at": "2026-12-04T16:00:53+00:00"
+  },
+  {
+   "id": "50fc02ed0078",
+   "company": "Welcome to the Jungle",
+   "title": "CDD - Analyste risques opérationnels périmètre finance H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/cdd-analyste-risques-operationnels-perimetre-finance-h-f_montrouge",
+   "reason": "expérience demandée ≥ 3 ans « montrouge ile-de-france france · cdd · experience minimum 3.0 ans montrouge · cdd credit agricole s.a. vous »",
+   "at": "2026-12-04T16:00:50+00:00"
+  },
+  {
+   "id": "eb0528b9747b",
+   "company": "Welcome to the Jungle",
+   "title": "Stage - Analyste crédit H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-analyste-credit-h-f_montrouge_CA_5M5P4eL",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:00:50+00:00"
+  },
+  {
+   "id": "df61f69b74f4",
+   "company": "Welcome to the Jungle",
+   "title": "Stage - Analyste Financement Middle Office PERES H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-analyste-financement-middle-office-peres-h-f_montrouge_CA_OyRQzdP",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:00:50+00:00"
+  },
+  {
+   "id": "fb1a7e0b6c96",
+   "company": "Welcome to the Jungle",
+   "title": "Stage - Business IT Analyst H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-business-it-analyst-h-f_montrouge_CA_9qrZRym",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:00:50+00:00"
+  },
+  {
+   "id": "14feb998bfd6",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste SOC N3-DFIR H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/atos/jobs/analyste-soc-n3-dfir-h-f_bezons",
+   "reason": "expérience demandée ≥ 5 ans « bezons ile-de-france france · cdi · experience minimum 5.0 ans bezons · cdi au sein de l'equipe soc (secu »",
+   "at": "2026-12-04T16:00:49+00:00"
+  },
+  {
+   "id": "84c6f02ecfdd",
+   "company": "Welcome to the Jungle",
+   "title": "Business Analyst aéronautique - STAGE",
+   "url": "https://www.welcometothejungle.com/fr/companies/capgemini/jobs/business-analyst-aeronautique-stage_aix-en-provence_CAPGE_wM9jArD",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:00:49+00:00"
+  },
+  {
+   "id": "78dbcc470110",
+   "company": "Welcome to the Jungle",
+   "title": "Stage - Business Analyst H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-business-analyst-h-f_montrouge_CA_PQ4WQ0L",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:00:49+00:00"
+  },
+  {
+   "id": "324929ae01c7",
+   "company": "Welcome to the Jungle",
+   "title": "Stage - Analyste Investissement et Asset Management H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/praemia-reim/jobs/stage-analyste-investissement-et-asset-management-h-f_clichy",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:00:48+00:00"
+  },
+  {
+   "id": "58b3994ed1ce",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste de flux SEPA et Monétique",
+   "url": "https://www.welcometothejungle.com/fr/companies/xpollens/jobs/analyste-flux-back-office_paris",
+   "reason": "expérience demandée ≥ 4 ans « paris ile-de-france france · cdi · experience minimum 4.0 ans paris · cdi missions de notre analyste bac »",
+   "at": "2026-12-04T16:00:46+00:00"
+  },
+  {
+   "id": "b9564a64d054",
+   "company": "Welcome to the Jungle",
+   "title": "Agricultural Data & GIS Specialist",
+   "url": "https://www.welcometothejungle.com/fr/companies/hunteed/jobs/agricultural-data-gis-specialist_fribourg_t5i56qx7",
+   "reason": "expérience demandée ≥ 5 ans « de travail possible(s) fribourg, switzerland experience requise 5 an(s) formation requise master (i ou ii) lan »",
+   "at": "2026-12-04T16:00:43+00:00"
+  },
+  {
+   "id": "9af5c34bd542",
+   "company": "Welcome to the Jungle",
+   "title": "Développeur Power platform, Data et IA - F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/orano/jobs/developpeur-power-platform-data-et-ia-f-h_massy",
+   "reason": "contrat hors CDI/CDD (stage, alternance…)",
+   "at": "2026-12-04T16:00:40+00:00"
+  },
+  {
+   "id": "17497bc409d9",
+   "company": "Welcome to the Jungle",
+   "title": "FinOps Intern – FP&A & Data (F/H)",
+   "url": "https://www.welcometothejungle.com/fr/companies/worklife/jobs/finops-intern-fp-a-data-f-h_paris_WORKL_roay0wr",
+   "reason": "titre exclu (intern)",
+   "at": "2026-12-04T16:00:40+00:00"
+  },
+  {
+   "id": "2025e89f17df",
+   "company": "Welcome to the Jungle",
+   "title": "Stage - Assistant(e) Data Scientist – Red-team IA/Sécurité des LLMs H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-assistant-data-scientist-red-team-ia-securite-des-llms-h-f_montrouge",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:00:40+00:00"
+  },
+  {
+   "id": "9c1a52d661be",
+   "company": "Welcome to the Jungle",
+   "title": "Stage - Assistant(e) Data Scientist - Routage intelligent des prompts H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-assistant-data-scientist-routage-intelligent-des-prompts-h-f_montrouge",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:00:40+00:00"
+  },
+  {
+   "id": "5fc89527be31",
+   "company": "Welcome to the Jungle",
+   "title": "STAGE - Chef de projet DataScientist H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-chef-de-projet-datascientist-h-f_paris",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:00:40+00:00"
+  },
+  {
+   "id": "f52d93fb11ca",
+   "company": "Welcome to the Jungle",
+   "title": "Stage - Analyste data Achats H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-analyste-data-achats-h-f_montrouge",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:00:40+00:00"
+  },
+  {
+   "id": "dc0e91e76888",
+   "company": "Welcome to the Jungle",
+   "title": "DATA GOVERNANCE MANAGER H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/data-governance-manager-h-f_massy",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-04T16:00:40+00:00"
+  },
+  {
+   "id": "7e92cc7cf4ab",
+   "company": "Welcome to the Jungle",
+   "title": "STAGE - Data Scientist Santé & Prévoyance H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-data-scientist-sante-prevoyance-h-f_paris",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:00:40+00:00"
+  },
+  {
+   "id": "bcb21b73c446",
+   "company": "Welcome to the Jungle",
+   "title": "Stage - Assistant(e) Data Scientist – Agents pour le développement ML H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-assistant-data-scientist-agents-pour-le-developpement-ml-h-f_montrouge",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:00:40+00:00"
+  },
+  {
+   "id": "2ec4891e6ec9",
+   "company": "Welcome to the Jungle",
+   "title": "Stage - Assistant(e) Data Scientist – Speech-to-speech en temps réel H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-assistant-data-scientist-speech-to-speech-en-temps-reel-h-f_montrouge",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:00:40+00:00"
+  },
+  {
+   "id": "2794189c5423",
+   "company": "Welcome to the Jungle",
+   "title": "Stage - Analyste data développeur power BI Travel & Véhicules H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-analyste-data-developpeur-power-bi-travel-vehicules-h-f_montrouge_CA_0g0DYm0",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:00:40+00:00"
+  },
+  {
+   "id": "4ca763f6ab95",
+   "company": "Welcome to the Jungle",
+   "title": "BETC Fullsix - Consultant Data Marketing (H/F/X) - CDI",
+   "url": "https://www.welcometothejungle.com/fr/companies/havas-sa/jobs/betc-fullsix-consultant-data-marketing-h-f-x-cdi_pantin",
+   "reason": "expérience demandée ≥ 3 ans « ue un plus. le profil que nous recherchons · 3 a 4 ans d'experience en conseil, »",
+   "at": "2026-12-04T16:00:39+00:00"
+  },
+  {
+   "id": "910f1a59a3a3",
+   "company": "Welcome to the Jungle",
+   "title": "Stage - Consultant Data CRM Brevo",
+   "url": "https://www.welcometothejungle.com/fr/companies/elevate/jobs/stage-consultant-data-crm-brevo_paris",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T16:00:39+00:00"
+  },
+  {
+   "id": "d51302ea03d1",
+   "company": "Welcome to the Jungle",
+   "title": "Manager Data / IA H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/bartle/jobs/manager-data-ia-h-f_paris-17e-arrondissement",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-04T16:00:39+00:00"
+  },
+  {
+   "id": "f64b5772bf69",
+   "company": "Welcome to the Jungle",
+   "title": "Stagiaire – Data, IA & Analytics H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/bartle/jobs/stagiaire-de-cesure-consultant-en-management-h-f_paris",
+   "reason": "titre exclu (stagiaire)",
+   "at": "2026-12-04T16:00:39+00:00"
+  },
   {
    "id": "9492b13523e7",
    "company": "jobup.ch",
@@ -10784,1222 +12000,6 @@
    "url": "https://www.hellowork.com/fr-fr/emplois/85913134.html",
    "reason": "titre exclu (expert)",
    "at": "2026-11-26T23:55:45+00:00"
-  },
-  {
-   "id": "e7d5289b9037",
-   "company": "HelloWork",
-   "title": "Analyste Crédit H/F Actual group",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85921644.html",
-   "reason": "expérience demandée ≥ 5 ans « anque ou finance), vous justifiez d'au moins 5 ans d'experience en analyse »",
-   "at": "2026-11-26T23:55:36+00:00"
-  },
-  {
-   "id": "a816446db762",
-   "company": "HelloWork",
-   "title": "Analyste de Tests & Validation SAP S - 4Hana Sd - Mm H/F Metaline",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85914136.html",
-   "reason": "expérience demandée ≥ 4 ans « ais professionnel. experience et formation - 4 a 10 ans d'experience en tests et »",
-   "at": "2026-11-26T23:55:34+00:00"
-  },
-  {
-   "id": "a62a1f3a490a",
-   "company": "HelloWork",
-   "title": "Analyste Revenus Fournisseurs H/F Intersport",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85921094.html",
-   "reason": "expérience demandée ≥ 5 ans « , vous justifiez d'une experience d'au moins 5 ans dans un environnement ne »",
-   "at": "2026-11-26T23:55:33+00:00"
-  },
-  {
-   "id": "b9acae2e3f97",
-   "company": "HelloWork",
-   "title": "Analyste Voc H/F Bouygues Telecom",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85912735.html",
-   "reason": "expérience demandée ≥ 5 ans « ur specialise en cybersecurite avec au moins 5 ans d'experience en securite »",
-   "at": "2026-11-26T23:55:31+00:00"
-  },
-  {
-   "id": "321bd95a1a5c",
-   "company": "HelloWork",
-   "title": "Business Analyst Salesforce H/F Accenture France",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85923678.html",
-   "reason": "expérience demandée ≥ 3 ans (lu par l'IA) « Vous avez une expérience préalable en tant que Business Analyst Senior ou Consultant ou Lead Fonctionnel »",
-   "at": "2026-11-26T23:55:29+00:00"
-  },
-  {
-   "id": "0a199bba8b0d",
-   "company": "HelloWork",
-   "title": "Business Analyst Servicenow H/F Inetum",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85913143.html",
-   "reason": "expérience demandée ≥ 3 ans « , systemes d'information ou gestion de projetexperience confirmee en tant que business ana »",
-   "at": "2026-11-26T23:55:27+00:00"
-  },
-  {
-   "id": "70b7d4051dda",
-   "company": "HelloWork",
-   "title": "Analyst Crédit en CDI H/F Talents Banque & Assurance",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85917325.html",
-   "reason": "expérience demandée ≥ 5 ans « emiere experience professionnelle d'au moins 5 ans en analyse credit. ce po »",
-   "at": "2026-11-26T23:55:24+00:00"
-  },
-  {
-   "id": "c5f0e390d2e9",
-   "company": "HelloWork",
-   "title": "Security Monitoring Analyst H/F AXA Group Operations",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85925948.html",
-   "reason": "expérience demandée ≥ 3 ans « atory overall work experience in the field - 3-5 years of experience in a secur »",
-   "at": "2026-11-26T23:55:22+00:00"
-  },
-  {
-   "id": "0d355270d2e1",
-   "company": "HelloWork",
-   "title": "Product Owner Data Bi H/F StarClay",
-   "url": "https://www.hellowork.com/fr-fr/emplois/84863892.html",
-   "reason": "expérience demandée ≥ 5 ans « ata ou equivalent, vous justifiez d'au moins 5 ans d'experience dans la ges »",
-   "at": "2026-11-26T23:55:21+00:00"
-  },
-  {
-   "id": "70a0d5d190d8",
-   "company": "HelloWork",
-   "title": "Ingénieur Devsecops Big Data H/F ALTEN",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85916151.html",
-   "reason": "expérience demandée ≥ 3 ans « s, ou un domaine connexe.experience :minimum 3 ans d'experience professionn »",
-   "at": "2026-11-26T23:55:18+00:00"
-  },
-  {
-   "id": "c8d98914f77e",
-   "company": "jobs.ch",
-   "title": "Global IT Business Analyst HR 100% (m/w/d) - Luzern",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/1f7ba4df-d712-4a20-b905-ac8f1dfe31d3/",
-   "reason": "expérience demandée ≥ 3 ans « e avec experience professionnelle pertinente plusieurs annees d'experience en tant que gestionnaire »",
-   "at": "2026-11-26T15:23:29+00:00"
-  },
-  {
-   "id": "49afceb1eb21",
-   "company": "HelloWork",
-   "title": "Managing Consultant Physical ai & Robotics H/F Capgemini",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85907684.html",
-   "reason": "expérience demandée ≥ 9 ans « rofil recherche votre profilvous disposez de plus de 8 ans d'experience dans la rob »",
-   "at": "2026-11-26T15:22:35+00:00"
-  },
-  {
-   "id": "a8d4b0e85a14",
-   "company": "HelloWork",
-   "title": "Senior ai Platform Engineer H/F Dynames- Tech",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85911584.html",
-   "reason": "titre exclu (senior)",
-   "at": "2026-11-26T15:22:34+00:00"
-  },
-  {
-   "id": "04ee23129f19",
-   "company": "HelloWork",
-   "title": "Business Analyst Télécom H/F T-T CONSULTING",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85900769.html",
-   "reason": "expérience demandée ≥ 5 ans « le profil recherche competences techniques- 5 a 7 ans d'experience dans le dom »",
-   "at": "2026-11-26T15:22:32+00:00"
-  },
-  {
-   "id": "7da6bcc969b8",
-   "company": "HelloWork",
-   "title": "Product Owner Data H/F Cette entreprise souhaite rester anonyme",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85906664.html",
-   "reason": "expérience demandée ≥ 8 ans « , jira, confluence. profil recherche minimum 8 ans d'experience dans les en »",
-   "at": "2026-11-26T15:22:27+00:00"
-  },
-  {
-   "id": "17e81beef4d4",
-   "company": "jobup.ch",
-   "title": "AI Operations Specialist (80-100%)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/a7c79673-f818-4d3e-be70-e7689432f533/",
-   "reason": "contrat non précisé",
-   "at": "2026-11-26T11:40:48+00:00"
-  },
-  {
-   "id": "8bcb01274215",
-   "company": "jobup.ch",
-   "title": "Senior AI Architect — AI Factory (f/m/d)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/6c9e9dd8-c11a-4e23-ab62-f7da7e44b2c0/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-11-26T11:40:48+00:00"
-  },
-  {
-   "id": "f03fb9b9e3a1",
-   "company": "jobup.ch",
-   "title": "Data Engineer (AI Projects)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/91565e11-8daf-4763-9baf-c0ea4d2a2a54/",
-   "reason": "contrat non précisé",
-   "at": "2026-11-26T11:40:47+00:00"
-  },
-  {
-   "id": "2d87077a81c7",
-   "company": "jobup.ch",
-   "title": "Pricing-Specialist / Speditionsfachmann 80 - 100% (m/w/d)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/e0e64ab9-838a-415e-b79d-0a7575165791/",
-   "reason": "expérience demandée ≥ 3 ans « ise de transit etablie et dynamique avec une longue experience sur le marche. l'entrepr »",
-   "at": "2026-11-26T11:40:45+00:00"
-  },
-  {
-   "id": "287f3d199896",
-   "company": "jobup.ch",
-   "title": "Product Designer - Digital Platforms (Real Estate, CRM & AI) (f/m/d) | 80–100% | Hybrid Working Model | Zürich, Switzerland",
-   "url": "https://www.jobup.ch/fr/emplois/detail/dc6a5ed9-df0b-4175-b63e-9a54647e3aea/",
-   "reason": "expérience demandée ≥ 6 ans « et l'efficacite de l'equipe. qualifications plus de 5 ans d'experience en tant que »",
-   "at": "2026-11-26T11:40:43+00:00"
-  },
-  {
-   "id": "5777249925c8",
-   "company": "jobup.ch",
-   "title": "Analyste développeur(-euse)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/98afc625-a016-46ec-a248-802fa6f70a61/",
-   "reason": "expérience demandée ≥ 5 ans « onnaissance de l'environnement .net c#, avec 5 annees d'experience professionn »",
-   "at": "2026-11-26T11:40:42+00:00"
-  },
-  {
-   "id": "f2c508e09e50",
-   "company": "jobup.ch",
-   "title": "Data Engineer 80 - 100 %",
-   "url": "https://www.jobup.ch/fr/emplois/detail/82f35bc3-cf81-486e-8392-274406b6b2dd/",
-   "reason": "expérience demandée ≥ 5 ans « es solutions innovantes. competences minimum 5 ans d'experience en data eng »",
-   "at": "2026-11-26T11:40:39+00:00"
-  },
-  {
-   "id": "7575ca6bb60a",
-   "company": "jobup.ch",
-   "title": "(Senior) Data & Analytics Spezialist/in 40-50 %",
-   "url": "https://www.jobup.ch/fr/emplois/detail/40e91208-5559-4094-8415-4ac22a9dbb8b/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-11-26T11:40:39+00:00"
-  },
-  {
-   "id": "d52ce44afe7a",
-   "company": "jobup.ch",
-   "title": "Professional Data Engineer",
-   "url": "https://www.jobup.ch/fr/emplois/detail/bf4e15ae-48b4-4148-ac8d-b9a279d2b4c8/",
-   "reason": "contrat non précisé",
-   "at": "2026-11-26T11:40:37+00:00"
-  },
-  {
-   "id": "2bd728b788d5",
-   "company": "jobup.ch",
-   "title": "Business Data Analyst",
-   "url": "https://www.jobup.ch/fr/emplois/detail/fe71bb0a-aee5-42ab-8c4f-a4cb29904664/",
-   "reason": "expérience demandée ≥ 5 ans « resolution de problemes. competences minimum 5 ans d'experience en data eng »",
-   "at": "2026-11-26T11:40:36+00:00"
-  },
-  {
-   "id": "2d68e33705a9",
-   "company": "jobs.ch",
-   "title": "Application Analyst Epic Orders",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/32340a84-1768-4b4a-adce-7b2c4d3c4337/",
-   "reason": "allemand exigé « kommunizierst sicher in deutsch und englisch unser angebot abwec »",
-   "at": "2026-11-26T11:40:10+00:00"
-  },
-  {
-   "id": "a9b7e5f54840",
-   "company": "jobs.ch",
-   "title": "Global Pricing Lead, Global Pricing & Innovative Contracting",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/b6fc57ea-6d21-4992-a391-778a3d9a808d/",
-   "reason": "titre exclu (lead)",
-   "at": "2026-11-26T11:40:10+00:00"
-  },
-  {
-   "id": "bf56a439c5cf",
-   "company": "jobs.ch",
-   "title": "Analyste développeur(-euse)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/98afc625-a016-46ec-a248-802fa6f70a61/",
-   "reason": "expérience demandée ≥ 5 ans « onnaissance de l'environnement .net c#, avec 5 annees d'experience professionn »",
-   "at": "2026-11-26T11:40:09+00:00"
-  },
-  {
-   "id": "ee695717ccf7",
-   "company": "jobs.ch",
-   "title": "Business Analyst Schadenmanagement 80 - 100 %",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/86c4c455-d8d4-4896-972b-83526531c493/",
-   "reason": "allemand exigé « s et conceptuelles, vous maitrisez parfaitement l'allemand. le francais est un »",
-   "at": "2026-11-26T11:40:07+00:00"
-  },
-  {
-   "id": "fb5d6d19f64d",
-   "company": "jobs.ch",
-   "title": "Senior Business Analyst Digital Banking Security (a) (80-100%)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/4c74c75c-9283-4909-9cf6-7e9d8a98d642/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-11-26T11:40:07+00:00"
-  },
-  {
-   "id": "a7b5288e722d",
-   "company": "jobs.ch",
-   "title": "Business Analyst & Consultant im ERP-Umfeld (80–100 %)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/2c087768-bd2a-4dc7-a1d0-24226c3e6951/",
-   "reason": "expérience non précisée (ni sur la fiche, ni par l'IA)",
-   "at": "2026-11-26T11:40:06+00:00"
-  },
-  {
-   "id": "ec5de6615521",
-   "company": "jobs.ch",
-   "title": "Data Product Engineer (m/w/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/a4465c59-da95-45d7-b5d3-5c20d94319aa/",
-   "reason": "annonce en allemand (titre)",
-   "at": "2026-11-26T11:40:04+00:00"
-  },
-  {
-   "id": "6dbe676f3677",
-   "company": "jobs.ch",
-   "title": "Senior Data Engineer (alle)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/f1002b9d-9e72-4760-8eb3-9c694e51c97b/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-11-26T11:40:04+00:00"
-  },
-  {
-   "id": "21b786072f35",
-   "company": "jobs.ch",
-   "title": "Head of Platform & Data (m/w/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/d2906638-a6d5-4d05-b16e-7650d408e7aa/",
-   "reason": "titre exclu (head)",
-   "at": "2026-11-26T11:40:04+00:00"
-  },
-  {
-   "id": "0a738a70c71a",
-   "company": "jobs.ch",
-   "title": "Master Data Lead | 80-100% | Schlieren",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/f39b106d-dca9-458f-bdf5-7bcfaebedb11/",
-   "reason": "titre exclu (lead)",
-   "at": "2026-11-26T11:40:02+00:00"
-  },
-  {
-   "id": "ca3e484d146d",
-   "company": "jobs.ch",
-   "title": "(Senior) Data & Analytics Spezialist/in 40-50 %",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/c6a7a477-a89f-4ea0-8171-6fd95a31c62e/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-11-26T11:40:02+00:00"
-  },
-  {
-   "id": "ec7c24be445f",
-   "company": "HelloWork",
-   "title": "Analyste d'Exploitation Mainframe H/F DCS Easyware",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85902649.html",
-   "reason": "expérience demandée ≥ 3 ans « nts. le profil recherche vous disposez d'une experience confirmee en exploitation mainfram »",
-   "at": "2026-11-26T11:39:12+00:00"
-  },
-  {
-   "id": "dd33343203e0",
-   "company": "HelloWork",
-   "title": "Senior ai Engineer - Tech Lead IA H/F Alfene",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85899495.html",
-   "reason": "titre exclu (senior)",
-   "at": "2026-11-26T11:39:12+00:00"
-  },
-  {
-   "id": "2d3839d34cb5",
-   "company": "HelloWork",
-   "title": "Data Analyst H/F Viamedis",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85797110.html",
-   "reason": "expérience demandée ≥ 3 ans (lu par l'IA) « Niveau Bac +5 (master) : Master Universitaire (en statistiques, mathématiques, data (analyst / science) gestio »",
-   "at": "2026-11-26T11:38:51+00:00"
-  },
-  {
-   "id": "5e687cbd085a",
-   "company": "HelloWork",
-   "title": "Data Engineer Spark - Scala - Plateforme Big Data H/F Externatic",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85894159.html",
-   "reason": "expérience demandée ≥ 15 ans « ence\": 12} les missions du poste cree il y a 15 ans, externatic est l'un des »",
-   "at": "2026-11-26T11:38:42+00:00"
-  },
-  {
-   "id": "1d9a5149d40d",
-   "company": "HelloWork",
-   "title": "IA Data Product Owner H/F Devoteam France",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85901502.html",
-   "reason": "expérience demandée ≥ 5 ans « e profil recherche vous justifiez d'au moins 5 ans d'experience en tant que »",
-   "at": "2026-11-26T11:38:40+00:00"
-  },
-  {
-   "id": "593b08d9b366",
-   "company": "HelloWork",
-   "title": "Tech Lead Data - Data Architect H/F Externatic",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85896230.html",
-   "reason": "titre exclu (lead)",
-   "at": "2026-11-26T11:38:37+00:00"
-  },
-  {
-   "id": "54dca28afc3a",
-   "company": "HelloWork",
-   "title": "Architecte Logiciel Data H/F PB Solutions",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85905167.html",
-   "reason": "titre exclu (architecte)",
-   "at": "2026-11-26T11:38:37+00:00"
-  },
-  {
-   "id": "0541d80d8194",
-   "company": "jobup.ch",
-   "title": "Pricing-Specialist / Speditionsfachfrau 80 - 100% (m/w/d)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/a3450c38-3643-42fd-82c0-7948e2d3c310/",
-   "reason": "expérience demandée ≥ 3 ans « ise de transit etablie et dynamique avec une longue experience sur le marche. l'entrepr »",
-   "at": "2026-11-26T01:02:45+00:00"
-  },
-  {
-   "id": "3db68fe179be",
-   "company": "jobup.ch",
-   "title": "Analyste fonctionnel IT – Applications industrielles FR/EN (H/F)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/2a10f17d-d3a9-4f0c-8289-117ead1c94b3/",
-   "reason": "expérience demandée ≥ 3 ans « n, en informatique ou experience equivalente experience confirmee dans un environnement in »",
-   "at": "2026-11-26T01:02:43+00:00"
-  },
-  {
-   "id": "fd284368b277",
-   "company": "jobs.ch",
-   "title": "Data Quality Engineer (m/w/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/2144198d-1f2e-4995-b2e8-345b093b5de9/",
-   "reason": "expérience demandée ≥ 3 ans « ues a la direction qualifications : au moins 3 ans d'experience en qualite »",
-   "at": "2026-11-26T01:02:17+00:00"
-  },
-  {
-   "id": "e1cfdd3e8966",
-   "company": "jobs.ch",
-   "title": "Senior AI and Machine Learning Lead (80-100%)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/fcda5434-fe99-4819-aa2e-ab4eb70baead/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-11-26T01:02:17+00:00"
-  },
-  {
-   "id": "3b59cd68392c",
-   "company": "jobs.ch",
-   "title": "Data Quality Engineer (m/w/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/fd97d371-ed47-4457-b0a1-942c4e4c6f9e/",
-   "reason": "annonce en allemand (titre)",
-   "at": "2026-11-26T01:02:16+00:00"
-  },
-  {
-   "id": "d8df405aa77e",
-   "company": "HelloWork",
-   "title": "Architecte IA - Architecte Llm H/F Storm Group",
-   "url": "https://www.hellowork.com/fr-fr/emplois/84789632.html",
-   "reason": "titre exclu (architecte)",
-   "at": "2026-11-26T01:01:37+00:00"
-  },
-  {
-   "id": "450a94498a9e",
-   "company": "HelloWork",
-   "title": "Responsable Pricing H/F Guerlain",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85890839.html",
-   "reason": "expérience demandée ≥ 10 ans « vous avez une experience reussie d'au moins 10 ans dans les produits de con »",
-   "at": "2026-11-26T01:01:35+00:00"
-  },
-  {
-   "id": "408015d34413",
-   "company": "HelloWork",
-   "title": "Business Analyst - Assurance H/F Storm Group",
-   "url": "https://www.hellowork.com/fr-fr/emplois/84789652.html",
-   "reason": "expérience demandée ≥ 3 ans (lu par l'IA) « Tu justifies d'une expérience réussie sur un poste similaire de Business Analyst ou de Consultant(e) MOA dans  » (retirée)",
-   "at": "2026-11-26T01:01:23+00:00"
-  },
-  {
-   "id": "2b4051e029cb",
-   "company": "HelloWork",
-   "title": "Business Analyst Senior H/F AGH Consulting",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85883521.html",
-   "reason": "titre exclu (senior)",
-   "at": "2026-11-26T01:01:23+00:00"
-  },
-  {
-   "id": "34c6dd1b5e21",
-   "company": "HelloWork",
-   "title": "Analyst Soc - Secteur Défense H/F ALTEN",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85883598.html",
-   "reason": "expérience demandée ≥ 3 ans « 5) en cybersecurite, informatique ou reseaux.experience confirmee en soc, threat hunting o »",
-   "at": "2026-11-26T01:01:04+00:00"
-  },
-  {
-   "id": "08abdd3c00f8",
-   "company": "HelloWork",
-   "title": "Data Quality & Mdm Specialist H/F Elis",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85883720.html",
-   "reason": "expérience demandée ≥ 3 ans « systemes d'information ou equivalent.minimum 3 ans d'experience en qualite »",
-   "at": "2026-11-26T01:01:03+00:00"
-  },
-  {
-   "id": "50110d08c157",
-   "company": "HelloWork",
-   "title": "Head Of Data Governance & Master Data Manageme H/F Elis",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85883702.html",
-   "reason": "titre exclu (head)",
-   "at": "2026-11-26T01:01:02+00:00"
-  },
-  {
-   "id": "62c9fc224d19",
-   "company": "jobup.ch",
-   "title": "Product Owner AI Products (all) 80-100%",
-   "url": "https://www.jobup.ch/fr/emplois/detail/dbc7091c-afc8-413d-a854-e3f56082654a/",
-   "reason": "expérience demandée ≥ 3 ans « professionnelle de plusieurs annees par une solide experience en analyse metier : inge »",
-   "at": "2026-11-25T15:42:31+00:00"
-  },
-  {
-   "id": "89d30ac2d033",
-   "company": "jobup.ch",
-   "title": "Data Engineer (AI Projects)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/7b1c76dc-74c8-43cd-b5fb-5278cf9a2138/",
-   "reason": "contrat non précisé",
-   "at": "2026-11-25T15:42:29+00:00"
-  },
-  {
-   "id": "3056d96707d5",
-   "company": "jobup.ch",
-   "title": "Senior AI & Machine Learning Lead 80-100% (f/m/d) (Contract through our external payroll partner, immediate start for 12 months, possible extension)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/d4f9c2d7-93b5-4ac2-9316-3e68e9e8ccd8/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-11-25T15:42:29+00:00"
-  },
-  {
-   "id": "4618b44590c9",
-   "company": "jobup.ch",
-   "title": "Executive Director, Product, Data and AI Enablement",
-   "url": "https://www.jobup.ch/fr/emplois/detail/fad1592a-f591-4ea9-b6bc-7dc1e700434d/",
-   "reason": "titre exclu (director)",
-   "at": "2026-11-25T15:42:28+00:00"
-  },
-  {
-   "id": "5ee9ce6d1dbb",
-   "company": "jobup.ch",
-   "title": "Senior Business Analyst – Pricing & Modelling",
-   "url": "https://www.jobup.ch/fr/emplois/detail/6366d819-0dbc-4651-b677-a2b4cf0489f5/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-11-25T15:42:28+00:00"
-  },
-  {
-   "id": "d41ca8d02f78",
-   "company": "jobs.ch",
-   "title": "DATA ENGINEER 80 - 100 %",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/0f521d94-5775-4027-a838-26f619c8ccae/",
-   "reason": "expérience non précisée (ni sur la fiche, ni par l'IA)",
-   "at": "2026-11-25T15:42:03+00:00"
-  },
-  {
-   "id": "34ac0fa062b8",
-   "company": "jobs.ch",
-   "title": "Senior IT Business Analyst (m/w) 80 - 100%",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/0db9e9ab-a732-4f18-a639-25e52563c365/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-11-25T15:42:03+00:00"
-  },
-  {
-   "id": "917a5f38e2ab",
-   "company": "jobs.ch",
-   "title": "Safety Data Analyst (80-100%)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/1a5652e6-ab63-4dbe-a4e3-de96c79f8210/",
-   "reason": "expérience demandée ≥ 3 ans « stion de l'information ou domaine similaire) experience averee avec des outils d'intell »",
-   "at": "2026-11-25T15:42:03+00:00"
-  },
-  {
-   "id": "f184dba2bfd0",
-   "company": "jobs.ch",
-   "title": "Manager Media Investment Audit & Pricing (m/w/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/7729b8e8-7e6e-44dd-9737-1decf27f611a/",
-   "reason": "titre exclu (manager)",
-   "at": "2026-11-25T15:42:03+00:00"
-  },
-  {
-   "id": "6046ebcea62e",
-   "company": "jobs.ch",
-   "title": "Senior Business Analyst – Pricing & Modelling",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/6366d819-0dbc-4651-b677-a2b4cf0489f5/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-11-25T15:42:03+00:00"
-  },
-  {
-   "id": "63b0a6994c78",
-   "company": "jobs.ch",
-   "title": "AI & Cloud Application Architect",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/c8c84032-0bfb-4905-ba6d-3bae3c5817d4/",
-   "reason": "titre exclu (architect)",
-   "at": "2026-11-25T15:42:03+00:00"
-  },
-  {
-   "id": "83d6f8181e1f",
-   "company": "jobs.ch",
-   "title": "AI@Operations Program Manager (m/w/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/c5dac0b9-2969-452e-a9b1-91238889bd75/",
-   "reason": "titre exclu (manager)",
-   "at": "2026-11-25T15:42:03+00:00"
-  },
-  {
-   "id": "769504ca51f8",
-   "company": "HelloWork",
-   "title": "Superviseur Business Intelligence & IA H/F RYDGE Conseil",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85860644.html",
-   "reason": "expérience demandée ≥ 5 ans « ieure, vous avez une experience d'au minimum 5 ans, en provenance d'un cabi »",
-   "at": "2026-11-25T15:41:21+00:00"
-  },
-  {
-   "id": "69a55286640f",
-   "company": "HelloWork",
-   "title": "Pfe- Démarche IA H/F SPIE BATIGNOLLES",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85861809.html",
-   "reason": "expérience non précisée (ni sur la fiche, ni par l'IA)",
-   "at": "2026-11-25T15:41:19+00:00"
-  },
-  {
-   "id": "da1384a67048",
-   "company": "HelloWork",
-   "title": "Développeur IA Confirmé H/F Groupe Apicil",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85874703.html",
-   "reason": "titre exclu (confirme)",
-   "at": "2026-11-25T15:41:06+00:00"
-  },
-  {
-   "id": "acb156e21b67",
-   "company": "HelloWork",
-   "title": "CDI - Pricing & Marketing Analyst H/F Chanel",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85871667.html",
-   "reason": "expérience demandée ≥ 5 ans « d'ingenieur, vous possedez une experience de 5 ans minimum dans une fonctio »",
-   "at": "2026-11-25T15:41:04+00:00"
-  },
-  {
-   "id": "d41df08dfbd0",
-   "company": "HelloWork",
-   "title": "Senior ai Solution Architect H/F Akkodis",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85860761.html",
-   "reason": "titre exclu (senior)",
-   "at": "2026-11-25T15:41:04+00:00"
-  },
-  {
-   "id": "91e8ffccf601",
-   "company": "HelloWork",
-   "title": "Business Analyst H/F PICKUP",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85863090.html",
-   "reason": "expérience demandée ≥ 3 ans « nce ou equivalent. vous justifiez d'au moins 3 ans d'experience en tant que »",
-   "at": "2026-11-25T15:40:56+00:00"
-  },
-  {
-   "id": "f56e68822c13",
-   "company": "HelloWork",
-   "title": "Head Of Data Governance & Master Data Manageme H/F Elis",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85876333.html",
-   "reason": "titre exclu (head)",
-   "at": "2026-11-25T15:40:55+00:00"
-  },
-  {
-   "id": "6e08ccfe96b8",
-   "company": "HelloWork",
-   "title": "Lead Electrical - Data Centers H/F Patriarche",
-   "url": "https://www.hellowork.com/fr-fr/emplois/80533312.html",
-   "reason": "titre exclu (lead)",
-   "at": "2026-11-25T15:40:55+00:00"
-  },
-  {
-   "id": "2ba2964072cb",
-   "company": "HelloWork",
-   "title": "Data et Audience Manager H/F JCDecaux",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85872222.html",
-   "reason": "titre exclu (manager)",
-   "at": "2026-11-25T15:40:53+00:00"
-  },
-  {
-   "id": "95c6152a9d88",
-   "company": "jobup.ch",
-   "title": "Actuaire Vie - Pricing et Développement de Produits [FR/DE/ENG] (h/f/x) -100%",
-   "url": "https://www.jobup.ch/fr/emplois/detail/ef89da9b-01d1-4b15-8494-a0bf37f98c23/",
-   "reason": "expérience demandée ≥ 5 ans « ciences des donnees ou equivalent au minimum 5 annees d'experience en actuaria »",
-   "at": "2026-11-25T01:29:28+00:00"
-  },
-  {
-   "id": "1e0888dbe9fb",
-   "company": "HelloWork",
-   "title": "Lead IA Adoption H/F Bouygues Construction",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85844244.html",
-   "reason": "titre exclu (lead)",
-   "at": "2026-11-25T01:28:16+00:00"
-  },
-  {
-   "id": "be1255a9fdc6",
-   "company": "HelloWork",
-   "title": "Développeur IA Agentique H/F Acensi",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85843961.html",
-   "reason": "expérience demandée ≥ 4 ans « e en informatique, vous justifiez d'au moins 4 ans d'experience en developp »",
-   "at": "2026-11-25T01:28:16+00:00"
-  },
-  {
-   "id": "fbdfd8f5fa7d",
-   "company": "HelloWork",
-   "title": "Data Scientist Tarification IARD H/F AXA en France",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85851241.html",
-   "reason": "expérience demandée ≥ 3 ans « liquees ou equivalent et disposez d'au moins 3 ans d'experience en data sci »",
-   "at": "2026-11-25T01:28:13+00:00"
-  },
-  {
-   "id": "e0691e66d7dd",
-   "company": "HelloWork",
-   "title": "Senior ai Engineer Palantir H/F Alfene",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85848874.html",
-   "reason": "titre exclu (senior)",
-   "at": "2026-11-25T01:28:13+00:00"
-  },
-  {
-   "id": "92a3c37165fa",
-   "company": "HelloWork",
-   "title": "Architect - ai Platform Engineer H/F Bouygues Construction",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85844242.html",
-   "reason": "titre exclu (architect)",
-   "at": "2026-11-25T01:28:13+00:00"
-  },
-  {
-   "id": "1c5fde304623",
-   "company": "HelloWork",
-   "title": "Analyste Soc N2 H/F Nomios",
-   "url": "https://www.hellowork.com/fr-fr/emplois/84224709.html",
-   "reason": "expérience demandée ≥ 3 ans « edez une experience significative d'au moins 3 ans en analyse de donnees.or »",
-   "at": "2026-11-25T01:28:12+00:00"
-  },
-  {
-   "id": "953428db7621",
-   "company": "HelloWork",
-   "title": "Axa Health Business - Head Of Pricing And Underwriting Partnership F - M H/F AXA en France",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85850609.html",
-   "reason": "titre exclu (head)",
-   "at": "2026-11-25T01:28:12+00:00"
-  },
-  {
-   "id": "e42a85705b9e",
-   "company": "HelloWork",
-   "title": "Analyste IA & Déploiement Agentique H/F IDEX",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85844449.html",
-   "reason": "expérience demandée ≥ 3 ans « ique, data science ou ia), vous justifiez de 3 a 4 ans d'experience (en cabinet »",
-   "at": "2026-11-25T01:28:09+00:00"
-  },
-  {
-   "id": "d37ccd83dbef",
-   "company": "HelloWork",
-   "title": "Analyste Revenus Fournisseur H/F Exolys",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85844113.html",
-   "reason": "expérience demandée ≥ 5 ans « trole de gestion, vous beneficiez d'au moins 5 ans d'experience dans une fo »",
-   "at": "2026-11-25T01:28:08+00:00"
-  },
-  {
-   "id": "b3461cfe00f2",
-   "company": "HelloWork",
-   "title": "Analyste ADV H/F Alliance Healthcare Recrutement",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85845795.html",
-   "reason": "expérience demandée ≥ 3 ans « te, commerce ou administration des ventes. - experience confirmee dans un environnement ad »",
-   "at": "2026-11-25T01:28:06+00:00"
-  },
-  {
-   "id": "41288207e13f",
-   "company": "HelloWork",
-   "title": "Business Analyst Salesforce H/F Capgemini",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85846952.html",
-   "reason": "expérience demandée ≥ 3 ans « echerche * titulaire d'un master it avec une experience significative sur salesforce dans le s »",
-   "at": "2026-11-25T01:28:04+00:00"
-  },
-  {
-   "id": "c7ce88b8e872",
-   "company": "jobup.ch",
-   "title": "Sales Business Analyst - 9 month contract",
-   "url": "https://www.jobup.ch/fr/emplois/detail/aa710aa4-b59a-4e4a-9f75-283006c63b9d/",
-   "reason": "contrat non précisé",
-   "at": "2026-11-24T16:56:25+00:00"
-  },
-  {
-   "id": "98c88b253027",
-   "company": "HelloWork",
-   "title": "Responsable Transformation Digitale RH et IA H/F BUT",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85843397.html",
-   "reason": "expérience demandée ≥ 3 ans « on superieure (bac +5), vous justifiez d'une experience significative en gestion de projets si »",
-   "at": "2026-11-24T16:55:12+00:00"
-  },
-  {
-   "id": "e25f57056364",
-   "company": "HelloWork",
-   "title": "Ingénieur Software IA H/F LHH Recruitment Solutions",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85843111.html",
-   "reason": "expérience demandée ≥ 3 ans « ce artificielle ou domaine connexe. -minimum 3 ans d'experience en developp »",
-   "at": "2026-11-24T16:55:10+00:00"
-  },
-  {
-   "id": "e0b1d0667ba9",
-   "company": "jobup.ch",
-   "title": "Sales Analyst (m/w/d)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/8edf016a-fa4d-4b98-976d-67465fa9d9f7/",
-   "reason": "annonce en allemand (titre)",
-   "at": "2026-11-24T15:58:29+00:00"
-  },
-  {
-   "id": "12b45a72af20",
-   "company": "jobup.ch",
-   "title": "Safety Data Analyst (80-100%)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/4bba072f-35bd-401b-adb6-e5258fb8650d/",
-   "reason": "expérience demandée ≥ 3 ans « stion de l'information ou domaine similaire) experience averee avec des outils de busin »",
-   "at": "2026-11-24T15:58:28+00:00"
-  },
-  {
-   "id": "05acce0a95b7",
-   "company": "jobup.ch",
-   "title": "Agent Logistique - Data Center (a)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/ec97a161-d1a0-4127-8e7f-40a62e4f7aab/",
-   "reason": "titre exclu (data center)",
-   "at": "2026-11-24T15:58:28+00:00"
-  },
-  {
-   "id": "a371204c5e0b",
-   "company": "jobup.ch",
-   "title": "Senior Legal & Privacy Counsel for Sensitive Data in Human Research",
-   "url": "https://www.jobup.ch/fr/emplois/detail/c755c219-f28b-41c4-b42f-98d7427cf1ec/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-11-24T15:58:27+00:00"
-  },
-  {
-   "id": "deb9e43ef6ef",
-   "company": "jobup.ch",
-   "title": "Governance Data Project Manager - 80%",
-   "url": "https://www.jobup.ch/fr/emplois/detail/410862dd-3a28-4df7-a22f-6b410230f738/",
-   "reason": "titre exclu (manager)",
-   "at": "2026-11-24T15:58:25+00:00"
-  },
-  {
-   "id": "ad400fa300c1",
-   "company": "jobs.ch",
-   "title": "Data & AI Engineer (m/w/d), 60–100 %",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/f6d564be-76b1-4f9a-8044-9db4b5482713/",
-   "reason": "annonce en allemand (titre)",
-   "at": "2026-11-24T15:58:02+00:00"
-  },
-  {
-   "id": "76e467465991",
-   "company": "jobs.ch",
-   "title": "Controlling Data Analyst",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/42c8f837-ad4b-4d46-90dc-981922ad1b61/",
-   "reason": "expérience non précisée (ni sur la fiche, ni par l'IA)",
-   "at": "2026-11-24T15:58:01+00:00"
-  },
-  {
-   "id": "796779172588",
-   "company": "jobs.ch",
-   "title": "Project & Data Coordination Specialist",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/f0b1e08a-e6e5-4655-8637-63a0f25f028d/",
-   "reason": "expérience non précisée (ni sur la fiche, ni par l'IA)",
-   "at": "2026-11-24T15:58:00+00:00"
-  },
-  {
-   "id": "383912773504",
-   "company": "jobs.ch",
-   "title": "Sachbearbeiter/in Data Management 100%",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/e3496a3f-d672-472a-abb7-588b458dc319/",
-   "reason": "annonce en allemand (titre)",
-   "at": "2026-11-24T15:57:58+00:00"
-  },
-  {
-   "id": "8cec9db7172e",
-   "company": "HelloWork",
-   "title": "R&D Business Owner IA H/F HOUSE OF ABY",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85820723.html",
-   "reason": "expérience demandée ≥ 5 ans « mation scientifique (phd, pharmacien)minimum 5 ans d'experience en product »",
-   "at": "2026-11-24T15:57:16+00:00"
-  },
-  {
-   "id": "b4fb18df5da2",
-   "company": "HelloWork",
-   "title": "Ingénieur DevOps - IA Agentique H/F T-T CONSULTING",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85839349.html",
-   "reason": "expérience demandée ≥ 3 ans « rcheingenieur devops / ia agentique avec une experience confirmee en environnement techniq »",
-   "at": "2026-11-24T15:57:15+00:00"
-  },
-  {
-   "id": "cf1d4037c1c7",
-   "company": "HelloWork",
-   "title": "Responsable IT & IA H/F Bureau des Talents",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85833916.html",
-   "reason": "expérience demandée ≥ 5 ans « recherche 👤 profil rechercheindispensables * 5 a 10 ans d'experience en pme/eti, »",
-   "at": "2026-11-24T15:57:13+00:00"
-  },
-  {
-   "id": "d2850640731f",
-   "company": "HelloWork",
-   "title": "Chef de Projet IA H/F Klanik",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85818137.html",
-   "reason": "expérience demandée ≥ 3 ans « 'une formation superieure, tu disposes d'une experience significative dans le pilotage de proj »",
-   "at": "2026-11-24T15:57:12+00:00"
-  },
-  {
-   "id": "19bf5c256de7",
-   "company": "HelloWork",
-   "title": "Software Engineer - ai Factory H/F ByWinch",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85831788.html",
-   "reason": "expérience demandée ≥ 5 ans « nfiance dans la duree. mais aussi... minimum 5 ans d'experience2-3 jours pa »",
-   "at": "2026-11-24T15:57:09+00:00"
-  },
-  {
-   "id": "d836e2b6e649",
-   "company": "HelloWork",
-   "title": "Product Builder H/F Nexton",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85827099.html",
-   "reason": "expérience demandée ≥ 3 ans « ifications :fort d'une experience d'au moins 3 ans en tant que product owne »",
-   "at": "2026-11-24T15:57:07+00:00"
-  },
-  {
-   "id": "70cce74b06d2",
-   "company": "HelloWork",
-   "title": "Analyste Développeur Mainframe H/F Alteca",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85779505.html",
-   "reason": "expérience demandée ≥ 3 ans « ersite ou ecole d'ingenieur), tu as au moins 3 ans d'experience sur un post »",
-   "at": "2026-11-24T15:57:06+00:00"
-  },
-  {
-   "id": "2ddc21e662a1",
-   "company": "HelloWork",
-   "title": "Business Analyst H/F BPCE Solutions informatiques",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85748255.html",
-   "reason": "expérience demandée ≥ 4 ans « ou a l'universite, vous justifiez d'au moins 4 ans d'experience en tant que »",
-   "at": "2026-11-24T15:57:03+00:00"
-  },
-  {
-   "id": "1980c105cb2c",
-   "company": "HelloWork",
-   "title": "Chef de Projet Construction Data Centers H/F Profila",
-   "url": "https://www.hellowork.com/fr-fr/emplois/78212455.html",
-   "reason": "expérience demandée ≥ 5 ans « ont determinantes. vous justifiez d'au moins 5 ans d'experience reussie en »",
-   "at": "2026-11-24T15:57:01+00:00"
-  },
-  {
-   "id": "179384c03e43",
-   "company": "HelloWork",
-   "title": "Practice Manager Data et IA H/F JEMS",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85833541.html",
-   "reason": "titre exclu (manager)",
-   "at": "2026-11-24T15:56:57+00:00"
-  },
-  {
-   "id": "26572c3bea8d",
-   "company": "jobup.ch",
-   "title": "Stagiaire Data Analyst - Supply Chain & Logistics",
-   "url": "https://www.jobup.ch/fr/emplois/detail/4c22d43e-31bf-4391-9a56-497312f97aad/",
-   "reason": "titre exclu (stagiaire)",
-   "at": "2026-11-24T03:22:50+00:00"
-  },
-  {
-   "id": "1bbb6bd57c5b",
-   "company": "jobs.ch",
-   "title": "Business Intelligence Analyst",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/2856d18f-d7eb-44a3-968f-08852121cd72/",
-   "reason": "expérience non précisée (ni sur la fiche, ni par l'IA)",
-   "at": "2026-11-24T03:22:24+00:00"
-  },
-  {
-   "id": "3d1b6f5b3a30",
-   "company": "jobs.ch",
-   "title": "AI for Science Engineer",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/f2452c8f-e6ba-4328-8d5e-5685924a14e9/",
-   "reason": "contrat non précisé",
-   "at": "2026-11-24T03:22:24+00:00"
-  },
-  {
-   "id": "b3780054ac15",
-   "company": "jobs.ch",
-   "title": "Werkstudent/in Data Analytics (Teilzeit parallel zum Masterstudium)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/fc6b3341-5f4e-424e-b7fd-39fdef09cabe/",
-   "reason": "titre exclu (werkstudent)",
-   "at": "2026-11-24T03:22:22+00:00"
-  },
-  {
-   "id": "3d9e5d3ff3b1",
-   "company": "jobs.ch",
-   "title": "Senior Data Governance & Quality Manager 80-100%",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/5bb9da8d-22ab-4882-9cae-732deadc1a35/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-11-24T03:22:22+00:00"
-  },
-  {
-   "id": "2de9f949ead0",
-   "company": "HelloWork",
-   "title": "Consultant Stagiaire Data Science - Ai Engineer H/F Accenture France",
-   "url": "https://www.hellowork.com/fr-fr/emplois/84672067.html",
-   "reason": "titre exclu (stagiaire)",
-   "at": "2026-11-24T03:21:26+00:00"
-  },
-  {
-   "id": "c04f80132989",
-   "company": "HelloWork",
-   "title": "Head Of Data Group H/F Exolys",
-   "url": "https://www.hellowork.com/fr-fr/emplois/83691224.html",
-   "reason": "titre exclu (head)",
-   "at": "2026-11-24T03:21:22+00:00"
-  },
-  {
-   "id": "f7ccebdb70d8",
-   "company": "HelloWork",
-   "title": "Head Of Data Solution H/F AXA Partners",
-   "url": "https://www.hellowork.com/fr-fr/emplois/84773542.html",
-   "reason": "titre exclu (head)",
-   "at": "2026-11-24T03:21:22+00:00"
-  },
-  {
-   "id": "fd0064fd865a",
-   "company": "HelloWork (Transavia, RATP, ADP)",
-   "title": "Chef de Projet Technique - Remplacement de Cellules Haute Tension Data Cent H/F B-Hive",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85311216.html",
-   "reason": "expérience demandée ≥ 3 ans (lu par l'IA) « Expertise technique confirmée en électricité et haute tension (HTA/HTB), avec une expérience concrète sur des  »",
-   "at": "2026-11-23T20:26:53+00:00"
-  },
-  {
-   "id": "3b28d9d7e757",
-   "company": "HelloWork (Transavia, RATP, ADP)",
-   "title": "Ingénieur - Ingénieure de Recherche en Robotique Mécatronique et IA H/F EDF",
-   "url": "https://www.hellowork.com/fr-fr/emplois/84268606.html",
-   "reason": "expérience demandée ≥ 5 ans « artificielle. vous disposez d'un minimum de 5 ans d'experience dans le dom »",
-   "at": "2026-11-23T20:26:48+00:00"
-  },
-  {
-   "id": "851b97eaf135",
-   "company": "HelloWork (Transavia, RATP, ADP)",
-   "title": "Data Scientist H/F EDF",
-   "url": "https://www.hellowork.com/fr-fr/emplois/80589028.html",
-   "reason": "expérience demandée ≥ 6 ans « s data. le profil recherche profil souhaite :6 ans d'experiences minimum en »",
-   "at": "2026-11-23T20:26:46+00:00"
-  },
-  {
-   "id": "f37644e32117",
-   "company": "HelloWork (Transavia, RATP, ADP)",
-   "title": "Analyste Prévisionniste Electricité - Expert Opérations de Marché Clients Haut de Portefeuille H/F EDF",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85768270.html",
-   "reason": "titre exclu (expert)",
-   "at": "2026-11-23T20:26:43+00:00"
-  },
-  {
-   "id": "2d1fdc9379e2",
-   "company": "HelloWork",
-   "title": "Product Builder - Sales ai H/F Alan",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85806954.html",
-   "reason": "expérience demandée ≥ 5 ans (lu par l'IA) « At least 5 years in a product role (or equivalent product ownership) in a fast-paced, high-autonomy environmen »",
-   "at": "2026-11-23T20:26:22+00:00"
-  },
-  {
-   "id": "91363689969b",
-   "company": "jobup.ch",
-   "title": "Business Analyst Salesforce 100%",
-   "url": "https://www.jobup.ch/fr/emplois/detail/587c2bc0-75ac-4fc8-b57f-6d10796f1149/",
-   "reason": "expérience demandée ≥ 5 ans « experience crm significative. tu as au moins 5 ans d'experience en business »",
-   "at": "2026-11-23T19:30:24+00:00"
-  },
-  {
-   "id": "0e614a57bb39",
-   "company": "jobs.ch",
-   "title": "Pricing & Calculation Manager:in",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/3e5b6587-76ff-4f6c-9886-79a419221955/",
-   "reason": "titre exclu (manager)",
-   "at": "2026-11-23T19:29:58+00:00"
-  },
-  {
-   "id": "495808d492b4",
-   "company": "HelloWork",
-   "title": "Directeur des Systèmes d'Information Data & IA Groupe H/F Anjac Health & Beauty",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85804726.html",
-   "reason": "titre exclu (directeur)",
-   "at": "2026-11-23T19:29:26+00:00"
-  },
-  {
-   "id": "451d14a0bba4",
-   "company": "HelloWork",
-   "title": "Architecte Data & ai H/F Atos",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85797328.html",
-   "reason": "titre exclu (architecte)",
-   "at": "2026-11-23T19:29:14+00:00"
-  },
-  {
-   "id": "e908b2ca8dd2",
-   "company": "jobup.ch",
-   "title": "Business Intelligence Analyst",
-   "url": "https://www.jobup.ch/fr/emplois/detail/2856d18f-d7eb-44a3-968f-08852121cd72/",
-   "reason": "expérience non précisée (ni sur la fiche, ni par l'IA)",
-   "at": "2026-11-23T16:05:57+00:00"
-  },
-  {
-   "id": "992467f2bb0e",
-   "company": "jobup.ch",
-   "title": "Senior Product Manager - AI Agent",
-   "url": "https://www.jobup.ch/fr/emplois/detail/2e423629-03f7-4ad1-968b-a7033cc7fcb5/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-11-23T16:05:57+00:00"
-  },
-  {
-   "id": "0c113e5ade08",
-   "company": "jobup.ch",
-   "title": "Scientific AI Platform Expert, Disease Area X",
-   "url": "https://www.jobup.ch/fr/emplois/detail/d915d05d-827f-41f4-9764-5a44d0fd0f6d/",
-   "reason": "titre exclu (expert)",
-   "at": "2026-11-23T16:05:57+00:00"
-  },
-  {
-   "id": "9afd86e66de2",
-   "company": "jobup.ch",
-   "title": "Consultant Lead - Software & Quality Engineering (AI-Powered) - AI-SDLC",
-   "url": "https://www.jobup.ch/fr/emplois/detail/279c0bc5-60f1-4542-867f-b22c7883581f/",
-   "reason": "titre exclu (lead)",
-   "at": "2026-11-23T16:05:57+00:00"
-  },
-  {
-   "id": "36224566f52c",
-   "company": "jobup.ch",
-   "title": "Research Ethics Compliance Officer Sensitive Data",
-   "url": "https://www.jobup.ch/fr/emplois/detail/e86ab1dd-324e-4561-8c28-cf4e34c643c1/",
-   "reason": "expérience demandée ≥ 3 ans « esearch data, clinical trials, and biobanks. extensive experience with the preparation and »",
-   "at": "2026-11-23T16:05:55+00:00"
-  },
-  {
-   "id": "8a5d26b4f933",
-   "company": "jobup.ch",
-   "title": "Head of Data Foundations",
-   "url": "https://www.jobup.ch/fr/emplois/detail/20f2c942-8333-4d27-8f31-0345f1d8d804/",
-   "reason": "titre exclu (head)",
-   "at": "2026-11-23T16:05:55+00:00"
-  },
-  {
-   "id": "1a1138206a12",
-   "company": "jobs.ch",
-   "title": "AI Software Engineer (m/w/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/71f34092-d1a9-4586-b214-08f5938c9d4e/",
-   "reason": "expérience demandée ≥ 3 ans « que du paysage ia. ce que nous recherchons : plusieurs annees d'experience professionnelle en ingen »",
-   "at": "2026-11-23T16:05:25+00:00"
-  },
-  {
-   "id": "2d7a651029b4",
-   "company": "jobs.ch",
-   "title": "Head of Channel Sales (AI Software) - [A016040]",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/1c686a6d-c209-4d25-8574-179d4980f61b/",
-   "reason": "titre exclu (head)",
-   "at": "2026-11-23T16:05:25+00:00"
-  },
-  {
-   "id": "9aa1857252e9",
-   "company": "jobs.ch",
-   "title": "Consultant Lead - Software & Quality Engineering (AI-Powered) - AI-SDLC",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/279c0bc5-60f1-4542-867f-b22c7883581f/",
-   "reason": "titre exclu (lead)",
-   "at": "2026-11-23T16:05:25+00:00"
-  },
-  {
-   "id": "48d4806e7853",
-   "company": "jobs.ch",
-   "title": "Quality Analyst (w/m/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/51842802-1294-48e7-b51b-47efb247a94d/",
-   "reason": "expérience demandée ≥ 3 ans « t evolutif vos competences vous possedez une experience solide en analyse de donnees, g »",
-   "at": "2026-11-23T16:05:24+00:00"
-  },
-  {
-   "id": "416ef7de1139",
-   "company": "jobs.ch",
-   "title": "Sales Analyst (m/w/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/88923494-1cb0-4833-9d79-3ca328deea03/",
-   "reason": "annonce en allemand (titre)",
-   "at": "2026-11-23T16:05:22+00:00"
-  },
-  {
-   "id": "f4dc15045ef3",
-   "company": "jobs.ch",
-   "title": "Business Data Analyst Hotel - Power BI (m/w/d) 80-100%",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/a2cd1fcc-c544-40dc-9bf4-b6af74bc85bf/",
-   "reason": "expérience demandée ≥ 3 ans « hotelier en forte croissance. grace a votre solide experience hoteliere, votre maitris »",
-   "at": "2026-11-23T16:05:20+00:00"
-  },
-  {
-   "id": "3871735ef06d",
-   "company": "jobs.ch",
-   "title": "Data Analyst - German",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/c40f8e1f-a008-4ed6-8213-c3fad80a3aa9/",
-   "reason": "expérience demandée ≥ 5 ans « tique ou qualification equivalente. au moins 5 ans d'experience professionn »",
-   "at": "2026-11-23T16:05:19+00:00"
-  },
-  {
-   "id": "53b20d616197",
-   "company": "HelloWork",
-   "title": "Data Analyst - Solutions IA H/F EURO INFORMATION",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85779183.html",
-   "reason": "expérience demandée ≥ 3 ans « ise via une experience concrete d'au minimum 3 ans. on dit de vous que vous »",
-   "at": "2026-11-23T16:04:19+00:00"
-  },
-  {
-   "id": "cd41f6e84808",
-   "company": "HelloWork",
-   "title": "Factory Lead - Forward Deployed ai Engineering H/F Alfene",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85781199.html",
-   "reason": "titre exclu (lead)",
-   "at": "2026-11-23T16:04:12+00:00"
-  },
-  {
-   "id": "71c994d8e7c9",
-   "company": "HelloWork",
-   "title": "Lead ai Adoption H/F Bouygues Construction",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85788341.html",
-   "reason": "titre exclu (lead)",
-   "at": "2026-11-23T16:03:52+00:00"
-  },
-  {
-   "id": "4d28c57f6409",
-   "company": "HelloWork",
-   "title": "Responsable Revenue Management H/F WOVEN PARTNERS",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85774023.html",
-   "reason": "expérience demandée ≥ 3 ans « tellerie, commerce, gestion ou equivalent. - experience significative en revenue management av »",
-   "at": "2026-11-23T16:03:35+00:00"
-  },
-  {
-   "id": "54dcf90155db",
-   "company": "HelloWork",
-   "title": "Product Owner Ai - Rpa & Builder H/F Edenred",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85782253.html",
-   "reason": "expérience demandée ≥ 5 ans « ialisation data, universite) et avez environ 5 ans d'experience en product »",
-   "at": "2026-11-23T16:03:34+00:00"
-  },
-  {
-   "id": "d6976c217ae8",
-   "company": "HelloWork",
-   "title": "Analyste Comptable H/F Crédit Agricole Assurances",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85775358.html",
-   "reason": "expérience demandée ≥ 3 ans « ou dans une fonction finance en entreprise. niveau d'experience minimum : 3 - 5 ans soft skills : aptitudes pe »",
-   "at": "2026-11-23T16:03:32+00:00"
-  },
-  {
-   "id": "d33e7e464dd2",
-   "company": "HelloWork",
-   "title": "Analyste Opérationnel H/F PROUDREED",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85783859.html",
-   "reason": "expérience demandée ≥ 3 ans « juridique. le profil recherche experience : 3/5 ans d'experience, sur un pos »",
-   "at": "2026-11-23T16:03:24+00:00"
-  },
-  {
-   "id": "c3790c59b2a6",
-   "company": "HelloWork",
-   "title": "Analyste de Tests H/F CASDEN Banque Populaire",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85780321.html",
-   "reason": "expérience demandée ≥ 5 ans « avez une experience significative d'au moins 5 ans dans les metiers de l'in »",
-   "at": "2026-11-23T16:03:23+00:00"
-  },
-  {
-   "id": "e89e52e83c26",
-   "company": "HelloWork",
-   "title": "Data Analyst H/F Maïki",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85792624.html",
-   "reason": "expérience demandée ≥ 3 ans « data ou informatique, avec une experience de 3 a 5 ans en data analytics et un »",
-   "at": "2026-11-23T16:03:21+00:00"
-  },
-  {
-   "id": "d273a34ec499",
-   "company": "HelloWork",
-   "title": "Demand Planning Analyst H/F Vaillant Group",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85789133.html",
-   "reason": "expérience demandée ≥ 3 ans « quivalent* experience : vous justifiez d'une experience significative en demand planning, supp »",
-   "at": "2026-11-23T16:03:20+00:00"
-  },
-  {
-   "id": "5b3ee65093b0",
-   "company": "HelloWork",
-   "title": "Manager Portefeuille Data Finance H/F Alveor",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85773006.html",
-   "reason": "titre exclu (manager)",
-   "at": "2026-11-23T16:03:19+00:00"
-  },
-  {
-   "id": "01b26f4b9558",
-   "company": "HelloWork",
-   "title": "Data Analytics Engineer Confirmé H/F Size Up Consulting",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85780175.html",
-   "reason": "titre exclu (confirme)",
-   "at": "2026-11-23T16:03:19+00:00"
   }
  ]
 }
