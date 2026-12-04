@@ -167,10 +167,21 @@ companies:
       - https://recrutement.airfrance.com/handlers/offerRss.ashx?LCID=1036&Rss_Contract=3443
 
   - name: SNCF
-    source: html                # les 20 offres les plus récentes (lues dans le JSON de la page)
+    source: html                # offres lues dans le JSON de la page (groupe SNCF : Voyageurs, Réseau, Hexafret, Connect & Tech…)
     urls:
       - https://emploi.sncf.com/nos-offres?page={page}
-    pages: [0, 1, 2, 3]         # groupe SNCF : Voyageurs, Réseau, Hexafret / Fret SNCF, Connect & Tech…
+      # Recherche par mot-clé (04/12/2026) : les ~600 offres SNCF sont surtout des postes terrain, les postes data
+      #  n'apparaissaient pas dans les plus récentes. Le nom exact du champ « Mot clé » n'est pas connu : chaque
+      #  variante est essayée ; celles que le site ignore renvoient les offres récentes (doublons sans effet).
+      - https://emploi.sncf.com/nos-offres?k={q}
+      - https://emploi.sncf.com/nos-offres?kw={q}
+      - https://emploi.sncf.com/nos-offres?keywords={q}
+      - https://emploi.sncf.com/nos-offres?keys={q}
+      - https://emploi.sncf.com/nos-offres?search={q}
+      - https://emploi.sncf.com/nos-offres?q={q}
+      - https://emploi.sncf.com/nos-offres?search_api_fulltext={q}
+    search_terms: [data, analyste, analyst, pricing]
+    pages: [0, 1, 2, 3]
     link_pattern: /nos-offres/\d{5,}$       # les vraies offres ont un n° à 6 chiffres (les petits = catégories)
     url_template: https://emploi.sncf.com/nos-offres/{id}
 

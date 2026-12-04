@@ -1464,7 +1464,7 @@ def collect(comp: dict, fetcher: Fetcher, keywords: list[str], keyword_hit,
                     if not items and fetcher.dump_dir:
                         _dump(fetcher, comp["name"], url, html)
                     payloads = list(fetcher.json_payloads) if render else []
-                    payloads += [("(page)", d) for d in inline_json(html)]
+                    payloads += [(f"(page) {url}", d) for d in inline_json(html)]
                 # Offres trouvées dans les réponses JSON ou le JSON embarqué
                 json_items = []
                 for src_url, data in payloads:
