@@ -1,6 +1,1206 @@
 {
- "updated": "2026-12-04T14:23:39+00:00",
+ "updated": "2026-12-04T17:21:02+00:00",
  "items": [
+  {
+   "id": "2c6037c458c3",
+   "company": "SIX Group",
+   "title": "Customer Support Agent & Market Data Platform Specialist",
+   "url": "https://jobs.six-group.com/job/Copenhagen-Customer-Support-Agent-&-Market-Data-Platform-Specialist/1448413133/",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:20:11+00:00"
+  },
+  {
+   "id": "4f959e046a79",
+   "company": "SIX Group",
+   "title": "CMC Data & Process Governance Manager",
+   "url": "https://jobs.six-group.com/job/Warsaw-CMC-Data-&-Process-Governance-Manager/1447459033/",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-04T17:20:11+00:00"
+  },
+  {
+   "id": "3e8531936567",
+   "company": "SIX Group",
+   "title": "(Senior) IAM Business Analyst (80-100%)",
+   "url": "https://jobs.six-group.com/job/Zurich-%28Senior%29-IAM-Business-Analyst-%2880-100%29/1436066033/",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T17:20:11+00:00"
+  },
+  {
+   "id": "05104a0a94e1",
+   "company": "Orange",
+   "title": "AI Forward Deployed Engineer",
+   "url": "https://orange.jobs/fr/fr/job/TOB-8789785/AI-Forward-Deployed-Engineer",
+   "reason": "lieu hors zones (Belgique)",
+   "at": "2026-12-04T17:18:42+00:00"
+  },
+  {
+   "id": "4793cf1cd0e2",
+   "company": "BPCE",
+   "title": "Acheteur Market Data & Trading Fees (F/H)",
+   "url": "https://recrutement.bpce.fr/job/acheteur-market-data-trading-fees-f-h",
+   "reason": "contrat hors CDI/CDD (stage, alternance…)",
+   "at": "2026-12-04T17:12:15+00:00"
+  },
+  {
+   "id": "55c94aeac74c",
+   "company": "ALTEN",
+   "title": "AI Data Scientist (H/F)",
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000163635469",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:06:52+00:00"
+  },
+  {
+   "id": "17427bfdacd3",
+   "company": "ALTEN",
+   "title": "Product Owner Data / IA (H/F)",
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000163638709",
+   "reason": "expérience demandée ≥ 5 ans « on des nouvelles fonctionnalites. experience 5 a 10 ans d'experience professionn »",
+   "at": "2026-12-04T17:06:51+00:00"
+  },
+  {
+   "id": "3c55884f815e",
+   "company": "ALTEN",
+   "title": "Business Analyst SAP (H/F)",
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000163684582",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:06:49+00:00"
+  },
+  {
+   "id": "7e116e541fd0",
+   "company": "ALTEN",
+   "title": "IA Engineer (H/F) – Vertex AI & GCP",
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000163711389",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:06:48+00:00"
+  },
+  {
+   "id": "e47601b51d0f",
+   "company": "ALTEN",
+   "title": "AI Agentic Engineer (H/F)",
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000163729067",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:06:46+00:00"
+  },
+  {
+   "id": "e46d435f89e1",
+   "company": "ALTEN",
+   "title": "Analyst SOC - Secteur Défense (H/F)",
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000163733389",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:06:45+00:00"
+  },
+  {
+   "id": "71b11b1548d7",
+   "company": "ALTEN",
+   "title": "Data Engineer (H/F)",
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000163821194",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:06:43+00:00"
+  },
+  {
+   "id": "1f813622746a",
+   "company": "ALTEN",
+   "title": "Ingénieur DevSecOps Big Data (H/F)",
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000163907059",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:06:42+00:00"
+  },
+  {
+   "id": "4b18e05812b3",
+   "company": "ALTEN",
+   "title": "Data Analyst (H/F)",
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000164336419",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:06:40+00:00"
+  },
+  {
+   "id": "d1e64e03fae9",
+   "company": "ALTEN",
+   "title": "Lead Data Engineer - Plateforme Skywise (H/F)",
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000164063499",
+   "reason": "titre exclu (lead)",
+   "at": "2026-12-04T17:06:40+00:00"
+  },
+  {
+   "id": "6c9cb06f4008",
+   "company": "ALTEN",
+   "title": "Data engineer (H/F)",
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000164519119",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:06:39+00:00"
+  },
+  {
+   "id": "ce7d666939ad",
+   "company": "ALTEN",
+   "title": "IT Business Analyst",
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000164556920",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:06:37+00:00"
+  },
+  {
+   "id": "4fdf47d33014",
+   "company": "ALTEN",
+   "title": "Business Analyst (H/F)",
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000164558290",
+   "reason": "lieu inconnu ou hors zones",
+   "at": "2026-12-04T17:06:36+00:00"
+  },
+  {
+   "id": "6931e7f9452e",
+   "company": "ALTEN",
+   "title": "Ingénieur DevOps IA / Cloud GCP (H/F)",
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000164765844",
+   "reason": "expérience demandée ≥ 5 ans « u dans une discipline equivalente - au moins 5 ans d'experience professionn »",
+   "at": "2026-12-04T17:06:34+00:00"
+  },
+  {
+   "id": "4ec4169d863e",
+   "company": "ALTEN",
+   "title": "Analyste électrique électronique (H/F)",
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000165186365",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:06:33+00:00"
+  },
+  {
+   "id": "e10e403dba10",
+   "company": "ALTEN",
+   "title": "Développeur Full Stack Senior Java 21 / Angular 20 & IA Générative (H/F)",
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000165287580",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T17:06:31+00:00"
+  },
+  {
+   "id": "1f66d40d9482",
+   "company": "ALTEN",
+   "title": "Expert Technique en Robotique, Vision, IA et Développement (H/F)",
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000165255810",
+   "reason": "titre exclu (expert)",
+   "at": "2026-12-04T17:06:31+00:00"
+  },
+  {
+   "id": "7de98db61859",
+   "company": "ALTEN",
+   "title": "Développeur Java Angular IA Senior (H/F)",
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000165249449",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T17:06:31+00:00"
+  },
+  {
+   "id": "bd7800d4c214",
+   "company": "ALTEN",
+   "title": "Développeur Python IA Senior (H/F)",
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000165244019",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T17:06:31+00:00"
+  },
+  {
+   "id": "536e28b5f974",
+   "company": "Capgemini (dont Engineering)",
+   "title": "Business Analyst - Stage",
+   "url": "https://careers.capgemini.com/job/Toulouse-Business-Analyst-Stage/1444615133/",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:06:25+00:00"
+  },
+  {
+   "id": "eb9befc5b9f5",
+   "company": "Sopra Steria",
+   "title": "Data Engineer - Data Factory - Services Financiers - Nantes",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000159575863",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:06:02+00:00"
+  },
+  {
+   "id": "cf745d290961",
+   "company": "Sopra Steria",
+   "title": "Stage - Data Engineer - Services Financiers - Nantes",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000159575269",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:06:02+00:00"
+  },
+  {
+   "id": "03b0df832eb3",
+   "company": "Sopra Steria",
+   "title": "Business Analyst IT - Services Financiers- Brest",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000159579528",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:06:00+00:00"
+  },
+  {
+   "id": "9ee230cd5577",
+   "company": "Sopra Steria",
+   "title": "Business Analyst Data - Services Financiers - Bordeaux",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000159580618",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:59+00:00"
+  },
+  {
+   "id": "922e640eafa0",
+   "company": "Sopra Steria",
+   "title": "Ingénieur Data Confirmé - Services Financiers - Bordeaux",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000159580318",
+   "reason": "titre exclu (confirme)",
+   "at": "2026-12-04T17:05:59+00:00"
+  },
+  {
+   "id": "0efdb1ac348c",
+   "company": "Sopra Steria",
+   "title": "Business Analyst - Services Financiers - Bordeaux",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000159580928",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:58+00:00"
+  },
+  {
+   "id": "51311bf34bf1",
+   "company": "Sopra Steria",
+   "title": "Data Engineer Snowflake H/F - Data Architecture & Pipelining",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000159580530",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:05:56+00:00"
+  },
+  {
+   "id": "d606f2aefb8d",
+   "company": "Sopra Steria",
+   "title": "Coach IA H/F - Conseil de spécialité IA & SmartOps - IDF",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000159579676",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:05:54+00:00"
+  },
+  {
+   "id": "0f167178d1ae",
+   "company": "Sopra Steria",
+   "title": "Data Engineer GCP (Bigquery) - Services Financiers - Ile de France",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000159827888",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:05:53+00:00"
+  },
+  {
+   "id": "3ecdb03cf655",
+   "company": "Sopra Steria",
+   "title": "Stage - Business Analyst - Services Financiers - Nantes",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000159638290",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:53+00:00"
+  },
+  {
+   "id": "0429aabea0a7",
+   "company": "Sopra Steria",
+   "title": "Consultant Senior/ Manager H/F - Data Gouvernance - île-de-france",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000159582109",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T17:05:53+00:00"
+  },
+  {
+   "id": "5a847f3beb4d",
+   "company": "Sopra Steria",
+   "title": "Senior AI Engineer H/F - Practice IA & SmartOps - IDF",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000159582498",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T17:05:53+00:00"
+  },
+  {
+   "id": "11568a3a0dc4",
+   "company": "Sopra Steria",
+   "title": "Business Analyst IT - Assurance - Lille, Villeneuve-d'Ascq",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000159841719",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:51+00:00"
+  },
+  {
+   "id": "1c1fbba21faa",
+   "company": "Sopra Steria",
+   "title": "Data Engineer confirmé(e) - Assurance - Lille",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000159841050",
+   "reason": "titre exclu (confirme)",
+   "at": "2026-12-04T17:05:51+00:00"
+  },
+  {
+   "id": "e3a64a734929",
+   "company": "Sopra Steria",
+   "title": "Data Engineer confirmé(e)- Développement ETL - Services Financiers - Lille",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000159840399",
+   "reason": "titre exclu (confirme)",
+   "at": "2026-12-04T17:05:51+00:00"
+  },
+  {
+   "id": "64c57a8c6aca",
+   "company": "Sopra Steria",
+   "title": "Data Engineer confirmé(e) Services Financiers Lille",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000159839909",
+   "reason": "titre exclu (confirme)",
+   "at": "2026-12-04T17:05:51+00:00"
+  },
+  {
+   "id": "71ceb06710b1",
+   "company": "Sopra Steria",
+   "title": "Business Analyst - Services Publics - Nantes",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000160132559",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:50+00:00"
+  },
+  {
+   "id": "d8120f69e08d",
+   "company": "Sopra Steria",
+   "title": "Stage - IVQ - IA - Défense & Sécurité - Le Plessis Robinson",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000159870119",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:50+00:00"
+  },
+  {
+   "id": "0d2328aba36b",
+   "company": "Sopra Steria",
+   "title": "Business Analyst - Services Financiers - Nantes",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000160139041",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:49+00:00"
+  },
+  {
+   "id": "5c6af5f4f575",
+   "company": "Sopra Steria",
+   "title": "Ingénieur.e Data - Services Publics - Nantes",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000160153773",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:47+00:00"
+  },
+  {
+   "id": "bad75c4d8c05",
+   "company": "Sopra Steria",
+   "title": "Consultant(e) Data Gouvernance - Industrie - Lyon",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000160229380",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:46+00:00"
+  },
+  {
+   "id": "2627942513dc",
+   "company": "Sopra Steria",
+   "title": "Business Analyst - IT - Défense & Sécurité – Lille",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000161436038",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:44+00:00"
+  },
+  {
+   "id": "615cb03caf35",
+   "company": "Sopra Steria",
+   "title": "Stage de fin d’étude – Ingénieur(e) IA/ML – Prototypage d’un modèle de reconnaissance vocale des communications radio (Aéronautique)",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000161315400",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:44+00:00"
+  },
+  {
+   "id": "f1f0c02c7719",
+   "company": "Sopra Steria",
+   "title": "Stage de fin d’étude – Ingénieur(e) Data/IA – Structuration et exploitation intelligente des données",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000161316169",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:44+00:00"
+  },
+  {
+   "id": "081de3fd8467",
+   "company": "Sopra Steria",
+   "title": "Stage - Business Analyst - Services Publics - Biot",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000160865899",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:44+00:00"
+  },
+  {
+   "id": "de7779684513",
+   "company": "Sopra Steria",
+   "title": "Stage Ingénieur/e IA – Reinforcement Learning - Défense & Sécurité - Aix-en-Provence",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000160816599",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:44+00:00"
+  },
+  {
+   "id": "35ea7386842e",
+   "company": "Sopra Steria",
+   "title": "Consultant senior Smart Industrie - Practice IA & SmartOps - IDF",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000160674598",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T17:05:44+00:00"
+  },
+  {
+   "id": "cc3d9550d0e6",
+   "company": "Sopra Steria",
+   "title": "Stage - Business Analyst MOA (F/H) - Bidart",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000160587918",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:44+00:00"
+  },
+  {
+   "id": "efba695e3c90",
+   "company": "Sopra Steria",
+   "title": "Stage - Business Analyst - Energie & Telecom - Nantes",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000160227470",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:44+00:00"
+  },
+  {
+   "id": "c03816b27698",
+   "company": "Sopra Steria",
+   "title": "Architecte IA - Industrie - Pau",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000160231389",
+   "reason": "titre exclu (architecte)",
+   "at": "2026-12-04T17:05:44+00:00"
+  },
+  {
+   "id": "a6b4e6c8bff0",
+   "company": "Sopra Steria",
+   "title": "Business Analyst - Aix-en-Provence",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000161437438",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:42+00:00"
+  },
+  {
+   "id": "e104d111f15c",
+   "company": "Sopra Steria",
+   "title": "Business Analyst - Défense & Sécurité - Rennes",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000161534008",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:41+00:00"
+  },
+  {
+   "id": "c2b020dd7974",
+   "company": "Sopra Steria",
+   "title": "Analyste Cybersécurité (veille de vulnérabilités) - Défense & Sécurité - Rennes",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000161760768",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:39+00:00"
+  },
+  {
+   "id": "cf4224e1d9e8",
+   "company": "Sopra Steria",
+   "title": "Business Analyst - Expertise Assurance - Services Financiers - Niort",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000161783048",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:38+00:00"
+  },
+  {
+   "id": "d1ab5b6c32cf",
+   "company": "Sopra Steria",
+   "title": "Data Engineer - Transport - Nantes",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162083069",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:37+00:00"
+  },
+  {
+   "id": "3bacc0561b13",
+   "company": "Sopra Steria",
+   "title": "Data Engineer GCP - Services Financiers - Ile-de-France",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162249258",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:05:35+00:00"
+  },
+  {
+   "id": "ee0214442fc6",
+   "company": "Sopra Steria",
+   "title": "Business Analyst Data — Services Financiers - Ile- (F/H)",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162250598",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:05:33+00:00"
+  },
+  {
+   "id": "63e86c8f060d",
+   "company": "Sopra Steria",
+   "title": "Consultant MOA Data - Services Financiers - Ile-de-France",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162251643",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:05:32+00:00"
+  },
+  {
+   "id": "9a6be4105b35",
+   "company": "Sopra Steria",
+   "title": "Consultant fonctionnel Data — Services Financiers - Ile-de-France",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162480424",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:05:31+00:00"
+  },
+  {
+   "id": "2758eff426bf",
+   "company": "Sopra Steria",
+   "title": "Stage - Transformation Change IA - People Experience & Change - IDF H/F",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162355658",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:31+00:00"
+  },
+  {
+   "id": "b01885df70aa",
+   "company": "Sopra Steria",
+   "title": "Consultant/e Analyste Fonctionnel/le PLM / 3DEXPERIENCE - Lorient",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163151316",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:05:29+00:00"
+  },
+  {
+   "id": "4d272344dd8e",
+   "company": "Sopra Steria",
+   "title": "Business Analyst Assurance Confirmé - Services Financiers - Angers",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162736618",
+   "reason": "titre exclu (confirme)",
+   "at": "2026-12-04T17:05:29+00:00"
+  },
+  {
+   "id": "862877ed29a6",
+   "company": "Sopra Steria",
+   "title": "BA MDM / Manager Data - Sopra Steria Next",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162730368",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-04T17:05:29+00:00"
+  },
+  {
+   "id": "6da95ef80e21",
+   "company": "Sopra Steria",
+   "title": "Stage - IA/Maitrise Technique Système - Défense et Sécurité - Le Plessis Robinson / Rungis",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162684729",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:29+00:00"
+  },
+  {
+   "id": "645c0fb4ee24",
+   "company": "Sopra Steria",
+   "title": "Stage - Business Analyst /Tests - Services Publics - Toulouse",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162537030",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:29+00:00"
+  },
+  {
+   "id": "76b44126d1f3",
+   "company": "Sopra Steria",
+   "title": "Ingénieur Data Senior – GCP (F/H) - Services Financiers - Ile-de-France",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162484393",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T17:05:29+00:00"
+  },
+  {
+   "id": "5b10c9b1b6d3",
+   "company": "Sopra Steria",
+   "title": "Stage - Business Analyst - Services Publics - Rouen",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162481340",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:29+00:00"
+  },
+  {
+   "id": "f745749c52d5",
+   "company": "Sopra Steria",
+   "title": "Consultant(e) Data Gouvernance - Industrie - Toulouse",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163875752",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:27+00:00"
+  },
+  {
+   "id": "39a12280dee5",
+   "company": "Sopra Steria",
+   "title": "Stage - Business Analyst - Tests de Systèmes - Air Traffic Management - Toulouse",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163844309",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:27+00:00"
+  },
+  {
+   "id": "4e376241e290",
+   "company": "Sopra Steria",
+   "title": "Stage – Ingénieur/e IA générative & industrialisation Cloud – Aeroline – Toulouse",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163505051",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:27+00:00"
+  },
+  {
+   "id": "0c4e996c1a61",
+   "company": "Sopra Steria",
+   "title": "Copy of Consultant Senior/ Manager H/F - Data Gouvernance -Nantes",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163425978",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T17:05:27+00:00"
+  },
+  {
+   "id": "b6fe2055b2c4",
+   "company": "Sopra Steria",
+   "title": "Consultant Senior / Manager Data Strategy & Data Management - Sopra Steria Next",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163424593",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T17:05:27+00:00"
+  },
+  {
+   "id": "71720a6e44fa",
+   "company": "Sopra Steria",
+   "title": "Consultant Senior / Manager Data Strategy & Data Management - Sopra Steria Next",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163424618",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T17:05:27+00:00"
+  },
+  {
+   "id": "e52fb6e97dac",
+   "company": "Sopra Steria",
+   "title": "Consultant Senior / Manager Data Strategy & Data Management - Sopra Steria Next",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163423479",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T17:05:27+00:00"
+  },
+  {
+   "id": "86df8fb24024",
+   "company": "Sopra Steria",
+   "title": "Consultant Senior / Manager Data Strategy & Data Management - Sopra Steria Next",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163424118",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T17:05:27+00:00"
+  },
+  {
+   "id": "af965020156e",
+   "company": "Sopra Steria",
+   "title": "Consultant Senior/ Manager H/F - Data Gouvernance -Lyon",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163423888",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T17:05:27+00:00"
+  },
+  {
+   "id": "7af3d10407a0",
+   "company": "Sopra Steria",
+   "title": "Consultant Senior/ Manager H/F - Data Gouvernance - Aix-En-Provence",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163420539",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-04T17:05:27+00:00"
+  },
+  {
+   "id": "290d61a940c3",
+   "company": "Sopra Steria",
+   "title": "Stage de fin d’étude – Ingénieur(e) IA/ML – Exploration et prototypage de solutions de Machine Learning",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163161216",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:27+00:00"
+  },
+  {
+   "id": "7446267f0761",
+   "company": "Sopra Steria",
+   "title": "Stage de fin d’étude – Ingénieur(e) IA/ML – Prototypage d’un modèle de suivi de clairance aéronautiques",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163160869",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:27+00:00"
+  },
+  {
+   "id": "aad1a436f889",
+   "company": "Sopra Steria",
+   "title": "Data Engineer - Services Public - Rouen",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164093359",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:26+00:00"
+  },
+  {
+   "id": "d97e6974fbe7",
+   "company": "Sopra Steria",
+   "title": "Analyste CTI expérimenté(e) - Cybersécurité- Ile-de-France",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164024948",
+   "reason": "titre exclu (experimente)",
+   "at": "2026-12-04T17:05:26+00:00"
+  },
+  {
+   "id": "b0755c86efe7",
+   "company": "Sopra Steria",
+   "title": "Analyste Forensique Cyber Expérimenté(e) – Réponse à Incident (Digital Forensics and Incident Response) - Île-de-France",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164001498",
+   "reason": "titre exclu (experimente)",
+   "at": "2026-12-04T17:05:26+00:00"
+  },
+  {
+   "id": "8ae327061842",
+   "company": "Sopra Steria",
+   "title": "Stage - Développeur/euse Java augmenté/e par l'IA - Business Line Développement Régional - Annecy",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163911568",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:26+00:00"
+  },
+  {
+   "id": "9969026ccd85",
+   "company": "Sopra Steria",
+   "title": "Business Analyst - Services Publics - Rennes",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164331489",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:25+00:00"
+  },
+  {
+   "id": "c8aa93577bb5",
+   "company": "Sopra Steria",
+   "title": "Architecte IA - Services Financiers - Ile-De-France",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164260833",
+   "reason": "titre exclu (architecte)",
+   "at": "2026-12-04T17:05:25+00:00"
+  },
+  {
+   "id": "43e7152f6604",
+   "company": "Sopra Steria",
+   "title": "Consultant.e Data Expérimenté.e - Développement Régional Lille",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164260288",
+   "reason": "titre exclu (experimente)",
+   "at": "2026-12-04T17:05:25+00:00"
+  },
+  {
+   "id": "4c5676c23e9d",
+   "company": "Sopra Steria",
+   "title": "AI Powered Tech Lead J2EE - Energie & Télécom - Nantes",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164241038",
+   "reason": "titre exclu (lead)",
+   "at": "2026-12-04T17:05:25+00:00"
+  },
+  {
+   "id": "04a8cee5681c",
+   "company": "Sopra Steria",
+   "title": "Business Analyst - Transport - Nantes",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164591174",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:23+00:00"
+  },
+  {
+   "id": "4b6176125bb6",
+   "company": "Sopra Steria",
+   "title": "Manager d’Activité IA & Data - Industrie - Le Plessis Robinson / Rungis",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164343706",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-04T17:05:23+00:00"
+  },
+  {
+   "id": "be3257fabff3",
+   "company": "Sopra Steria",
+   "title": "Consultant.e en conduite du changement et culture Data – Sopra Steria Next – Île-de-France",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164989033",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:05:22+00:00"
+  },
+  {
+   "id": "bf1c73502ef4",
+   "company": "Sopra Steria",
+   "title": "Stage IA/DevOps Étude et mise en place d’un environnement d’intégration - Défense & Sécurité - Le Plessis-Robinson/Rungis",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164768569",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:22+00:00"
+  },
+  {
+   "id": "20a4ef895bcc",
+   "company": "Sopra Steria",
+   "title": "Directeur de Programme Databricks – Data & IA - Services Financiers - Ile-De-France",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164750158",
+   "reason": "titre exclu (directeur)",
+   "at": "2026-12-04T17:05:22+00:00"
+  },
+  {
+   "id": "4f329fe320ca",
+   "company": "Sopra Steria",
+   "title": "Ingénieur(e) Data Scientist confirmé(e) - Industrie - Le Plessis Robinson",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164742721",
+   "reason": "titre exclu (confirme)",
+   "at": "2026-12-04T17:05:22+00:00"
+  },
+  {
+   "id": "f7c918c2f9e6",
+   "company": "Sopra Steria",
+   "title": "Stage - Data & Staffing Operations / Resource Management - Cybersécurité - Toulouse",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164634153",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:22+00:00"
+  },
+  {
+   "id": "86dfca5145f1",
+   "company": "Sopra Steria",
+   "title": "Business Analyst expertise banque / assurance - Services Financiers - Lyon",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165063568",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:20+00:00"
+  },
+  {
+   "id": "4031f749a925",
+   "company": "Sopra Steria",
+   "title": "Directeur de Programme Snowflake – Data & IA - Services Financiers - Nantes",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165061908",
+   "reason": "titre exclu (directeur)",
+   "at": "2026-12-04T17:05:20+00:00"
+  },
+  {
+   "id": "62897fe24d69",
+   "company": "Sopra Steria",
+   "title": "Directeur de Programme Snowflake – Data & IA - Services Financiers - Ile-De-France",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165060639",
+   "reason": "titre exclu (directeur)",
+   "at": "2026-12-04T17:05:20+00:00"
+  },
+  {
+   "id": "59ba9883a295",
+   "company": "Sopra Steria",
+   "title": "Directeur de Programme Databricks – Data & IA - Services Financiers - Nantes",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165059410",
+   "reason": "titre exclu (directeur)",
+   "at": "2026-12-04T17:05:20+00:00"
+  },
+  {
+   "id": "0f1a7851676e",
+   "company": "Sopra Steria",
+   "title": "Stage - Data Engineer - Services Financiers - Ile-de-France",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165010488",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:20+00:00"
+  },
+  {
+   "id": "31cac7e93b76",
+   "company": "Sopra Steria",
+   "title": "Business Analyst - Montpellier",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165079004",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:19+00:00"
+  },
+  {
+   "id": "8cd60910b064",
+   "company": "Sopra Steria",
+   "title": "Architecte Data - Services Financiers - NANTES",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165065358",
+   "reason": "titre exclu (architecte)",
+   "at": "2026-12-04T17:05:19+00:00"
+  },
+  {
+   "id": "ec3c0a46c1b1",
+   "company": "Sopra Steria",
+   "title": "Responsable Technique – Data Quality, Governance & Lineage - Spatial - Toulouse",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165181689",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:17+00:00"
+  },
+  {
+   "id": "afd64d93c0d7",
+   "company": "Sopra Steria",
+   "title": "Data Ingénieur(e) Snowflake expérimenté(e) – Développement Régional - Aix-en-Provence",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165077994",
+   "reason": "titre exclu (experimente)",
+   "at": "2026-12-04T17:05:17+00:00"
+  },
+  {
+   "id": "8888d938f4a1",
+   "company": "Sopra Steria",
+   "title": "Responsable Technique – Data Products, IA/ML & Analytics - Spatial - Toulouse",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165182079",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:15+00:00"
+  },
+  {
+   "id": "afbb2ad47e19",
+   "company": "Sopra Steria",
+   "title": "Business Analyst - Transport -Île-de-France",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165214399",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:05:14+00:00"
+  },
+  {
+   "id": "4622c41f9e86",
+   "company": "Sopra Steria",
+   "title": "Business Analyst - Services Publics - Île-de-France",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165216289",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:05:13+00:00"
+  },
+  {
+   "id": "272ba73a98c9",
+   "company": "Sopra Steria",
+   "title": "Ingénieur IA Generative & Système Agentic - Digital Factory",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165218599",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:11+00:00"
+  },
+  {
+   "id": "1f7622dfcf29",
+   "company": "Sopra Steria",
+   "title": "Ingénieur(e) Cloud IA Générative (GCP, AWS ou Azure) - Digital Factory - Lille",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165218262",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:10+00:00"
+  },
+  {
+   "id": "1b0c1927acd9",
+   "company": "Sopra Steria",
+   "title": "Ingénieur(e) IA Générative (Web & Mobile) - Digital Factory - Lille",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165219419",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:08+00:00"
+  },
+  {
+   "id": "d2ad442b9fb0",
+   "company": "Sopra Steria",
+   "title": "Business Analyst - Défense & Sécurité - Brest",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165248712",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:06+00:00"
+  },
+  {
+   "id": "0fd6196db228",
+   "company": "Sopra Steria",
+   "title": "Stage - IA et management opérationnel en ingénierie - Industrie - Le Plessis Robinson",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165238175",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:05:06+00:00"
+  },
+  {
+   "id": "ededcaa90196",
+   "company": "Sopra Steria",
+   "title": "Stagiaire Intégration de l’IA à des fins d’analyse de performance - Transport - Aix-en-Provence",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165235907",
+   "reason": "titre exclu (stagiaire)",
+   "at": "2026-12-04T17:05:06+00:00"
+  },
+  {
+   "id": "1fde5f67ee9b",
+   "company": "Sopra Steria",
+   "title": "Business Analyst Assurance - Services Financiers - Angers",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165275033",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:05:05+00:00"
+  },
+  {
+   "id": "13c1e2c43514",
+   "company": "Sopra Steria",
+   "title": "Delivery Manager / Chef(fe) de projet senior IA - Aeroline - Île-de-France",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165293451",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-04T17:05:04+00:00"
+  },
+  {
+   "id": "e70964bbc36d",
+   "company": "Getlink",
+   "title": "Data Governance Lead (H/F)",
+   "url": "https://jobs.getlinkgroup.com/o/data-governance-lead-hf",
+   "reason": "titre exclu (lead)",
+   "at": "2026-12-04T17:04:59+00:00"
+  },
+  {
+   "id": "747f1cc26fc6",
+   "company": "Transdev",
+   "title": "Internship - Junior analyst M/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/transdev/jobs/internship-junior-analyst-m-f_issy-les-moulineaux",
+   "reason": "titre exclu (internship)",
+   "at": "2026-12-04T17:04:50+00:00"
+  },
+  {
+   "id": "f61c36819f40",
+   "company": "Transdev",
+   "title": "Chef(fe) de Projet BI & Data",
+   "url": "https://www.welcometothejungle.com/fr/companies/transdev/jobs/chef-fe-de-projet-bi-data_issy-les-moulineaux",
+   "reason": "expérience demandée ≥ 5 ans « -les-moulineaux ile-de-france france · cdi · experience minimum 5.0 ans issy-les-moulineaux · cdi transdev rec »",
+   "at": "2026-12-04T17:04:50+00:00"
+  },
+  {
+   "id": "df196af797a2",
+   "company": "Setec",
+   "title": "Développeur Data en alternance (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/setec/jobs/developpeur-data-en-alternance-h-f_paris",
+   "reason": "titre exclu (alternance)",
+   "at": "2026-12-04T17:04:37+00:00"
+  },
+  {
+   "id": "56912ee51e28",
+   "company": "Setec",
+   "title": "Ingénieur stagiaire Domaine de l'innovation numérique H/F (Rétro-ingénierie des infrastructures - Nuages de points, IA, Data)",
+   "url": "https://www.welcometothejungle.com/fr/companies/setec/jobs/ingenieur-stagiaire-domaine-de-l-innovation-numerique-h-f-retro-ingenierie-des-infrastructures-nuages-de-points-ia-data_vitrolles",
+   "reason": "titre exclu (stagiaire)",
+   "at": "2026-12-04T17:04:37+00:00"
+  },
+  {
+   "id": "398400272971",
+   "company": "Setec",
+   "title": "Ingénieur stagiaire Assistant au Chef de projet numérique H/F (BIM, Data, IA)",
+   "url": "https://www.welcometothejungle.com/fr/companies/setec/jobs/ingenieur-stagiaire-assistant-au-chef-de-projet-numerique-h-f-bim-data-ia_paris",
+   "reason": "titre exclu (stagiaire)",
+   "at": "2026-12-04T17:04:37+00:00"
+  },
+  {
+   "id": "436061cbc613",
+   "company": "Egis",
+   "title": "Sales Tools and Data Coordinator M/F",
+   "url": "https://jobs.smartrecruiters.com/EgisGroup/744000163735324",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:04:35+00:00"
+  },
+  {
+   "id": "a5439d33860d",
+   "company": "Egis",
+   "title": "Ingénieur Confirmé - Systèmes Télécoms, Réseaux WAN et Datacenter - Métro Automatique H/F",
+   "url": "https://jobs.smartrecruiters.com/EgisGroup/744000163690287",
+   "reason": "titre exclu (confirme)",
+   "at": "2026-12-04T17:04:35+00:00"
+  },
+  {
+   "id": "18cd10674efe",
+   "company": "Egis",
+   "title": "Stage 2A - 3A - Ingénieur Développement IA Commercial - Structures et Ouvrages d'Art H/F",
+   "url": "https://jobs.smartrecruiters.com/EgisGroup/744000161258319",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:04:35+00:00"
+  },
+  {
+   "id": "624b3ef72bcf",
+   "company": "Egis",
+   "title": "Stage Bac+5 - Ingénieur Projet & Data – Ingénierie Système – Grand Paris Express H/F",
+   "url": "https://jobs.smartrecruiters.com/EgisGroup/744000157857649",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:04:35+00:00"
+  },
+  {
+   "id": "f80838e95c57",
+   "company": "Egis",
+   "title": "Stagiaire Analyste Stratégique H/F",
+   "url": "https://jobs.smartrecruiters.com/EgisGroup/744000156241624",
+   "reason": "titre exclu (stagiaire)",
+   "at": "2026-12-04T17:04:35+00:00"
+  },
+  {
+   "id": "aa878fb0a555",
+   "company": "Egis",
+   "title": "Stage - Analyste stratégique H/F",
+   "url": "https://jobs.smartrecruiters.com/EgisGroup/744000153732193",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:04:35+00:00"
+  },
+  {
+   "id": "9ebc9bd4b4f8",
+   "company": "Egis",
+   "title": "Business Analyst AMOA expérimenté H/F",
+   "url": "https://jobs.smartrecruiters.com/EgisGroup/744000100366661",
+   "reason": "titre exclu (experimente)",
+   "at": "2026-12-04T17:04:35+00:00"
+  },
+  {
+   "id": "18a9452e56d9",
+   "company": "Egis",
+   "title": "Internship / AI & Automation Engineer – Innovation F/M",
+   "url": "https://jobs.smartrecruiters.com/EgisGroup/744000164501230",
+   "reason": "titre exclu (internship)",
+   "at": "2026-12-04T17:04:34+00:00"
+  },
+  {
+   "id": "e20620c34e77",
+   "company": "Egis",
+   "title": "Stage Compensation & Benefits Analyst F/M",
+   "url": "https://jobs.smartrecruiters.com/EgisGroup/744000163888299",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:04:34+00:00"
+  },
+  {
+   "id": "2984c60ff7f3",
+   "company": "Hitachi Rail",
+   "title": "STAGE – Ingénieur Data Scientist et Simulation H/F",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Data-Scientist-et-Simulation-H-F_R0153228",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:04:29+00:00"
+  },
+  {
+   "id": "34754b96df15",
+   "company": "Hitachi Rail",
+   "title": "STAGE – Ingénieur Data Scientist Agentic AI H/F",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Data-Scientist-Agentic-AI-H-F_R0153232",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:04:29+00:00"
+  },
+  {
+   "id": "5156d2114bef",
+   "company": "Hitachi Rail",
+   "title": "STAGE – Ingénieur Agentic AI Optimisation Trafic Ferroviaire H/F",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Agentic-AI-Optimisation-Trafic-Ferroviaire-H-F_R0153229",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:04:29+00:00"
+  },
+  {
+   "id": "ced88af01ba6",
+   "company": "Hitachi Rail",
+   "title": "STAGE – Ingénieur IA / Computer Vision – Génération de données vidéos synthétiques H/F",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Computer-Vision-Simulation-H-F_R0153231",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:04:29+00:00"
+  },
+  {
+   "id": "0f9e2596b26f",
+   "company": "Siemens Mobility",
+   "title": "Solutions Engineer - Data & Graph h/f",
+   "url": "https://jobs.siemens.com/fr_FR/externaljobs/JobDetail/508083",
+   "reason": "expérience demandée ≥ 3 ans « on entreprise siemens industry software gmbh niveau d'experience experimente type de poste temps plein modalit »",
+   "at": "2026-12-04T17:03:49+00:00"
+  },
+  {
+   "id": "3a580b182da8",
+   "company": "Siemens Mobility",
+   "title": "Analyste de données principal – Logiciel de gestion d’actifs",
+   "url": "https://jobs.siemens.com/fr_FR/externaljobs/JobDetail/525844",
+   "reason": "titre exclu (principal)",
+   "at": "2026-12-04T17:03:46+00:00"
+  },
+  {
+   "id": "4d3d506166fb",
+   "company": "Geodis",
+   "title": "Allocation Planning Analyst, Ocean Freight",
+   "url": "https://injob.geodis.com/offre-de-emploi/emploi-allocation-planning-analyst-ocean-freight_18572.aspx",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:03:09+00:00"
+  },
+  {
+   "id": "65dbdc7d62f4",
+   "company": "Geodis",
+   "title": "Operational Excellence Analyst H/F",
+   "url": "https://injob.geodis.com/offre-de-emploi/emploi-operational-excellence-analyst-h-f_18197.aspx",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:03:07+00:00"
+  },
+  {
+   "id": "f6fdc5c4ef71",
+   "company": "Geodis",
+   "title": "IT Service Desk Analyst M/F",
+   "url": "https://injob.geodis.com/offre-de-emploi/emploi-it-service-desk-analyst-m-f_18546.aspx",
+   "reason": "lieu hors zones",
+   "at": "2026-12-04T17:03:06+00:00"
+  },
+  {
+   "id": "fb11438dce42",
+   "company": "Geodis",
+   "title": "Software License Analyst H/F",
+   "url": "https://injob.geodis.com/offre-de-emploi/emploi-software-license-analyst-h-f_17060.aspx",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:03:04+00:00"
+  },
+  {
+   "id": "6eaf39f2b6a2",
+   "company": "Geodis",
+   "title": "ANALYSTE MDM H/F",
+   "url": "https://injob.geodis.com/offre-de-emploi/emploi-analyste-mdm-h-f_18603.aspx",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:03:03+00:00"
+  },
+  {
+   "id": "bcc3e5aedd0c",
+   "company": "Geodis",
+   "title": "CDD - Acheteur/Analyste Intérim H/F",
+   "url": "https://injob.geodis.com/offre-de-emploi/emploi-cdd-acheteur-analyste-interim-h-f_18461.aspx",
+   "reason": "titre exclu (interim)",
+   "at": "2026-12-04T17:03:03+00:00"
+  },
+  {
+   "id": "4be13a140528",
+   "company": "SNCF Connect & Tech",
+   "title": "ASSISTANT JURIDIQUE IT-IA-LEGAL OPS (F/H)",
+   "url": "https://www.welcometothejungle.com/fr/companies/sncf-connect-tech/jobs/assistant-juridique-it-ia-legal-ops-f-h_saint-denis",
+   "reason": "contrat hors CDI/CDD (stage, alternance…)",
+   "at": "2026-12-04T17:02:47+00:00"
+  },
+  {
+   "id": "c1f413dcdb00",
+   "company": "Accor",
+   "title": "Analyste Fonctionnel Outils Finance F/H/X",
+   "url": "https://jobs.smartrecruiters.com/accorcorpo/744000165275729",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:02:46+00:00"
+  },
+  {
+   "id": "adcb961d9cfb",
+   "company": "Accor",
+   "title": "Finance Tools Business Analyst F/M/X",
+   "url": "https://jobs.smartrecruiters.com/accorcorpo/744000165272681",
+   "reason": "contrat non précisé",
+   "at": "2026-12-04T17:02:44+00:00"
+  },
+  {
+   "id": "eab784e452c8",
+   "company": "Disneyland Paris",
+   "title": "Stage - Data Scientist (F/H/NB)",
+   "url": "https://www.disneycareers.com/fr/emploi/marne-la-vallee/stage-data-scientist-f-h-nb/391/102631057744",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-04T17:02:00+00:00"
+  },
   {
    "id": "3df91e797ac0",
    "company": "ING",
@@ -10800,1206 +12000,6 @@
    "url": "https://www.jobup.ch/fr/emplois/detail/524c7674-2ea2-432c-b014-0639f453ba9d/",
    "reason": "expérience demandée ≥ 3 ans « informatique ou en ingenierie, avec au moins 3 ans d'experience. competence »",
    "at": "2026-10-29T10:28:13+00:00"
-  },
-  {
-   "id": "0520944662fc",
-   "company": "jobup.ch",
-   "title": "Senior Analyst, GTM Pricing, Costing and Margin (Temp 9 months)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/77078f08-12c2-4253-b7cb-2ac5f7be9657/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:28:13+00:00"
-  },
-  {
-   "id": "50a552ca242a",
-   "company": "jobup.ch",
-   "title": "Senior Consolidation and Reporting Analyst",
-   "url": "https://www.jobup.ch/fr/emplois/detail/914effc6-e670-4e9b-9ca1-25942844b736/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:28:13+00:00"
-  },
-  {
-   "id": "93a1330d2187",
-   "company": "jobup.ch",
-   "title": "Pricing analyst [maternity cover]",
-   "url": "https://www.jobup.ch/fr/emplois/detail/5a04762b-50c0-414f-aae0-bcdab3f5ac06/",
-   "reason": "expérience demandée ≥ 3 ans « olides avec les clients. competences minimum 3 ans d'experience en finance »",
-   "at": "2026-10-29T10:28:11+00:00"
-  },
-  {
-   "id": "4b0c7744a208",
-   "company": "jobup.ch",
-   "title": "Senior IT-Business Analyst",
-   "url": "https://www.jobup.ch/fr/emplois/detail/a3400bb9-4fd3-45b9-8441-421dd983fb2e/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:28:11+00:00"
-  },
-  {
-   "id": "acbe5fcd3e44",
-   "company": "jobup.ch",
-   "title": "Business Analyst - Payments and Fintech",
-   "url": "https://www.jobup.ch/fr/emplois/detail/eed7ce1a-33ba-466e-9253-7706a5c1e6b2/",
-   "reason": "expérience demandée ≥ 4 ans « ec des donnees. competences diplome en stem, 4-5 ans d'experience en analyse »",
-   "at": "2026-10-29T10:28:10+00:00"
-  },
-  {
-   "id": "edc5d66d2100",
-   "company": "jobup.ch",
-   "title": "Business Analyst Prozesse Privatkundschaft",
-   "url": "https://www.jobup.ch/fr/emplois/detail/744f8601-2769-40a7-9509-f1b2e45d992a/",
-   "reason": "expérience demandée ≥ 3 ans « art, soit a winterthour ce que vous apportez plusieurs annees d'experience professionnelle dans le »",
-   "at": "2026-10-29T10:28:08+00:00"
-  },
-  {
-   "id": "9b0259f47cf7",
-   "company": "jobup.ch",
-   "title": "Managing Director Assistant & Business Analyst (80%) H/F",
-   "url": "https://www.jobup.ch/fr/emplois/detail/95c087ec-4ddc-484e-a232-0eb73a11b6a9/",
-   "reason": "titre exclu (director)",
-   "at": "2026-10-29T10:28:05+00:00"
-  },
-  {
-   "id": "a7e42780158a",
-   "company": "jobup.ch",
-   "title": "Business Analyst GMAO / EAM (H/F)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/56825a7f-e9f2-46ab-bf31-9265c35fe03b/",
-   "reason": "expérience demandée ≥ 3 ans « enierie, supply chain ou domaine equivalent. experience significative en tant que business ana »",
-   "at": "2026-10-29T10:28:03+00:00"
-  },
-  {
-   "id": "2adeb89bfa5a",
-   "company": "jobup.ch",
-   "title": "Incidence & Brand Tracker Analyst",
-   "url": "https://www.jobup.ch/fr/emplois/detail/ae6e3eb3-beb7-4bc3-a7a4-de2d6ea3d7ca/",
-   "reason": "expérience demandée ≥ 6 ans « tude. profil recherche diplome universitaire plus de 5 ans d'experience en insights »",
-   "at": "2026-10-29T10:28:01+00:00"
-  },
-  {
-   "id": "dd2da0e4a3fe",
-   "company": "jobup.ch",
-   "title": "Business Analyst MES (H/F) - Genève - CDI",
-   "url": "https://www.jobup.ch/fr/emplois/detail/46071736-c3be-4ed1-8109-54e777154598/",
-   "reason": "expérience demandée ≥ 3 ans « atique de gestion, ou experience equivalente experience confirmee en tant que business ana »",
-   "at": "2026-10-29T10:27:56+00:00"
-  },
-  {
-   "id": "69d7b9c6f623",
-   "company": "jobup.ch",
-   "title": "Business Analyst Senior (h/f/x) - 80-100%",
-   "url": "https://www.jobup.ch/fr/emplois/detail/384bcecf-aaba-48c6-95a0-cb563480c13d/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:27:54+00:00"
-  },
-  {
-   "id": "738f6f4c57b4",
-   "company": "jobup.ch",
-   "title": "Business Analyst (h/f/x) 80-100%",
-   "url": "https://www.jobup.ch/fr/emplois/detail/15d1fd26-fc7b-42fc-b959-1d2316cccf64/",
-   "reason": "expérience demandée ≥ 6 ans « . votre profil : une experience d'au minimum 6 a 8 ans en tant que business ana »",
-   "at": "2026-10-29T10:27:52+00:00"
-  },
-  {
-   "id": "84525603066a",
-   "company": "jobup.ch",
-   "title": "Business Analyst (h/f/x) 80 - 100 %",
-   "url": "https://www.jobup.ch/fr/emplois/detail/08c70922-dca5-40c9-a851-8b64d2308b44/",
-   "reason": "expérience demandée ≥ 5 ans « perience professionnelle equivalente 3 ans a 5 ans d'experience dans le dom »",
-   "at": "2026-10-29T10:27:50+00:00"
-  },
-  {
-   "id": "6fdc6b83ad74",
-   "company": "jobup.ch",
-   "title": "Financial Analyst & AI Engineer",
-   "url": "https://www.jobup.ch/fr/emplois/detail/18943dd6-c820-41e9-9e37-0da70fd57866/",
-   "reason": "expérience demandée ≥ 3 ans « ion et recuperation de donnees financieres : experience averee en extraction web financ »",
-   "at": "2026-10-29T10:27:49+00:00"
-  },
-  {
-   "id": "2a91c17eecee",
-   "company": "jobup.ch",
-   "title": "Business Analyst – Enterprise Data Management (EDM)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/7f713930-d509-47c0-a31a-1516d17fe386/",
-   "reason": "expérience demandée ≥ 3 ans « et animer des ateliers metiers. competences 3 a 5 ans d'experience en edm ou r »",
-   "at": "2026-10-29T10:27:47+00:00"
-  },
-  {
-   "id": "2447625a7c2e",
-   "company": "jobup.ch",
-   "title": "Data manager clinique",
-   "url": "https://www.jobup.ch/fr/emplois/detail/1a3cf59d-ccbb-4847-a694-27cd262b34a6/",
-   "reason": "titre exclu (manager)",
-   "at": "2026-10-29T10:27:47+00:00"
-  },
-  {
-   "id": "aa14dfc0521d",
-   "company": "jobup.ch",
-   "title": "Stadler: Master Data Manager:in 100%",
-   "url": "https://www.jobup.ch/fr/emplois/detail/21c764fe-a854-4362-a2da-0cb72ef515c1/",
-   "reason": "titre exclu (manager)",
-   "at": "2026-10-29T10:27:47+00:00"
-  },
-  {
-   "id": "302e218aa18b",
-   "company": "jobup.ch",
-   "title": "Head Data Office-100% (m/f/d)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/2814385e-0a98-44da-8bfd-1b2bf0870a79/",
-   "reason": "titre exclu (head)",
-   "at": "2026-10-29T10:27:47+00:00"
-  },
-  {
-   "id": "ddd46caabccd",
-   "company": "jobup.ch",
-   "title": "SAP Data Manager 100 % (w/m/d)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/3b927192-6165-4d8e-8e7e-d33f6adae11c/",
-   "reason": "titre exclu (manager)",
-   "at": "2026-10-29T10:27:47+00:00"
-  },
-  {
-   "id": "9471dfb1939a",
-   "company": "jobup.ch",
-   "title": "SAP Data Manager 100 % (w/m/d)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/e43ce24e-3db9-42a6-964f-fd2eb9a95af0/",
-   "reason": "titre exclu (manager)",
-   "at": "2026-10-29T10:27:47+00:00"
-  },
-  {
-   "id": "8f875f2f9381",
-   "company": "jobup.ch",
-   "title": "Data Engineer (w/m/d) 80 - 100%",
-   "url": "https://www.jobup.ch/fr/emplois/detail/4ade4add-936c-4ed8-b4df-5b2221b4fe7b/",
-   "reason": "expérience demandée ≥ 3 ans « donnees ou une qualification equivalente une experience approfondie avec les services gcp te »",
-   "at": "2026-10-29T10:27:46+00:00"
-  },
-  {
-   "id": "1dad88f1834c",
-   "company": "jobup.ch",
-   "title": "Data Integration Engineer",
-   "url": "https://www.jobup.ch/fr/emplois/detail/43ae0392-5ab4-46cd-9cdd-a4d34b9b7078/",
-   "reason": "expérience demandée ≥ 3 ans « s et le developpement logiciel nos exigences experience de plusieurs annees dans la mise en place et »",
-   "at": "2026-10-29T10:27:43+00:00"
-  },
-  {
-   "id": "e11af8eef971",
-   "company": "jobup.ch",
-   "title": "Databricks Consultant / Data Engineer",
-   "url": "https://www.jobup.ch/fr/emplois/detail/33755515-cbd2-4e44-9d61-6269d110ec80/",
-   "reason": "expérience demandée ≥ 3 ans « pratiques d'ingenierie. competences requises experience averee en tant qu' ingenieur da »",
-   "at": "2026-10-29T10:27:41+00:00"
-  },
-  {
-   "id": "a492c9fd5cc3",
-   "company": "jobup.ch",
-   "title": "Data Engineer*in (m/w/d)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/ccaed49b-9f5e-4eeb-acf7-c4b5a3b1d6dd/",
-   "reason": "expérience demandée ≥ 3 ans « s ou dans un domaine comparable apportez une experience approfondie dans l'analyse et la mod »",
-   "at": "2026-10-29T10:27:40+00:00"
-  },
-  {
-   "id": "f4a26f08c1fe",
-   "company": "jobup.ch",
-   "title": "Database Reliability Engineer (f/m/d)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/06b0220f-0e4d-41d6-a12f-38f92d8fb896/",
-   "reason": "expérience demandée ≥ 3 ans « er ou database reliability engineer. minimum 3 ans d'experience dans un rol »",
-   "at": "2026-10-29T10:27:39+00:00"
-  },
-  {
-   "id": "9dbe598684fe",
-   "company": "jobup.ch",
-   "title": "Data Quality Manager (AI)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/3c0f77d5-7f80-47a4-816b-da37540a4f80/",
-   "reason": "titre exclu (manager)",
-   "at": "2026-10-29T10:27:36+00:00"
-  },
-  {
-   "id": "927d1dc606a8",
-   "company": "jobup.ch",
-   "title": "Sovereign Data Program Intern",
-   "url": "https://www.jobup.ch/fr/emplois/detail/1cb9f955-33a8-4d95-90c8-3914e04dc201/",
-   "reason": "titre exclu (intern)",
-   "at": "2026-10-29T10:27:36+00:00"
-  },
-  {
-   "id": "fd462b193f6b",
-   "company": "jobup.ch",
-   "title": "Stagiaire - Data, IA & Développement",
-   "url": "https://www.jobup.ch/fr/emplois/detail/d277dd5c-3004-4128-b287-7caa36785d20/",
-   "reason": "titre exclu (stagiaire)",
-   "at": "2026-10-29T10:27:34+00:00"
-  },
-  {
-   "id": "cbfc69eff7ca",
-   "company": "jobup.ch",
-   "title": "ERP, Data Digitalisation Specialist CDI 100 (H/F)",
-   "url": "https://www.jobup.ch/fr/emplois/detail/d825b889-f4ff-405c-be2b-d723d200619f/",
-   "reason": "expérience demandée ≥ 3 ans « c des solutions du marche (proconcept, odoo) solide experience dans l'analyse de besoin »",
-   "at": "2026-10-29T10:27:31+00:00"
-  },
-  {
-   "id": "825613562919",
-   "company": "jobup.ch",
-   "title": "Data Analyst (H/F), CDD 12 mois",
-   "url": "https://www.jobup.ch/fr/emplois/detail/4f454c0c-a9e5-48f7-bac0-287795532eaa/",
-   "reason": "expérience demandée ≥ 3 ans « informatique centrale du groupe votre profil experience confirmee en tant que data analyst »",
-   "at": "2026-10-29T10:27:29+00:00"
-  },
-  {
-   "id": "2059142b081a",
-   "company": "jobup.ch",
-   "title": "Business Analyst senior Data (h/f/x) - 80-100%",
-   "url": "https://www.jobup.ch/fr/emplois/detail/94dbac24-2b13-40f0-a2a4-2c2db2a8445e/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:27:28+00:00"
-  },
-  {
-   "id": "44f3544a6668",
-   "company": "jobup.ch",
-   "title": "Data manager clinique",
-   "url": "https://www.jobup.ch/fr/emplois/detail/8a421378-920f-4521-8252-154730e3b507/",
-   "reason": "titre exclu (manager)",
-   "at": "2026-10-29T10:27:28+00:00"
-  },
-  {
-   "id": "3f488bb6b648",
-   "company": "jobs.ch",
-   "title": "Managing Director Assistant & Business Analyst (80%) H/F",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/62c6c8c2-4cc5-4f07-92fe-1f1ed1cf80e6/",
-   "reason": "titre exclu (director)",
-   "at": "2026-10-29T10:27:23+00:00"
-  },
-  {
-   "id": "d0e185d73e8f",
-   "company": "jobs.ch",
-   "title": "Senior Business Analyst Digital Banking Security (a) (80-100%)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/4accdb78-5b1f-42d9-a1e0-5ddd5d68ffd6/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:27:22+00:00"
-  },
-  {
-   "id": "585eee907788",
-   "company": "jobs.ch",
-   "title": "Senior Technical Business Analyst Digital Identity & Open Banking (a) (80-100%)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/f69c4cba-a0ba-4db2-87ec-f113fd944f02/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:27:22+00:00"
-  },
-  {
-   "id": "c20a9301791e",
-   "company": "jobs.ch",
-   "title": "Senior IT Business Analyst – Compliance & Workflow Automation (100%)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/fedd8697-f73e-4782-bf35-ba9ecc2ea015/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:27:19+00:00"
-  },
-  {
-   "id": "191eb95ffaef",
-   "company": "jobs.ch",
-   "title": "SAP PP & WM Business Analyst 100% (w/m/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/47a37f15-bafd-4d6c-8e9c-a21419a0a675/",
-   "reason": "expérience demandée ≥ 10 ans « de gestion ou gestion d'entreprise au moins 10 ans d'experience dans l'envi »",
-   "at": "2026-10-29T10:27:17+00:00"
-  },
-  {
-   "id": "994ed81098a2",
-   "company": "jobs.ch",
-   "title": "Business Analyst - Banking (Fokus Karten & Zahlungsverkehr) 100% (a), Zürich",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/d6333f06-b4e4-44d7-b771-82b200d170b9/",
-   "reason": "expérience demandée ≥ 5 ans « qualifikation mit starkem it-/banken-bezug). berufserfahrung: mindestens 5 jahre erfahrung als business analys »",
-   "at": "2026-10-29T10:27:15+00:00"
-  },
-  {
-   "id": "22000dae8e05",
-   "company": "jobs.ch",
-   "title": "Business Analyst Geschäftsprozesse & SAP (m/w/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/8588f9a6-eeec-467a-be45-c7037f933015/",
-   "reason": "expérience demandée ≥ 3 ans « er schweiz sowie im europaischen ausland mit langjahrigen partnern zusammen. im r »",
-   "at": "2026-10-29T10:27:13+00:00"
-  },
-  {
-   "id": "e448edaac7e0",
-   "company": "jobs.ch",
-   "title": "Security Analyst (w/m/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/e26f6172-a732-41b9-a02c-79005f84ddf9/",
-   "reason": "expérience demandée ≥ 3 ans « ndows & linux, owasp, mitre att&ck) au moins 3 ans d'experience en analyse »",
-   "at": "2026-10-29T10:27:11+00:00"
-  },
-  {
-   "id": "48e6c9fc5e3c",
-   "company": "jobs.ch",
-   "title": "Business Analyst Rechnungswegsen, Buchungssystem & Kontoabschluss (all) 100%",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/8291eda8-3a53-41d6-b68e-420f5becb6ff/",
-   "reason": "expérience demandée ≥ 3 ans « banque ou une qualification comparable avec plusieurs annees d'experience professionnelle et un sa »",
-   "at": "2026-10-29T10:27:09+00:00"
-  },
-  {
-   "id": "889fab6da75a",
-   "company": "jobs.ch",
-   "title": "Sales & Market Analyst (w/m/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/5f426ad7-04d9-4a2f-8430-c5d5f5d9ae64/",
-   "reason": "expérience demandée ≥ 3 ans « stique ou gestion d'entreprise est un atout. plusieurs annees d'experience professionnelle dans l'a »",
-   "at": "2026-10-29T10:27:09+00:00"
-  },
-  {
-   "id": "f21c9ac838d6",
-   "company": "jobs.ch",
-   "title": "Group Senior Analyst Quality Applications",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/6e3e7afc-90da-4c0c-ac25-c851fd24f3ce/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:27:09+00:00"
-  },
-  {
-   "id": "b8901b98b964",
-   "company": "jobs.ch",
-   "title": "Senior Business Analyst - Digital Banking",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/892e6925-6909-40ab-aafe-280049e54ee0/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:27:09+00:00"
-  },
-  {
-   "id": "fdc7f635cd06",
-   "company": "jobs.ch",
-   "title": "Senior FMI Business Analyst",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/dcae3f55-c1ab-4d51-b78a-3f754b43a865/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:27:07+00:00"
-  },
-  {
-   "id": "4af323e3f597",
-   "company": "jobs.ch",
-   "title": "Senior Business Analyst Vertriebsstammdaten (m/w/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/8fe8c846-f821-4927-a12d-6ed03a197f3d/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:27:07+00:00"
-  },
-  {
-   "id": "07905e325d26",
-   "company": "jobs.ch",
-   "title": "Business Analyst 80 - 100%",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/4a4beda6-1a30-4c43-8e3b-f802929d0af4/",
-   "reason": "expérience demandée ≥ 5 ans « ue business analyst : tu disposes d'au moins 5 ans d'experience en business »",
-   "at": "2026-10-29T10:27:00+00:00"
-  },
-  {
-   "id": "63e7bb8fea5f",
-   "company": "jobs.ch",
-   "title": "Business Analyst / Product Owner",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/23e7c4d0-35c5-4523-b959-e0d21a9834fc/",
-   "reason": "expérience demandée ≥ 3 ans « 'affaires (fh/uni) ou experience equivalente plusieurs annees d'experience en analyse d'affaires et »",
-   "at": "2026-10-29T10:26:59+00:00"
-  },
-  {
-   "id": "483973902147",
-   "company": "jobs.ch",
-   "title": "Business Analyst/-in 80 - 100%",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/3087494a-9480-4a8a-bcd1-c92e4385075d/",
-   "reason": "expérience demandée ≥ 5 ans « qu'analyste d'affaires : vous avez au moins 5 ans d'experience dans l'anal »",
-   "at": "2026-10-29T10:26:57+00:00"
-  },
-  {
-   "id": "4e5177cd8aa3",
-   "company": "jobs.ch",
-   "title": "Business Analyst Vertriebsstammdaten und -Prozesse",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/5dc95ee0-650b-44ae-aac9-f296f56a9ba0/",
-   "reason": "expérience demandée ≥ 3 ans « estion des clients et des contrats exigences experience approfondie de plusieurs annees en t »",
-   "at": "2026-10-29T10:26:56+00:00"
-  },
-  {
-   "id": "f88fd7b3312d",
-   "company": "jobs.ch",
-   "title": "Senior Quantitative Analyst - Interest Rate Pricing Models",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/61b08291-c509-4827-baaf-ce7e995a1fbb/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:26:55+00:00"
-  },
-  {
-   "id": "97c3b98a8caa",
-   "company": "jobs.ch",
-   "title": "Teamleitung SAP Services / Business Analyst Order-to-Cash (OTC) 80-100% (m/w/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/c0a47671-36e6-49f9-892e-c1697b853bab/",
-   "reason": "expérience demandée ≥ 3 ans « stion d'entreprise ou formation equivalente. experience significative dans la gestion ou la su »",
-   "at": "2026-10-29T10:26:53+00:00"
-  },
-  {
-   "id": "dc5699d90f4c",
-   "company": "jobs.ch",
-   "title": "Product Owner Data & Billing 80-100% (m/w/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/66906ac1-bd7f-4506-8a59-6f91529e1232/",
-   "reason": "expérience demandée ≥ 3 ans « e ou commerciale solide avec un fort lien it experience de plusieurs annees en tant que product owne »",
-   "at": "2026-10-29T10:26:50+00:00"
-  },
-  {
-   "id": "eb5402b60c10",
-   "company": "jobs.ch",
-   "title": "Business Development & Data Analytics Manager (80-100%)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/69703fc7-638c-4098-9797-375390458194/",
-   "reason": "titre exclu (manager)",
-   "at": "2026-10-29T10:26:50+00:00"
-  },
-  {
-   "id": "7616a2335568",
-   "company": "jobs.ch",
-   "title": "Data Scientist Sensors",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/7994eb55-3fbd-4bdb-a33d-ce78ad07a415/",
-   "reason": "expérience demandée ≥ 3 ans « ientifique et l'analyse de donnees, avec une experience confirmee des bibliotheques pertin »",
-   "at": "2026-10-29T10:26:48+00:00"
-  },
-  {
-   "id": "27e407d55d96",
-   "company": "jobs.ch",
-   "title": "Data Quality Manager (AI)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/e16b6921-c924-4421-9979-568e6bc49a70/",
-   "reason": "titre exclu (manager)",
-   "at": "2026-10-29T10:26:48+00:00"
-  },
-  {
-   "id": "1fd59610ebef",
-   "company": "jobs.ch",
-   "title": "Data & Analytics DevOps Engineer (all) 80-100%",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/2091064f-9994-4690-b7bc-b8126f98abe4/",
-   "reason": "expérience demandée ≥ 3 ans « les versions tu nous enthousiasmes... par ta longue experience professionnelle en devel »",
-   "at": "2026-10-29T10:26:47+00:00"
-  },
-  {
-   "id": "f7021c6cd41d",
-   "company": "jobs.ch",
-   "title": "Senior Data Migration Engineer | Investment Finance | 80-100% (m/w/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/4987a77b-a171-4aad-9a9e-7514ad5049e3/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:26:46+00:00"
-  },
-  {
-   "id": "76cc48f56f0a",
-   "company": "jobs.ch",
-   "title": "Manager - Technology Consulting - AI & Data (80-100%)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/80fc3d50-85a8-4ac8-8678-3c5a5c8ac2c5/",
-   "reason": "titre exclu (manager)",
-   "at": "2026-10-29T10:26:46+00:00"
-  },
-  {
-   "id": "0c93b4c9c08b",
-   "company": "jobs.ch",
-   "title": "Data Scientist Sensors",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/0a5885a1-e898-4268-a7e5-f8afa1499744/",
-   "reason": "expérience demandée ≥ 3 ans « ientifique et l'analyse de donnees, avec une experience solide des bibliotheques pertin »",
-   "at": "2026-10-29T10:26:44+00:00"
-  },
-  {
-   "id": "a5f19170922e",
-   "company": "jobs.ch",
-   "title": "(Senior) Data Engineer Beschaffung & Logistik (w/m/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/fbb188ec-bd95-4b4c-a04e-4a893e62d201/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:26:44+00:00"
-  },
-  {
-   "id": "29cd82291620",
-   "company": "jobs.ch",
-   "title": "Data Analyst / Controller 80-100% (w/m/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/d3ca9d68-7437-47c0-aaba-c22bce98381e/",
-   "reason": "expérience demandée ≥ 3 ans « chtenstein, nous vous convainquons par notre longue experience dans la gestion de grand »",
-   "at": "2026-10-29T10:26:43+00:00"
-  },
-  {
-   "id": "b4b895d09efa",
-   "company": "jobs.ch",
-   "title": "Stagiaire - Data, IA & Développement",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/ed2ffa51-f44c-440b-a982-19db347fa2cc/",
-   "reason": "titre exclu (stagiaire)",
-   "at": "2026-10-29T10:26:43+00:00"
-  },
-  {
-   "id": "617d1a05755e",
-   "company": "jobs.ch",
-   "title": "Product Change & Master Data Manager 80 - 100 % (w/m/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/79cdf28c-9cf2-49a6-b829-9735d233a6c4/",
-   "reason": "titre exclu (manager)",
-   "at": "2026-10-29T10:26:41+00:00"
-  },
-  {
-   "id": "10b35c44f30e",
-   "company": "jobs.ch",
-   "title": "Consultant SAP Data & Analytics 60–100% (m/w/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/70e61529-82b5-4f26-b15a-328b9d737a89/",
-   "reason": "expérience demandée ≥ 3 ans « vous agissez en ce sens ce que vous apportez 3 a 5 ans d'experience en tant que »",
-   "at": "2026-10-29T10:26:34+00:00"
-  },
-  {
-   "id": "592d2660a50b",
-   "company": "jobs.ch",
-   "title": "Client Data Services Officer 100% ( w/m/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/290f18a9-ca4d-4464-88b8-6e412e61fcbd/",
-   "reason": "expérience demandée ≥ 3 ans « chtenstein, nous vous convainquons par notre longue experience dans la gestion de grand »",
-   "at": "2026-10-29T10:26:31+00:00"
-  },
-  {
-   "id": "b1d59325d198",
-   "company": "jobs.ch",
-   "title": "Software Architect - Product Data (w/m/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/265096f6-e18e-4620-b1b1-a8b7e314912d/",
-   "reason": "titre exclu (architect)",
-   "at": "2026-10-29T10:26:31+00:00"
-  },
-  {
-   "id": "07b2bad6ebd5",
-   "company": "jobs.ch",
-   "title": "Data Quality Specialist 80-100%",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/122cf9bd-f99a-4f61-9ca1-d5bbd5468a6f/",
-   "reason": "expérience demandée ≥ 3 ans « e discipline quantitative comparable, ou une experience solide dans le domaine de la qu »",
-   "at": "2026-10-29T10:26:28+00:00"
-  },
-  {
-   "id": "a84276519941",
-   "company": "jobs.ch",
-   "title": "Senior Data Engineer (MSSQL) mit Data Lakehouse Perspektive",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/a5dca662-cf6d-46ca-a3f6-b585ef59ff38/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:26:28+00:00"
-  },
-  {
-   "id": "46b5079cc712",
-   "company": "jobs.ch",
-   "title": "Principal Data and AI Consultant",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/425e7e14-05eb-4068-bcfb-89726525f38f/",
-   "reason": "titre exclu (principal)",
-   "at": "2026-10-29T10:26:28+00:00"
-  },
-  {
-   "id": "29bdab48816c",
-   "company": "jobs.ch",
-   "title": "Business Analyst Data & Integration (m/w/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/58a8b271-917c-4195-8a44-98c7d4d8090e/",
-   "reason": "expérience demandée ≥ 3 ans (lu par l'IA) « Expérience en gestion des données, intégration système ou analyse business »",
-   "at": "2026-10-29T10:26:25+00:00"
-  },
-  {
-   "id": "18670124c599",
-   "company": "jobs.ch",
-   "title": "Data Analyst (H/F), CDD 12 mois",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/342c9c32-b6da-47e6-98e3-ac42136e16d9/",
-   "reason": "expérience demandée ≥ 3 ans « informatique centrale du groupe votre profil experience confirmee en tant que data analyst »",
-   "at": "2026-10-29T10:26:25+00:00"
-  },
-  {
-   "id": "99e94e2f0577",
-   "company": "jobs.ch",
-   "title": "Senior Data Engineer",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/ad98dd37-053d-41c9-af5b-ca84f62fdcb1/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:26:23+00:00"
-  },
-  {
-   "id": "9ae315c9e0cd",
-   "company": "jobs.ch",
-   "title": "Principal Data Architect",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/79ad8494-a4c2-424f-8f3d-30e2c81c5ecb/",
-   "reason": "titre exclu (principal)",
-   "at": "2026-10-29T10:26:23+00:00"
-  },
-  {
-   "id": "ae01da3443b5",
-   "company": "jobs.ch",
-   "title": "Data manager clinique",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/f758e181-956b-40e7-ba88-bd74d9acf0e7/",
-   "reason": "titre exclu (manager)",
-   "at": "2026-10-29T10:26:23+00:00"
-  },
-  {
-   "id": "62a8d16c9582",
-   "company": "jobs.ch",
-   "title": "PIM & Master Data Specialist (80-100 %)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/6d8ea46d-325b-4405-a50e-b5114ddc4284/",
-   "reason": "expérience demandée ≥ 3 ans « ausbildung, hohere weiterbildung von vorteil mehrjahrige berufserfahrung, idealer »",
-   "at": "2026-10-29T10:26:17+00:00"
-  },
-  {
-   "id": "b176adfa2818",
-   "company": "jobs.ch",
-   "title": "Senior Consultant - Consulting - Data Management & Governance",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/2a950003-8f6c-4b18-b933-614228140b99/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:26:17+00:00"
-  },
-  {
-   "id": "2da80b91be95",
-   "company": "jobs.ch",
-   "title": "(Senior) Consultant Data & Analytics",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/40747050-d331-4fb1-8105-cca61f3b3b45/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:26:17+00:00"
-  },
-  {
-   "id": "690d87ff37f1",
-   "company": "jobs.ch",
-   "title": "Data Architect 80-100%",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/5ba18304-8e80-4b25-a309-994d1263bd6f/",
-   "reason": "titre exclu (architect)",
-   "at": "2026-10-29T10:26:17+00:00"
-  },
-  {
-   "id": "a1c6bdc782ce",
-   "company": "jobs.ch",
-   "title": "Data Engineer (w/m/d)",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/96509b44-d5da-40cb-8cf6-6ddb06333399/",
-   "reason": "expérience demandée ≥ 3 ans « science ou une qualification equivalente une experience approfondie avec les services gcp te »",
-   "at": "2026-10-29T10:26:15+00:00"
-  },
-  {
-   "id": "0ae142969472",
-   "company": "jobs.ch",
-   "title": "Professor/in für Data Engineering",
-   "url": "https://www.jobs.ch/fr/offres-emplois/detail/a8bda89a-52cf-419d-8bad-e8250b5dcc47/",
-   "reason": "expérience demandée ≥ 3 ans « du data engineering et du data science, avec plusieurs annees d'experience pratique attestee dans v »",
-   "at": "2026-10-29T10:26:14+00:00"
-  },
-  {
-   "id": "3f81b8cad3ff",
-   "company": "Orange",
-   "title": "SOC Analyst",
-   "url": "https://orange.jobs/fr/fr/job/ICM-588151/SOC-Analyst",
-   "reason": "expérience demandée ≥ 3 ans « e in computer science or programming</li><li>3+ years of experience in securit »",
-   "at": "2026-10-29T10:26:06+00:00"
-  },
-  {
-   "id": "7e9f5092460c",
-   "company": "AXA",
-   "title": "Senior Analyst, Pricing - International Casualty",
-   "url": "https://careers.axa.com/jobs/15936",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:23:16+00:00"
-  },
-  {
-   "id": "614bc4a14706",
-   "company": "AXA",
-   "title": "Senior Pricing Governance Analyst",
-   "url": "https://careers.axa.com/jobs/28651",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:23:07+00:00"
-  },
-  {
-   "id": "c6be341a93ac",
-   "company": "AXA",
-   "title": "Senior Capital Analyst",
-   "url": "https://careers.axa.com/jobs/25345",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:23:07+00:00"
-  },
-  {
-   "id": "ee09d636c6ee",
-   "company": "BPCE",
-   "title": "Analyste Risque de Crédit dossiers sensibles (F/H)",
-   "url": "https://recrutement.bpce.fr/job/analyste-risque-de-credit-dossiers-sensibles-f-h-2",
-   "reason": "expérience demandée ≥ 5 ans « e en question experience bancaire d'au moins 5-10 ans dans des fonctions explo »",
-   "at": "2026-10-29T10:21:24+00:00"
-  },
-  {
-   "id": "7b88fae200a7",
-   "company": "Société Générale",
-   "title": "Stage - Analyste Conformité et Risques Opérationnels",
-   "url": "https://careers.societegenerale.com/offres-d-emploi/stage-analyste-conformite-et-risques-operationnels-26000MSP-fr",
-   "reason": "titre exclu (stage)",
-   "at": "2026-10-29T10:19:56+00:00"
-  },
-  {
-   "id": "cc70cba7ad98",
-   "company": "Alstom",
-   "title": "Record to Report, Senior Analyst",
-   "url": "https://jobsearch.alstom.com/job/Bangalore-Record-to-Report%2C-Senior-Analyst-KA/1452364033/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-29T10:18:28+00:00"
-  },
-  {
-   "id": "fec4864cc359",
-   "company": "Alstom",
-   "title": "Intern - Data Engineering (Winter 2027)",
-   "url": "https://jobsearch.alstom.com/job/Saint-Bruno-Intern-Data-Engineering-%28Winter-2027%29-QC/1442839933/",
-   "reason": "titre exclu (intern)",
-   "at": "2026-10-29T10:18:24+00:00"
-  },
-  {
-   "id": "07971f422f88",
-   "company": "AXA",
-   "title": "Chargé d'études actuarielles/Data Analyst (F/H) - stage",
-   "url": "https://careers.axa.com/jobs/37044",
-   "reason": "titre exclu (stage)",
-   "at": "2026-10-29T01:49:07+00:00"
-  },
-  {
-   "id": "8d89d6fb929a",
-   "company": "Crédit Agricole",
-   "title": "Data Officer (DM Funds) H/F",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/578-170479-136-data-officer-dm-funds-hf-reference--2026-115524--/",
-   "reason": "expérience demandée ≥ 6 ans « xperience de 4 a 5 ans en comptabilite opcvm niveau d'experience minimum 6 - 10 ans competences recherchees co » (retirée)",
-   "at": "2026-10-29T01:48:11+00:00"
-  },
-  {
-   "id": "f89329aa6be1",
-   "company": "Crédit Agricole",
-   "title": "KYC Analyst H/F",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/577-170478-136-kyc-analyst-hf-reference--2026-115530--/",
-   "reason": "expérience demandée ≥ 3 ans « te, securite financiere, kyc, analyse risque niveau d'experience minimum 3 - 5 ans competences recherchees ant »",
-   "at": "2026-10-29T01:48:10+00:00"
-  },
-  {
-   "id": "28e3903b2b17",
-   "company": "Crédit Agricole",
-   "title": "Stage - Assistant(e) Data Scientist - Routage intelligent des prompts H/F",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170477-122-stage---assistante-data-scientist---routage-intelligent-des-prompts-hf-reference--2026-116076--/",
-   "reason": "titre exclu (stage)",
-   "at": "2026-10-29T01:48:09+00:00"
-  },
-  {
-   "id": "7f874ac688c6",
-   "company": "Crédit Agricole",
-   "title": "Stage - Assistant(e) Data Scientist – Agents pour le développement ML H/F",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170477-122-stage---assistante-data-scientist--agents-pour-le-developpement-ml-hf-reference--2026-116074--/",
-   "reason": "titre exclu (stage)",
-   "at": "2026-10-29T01:48:09+00:00"
-  },
-  {
-   "id": "407819e0b1a9",
-   "company": "Crédit Agricole",
-   "title": "Stage - Assistant(e) Data Ingenieur / Data Analyst – Monitoring des usages et de l'adoption de l'IA H/F",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170477-122-stage---assistante-data-ingenieur--data-analyst--monitoring-des-usages-et-de-l-adoption-de-l-ia-hf-reference--2026-116071--/",
-   "reason": "titre exclu (stage)",
-   "at": "2026-10-29T01:48:09+00:00"
-  },
-  {
-   "id": "6f52f9d83016",
-   "company": "Crédit Agricole",
-   "title": "Stage - Assistant(e) Data Scientist – Speech-to-speech en temps réel H/F",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170477-122-stage---assistante-data-scientist--speech-to-speech-en-temps-reel-hf-reference--2026-116067--/",
-   "reason": "titre exclu (stage)",
-   "at": "2026-10-29T01:48:09+00:00"
-  },
-  {
-   "id": "23ff8ae914cf",
-   "company": "Crédit Agricole",
-   "title": "Stage - Assistant(e) Data Scientist – Red-team IA/Sécurité des LLMs H/F",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170477-122-stage---assistante-data-scientist--red-team-iasecurite-des-llms-hf-reference--2026-116066--/",
-   "reason": "titre exclu (stage)",
-   "at": "2026-10-29T01:48:09+00:00"
-  },
-  {
-   "id": "affaf68d8270",
-   "company": "TotalEnergies",
-   "title": "STAGE - Analyste projet Transformation Finance & IA H/F",
-   "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/STAGE-Analyste-projet-Transformation-Finance-IA-H-F/85680",
-   "reason": "titre exclu (stage)",
-   "at": "2026-10-28T16:53:48+00:00"
-  },
-  {
-   "id": "a022959ed121",
-   "company": "TotalEnergies",
-   "title": "STAGE - Ingénieur Data et Intelligence Artificielle (69) H/F",
-   "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/STAGE-Ing-nieur-Data-et-Intelligence-Artificielle-69-H-F/85672",
-   "reason": "titre exclu (stage)",
-   "at": "2026-10-28T16:53:48+00:00"
-  },
-  {
-   "id": "86906994ec7c",
-   "company": "TotalEnergies",
-   "title": "STAGE - Data Science /Ontologie dans la classification documentaire - H/F",
-   "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/STAGE-Data-Science-Ontologie-dans-la-classification-documentaire-H-F/85662",
-   "reason": "titre exclu (stage)",
-   "at": "2026-10-28T16:53:48+00:00"
-  },
-  {
-   "id": "159891e5095c",
-   "company": "Crédit Agricole",
-   "title": "Analyst Export Finance Originator for CEE-CIS-Africa H/F",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/577-170466-4-analyst-export-finance-originator-for-cee-cis-africa-hf-reference--2026-116898--/",
-   "reason": "expérience demandée ≥ 3 ans « ie, commerce. le cfa constituerait un atout. experience souhaitee d'au moins 3 ans, dans le secteur du finance »",
-   "at": "2026-10-28T16:50:49+00:00"
-  },
-  {
-   "id": "2fb0fe4be166",
-   "company": "SNCF",
-   "title": "Architecte IA & DATA F/H",
-   "url": "https://emploi.sncf.com/nos-offres/884661",
-   "reason": "titre exclu (architecte)",
-   "at": "2026-10-28T16:49:00+00:00"
-  },
-  {
-   "id": "68e169d98c5e",
-   "company": "ING",
-   "title": "Data Governance Circle Lead, Scalable Data Services",
-   "url": "https://careers.ing.com/en/job/makati-city/data-governance-circle-lead-scalable-data-services/3121/46408993408",
-   "reason": "titre exclu (lead)",
-   "at": "2026-10-28T10:38:35+00:00"
-  },
-  {
-   "id": "9770997a211f",
-   "company": "Alstom",
-   "title": "Data & AI V&V Leader",
-   "url": "https://jobsearch.alstom.com/job/Bangalore-Data-&-AI-V&V-Leader/1442310133/",
-   "reason": "titre exclu (leader)",
-   "at": "2026-10-28T10:32:06+00:00"
-  },
-  {
-   "id": "becc28b3beea",
-   "company": "TotalEnergies",
-   "title": "CHAPTER LEAD DATA ENGINEERING - TOTALENERGIES DIGITAL FACTORY",
-   "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/CHAPTER-LEAD-DATA-ENGINEERING-TOTALENERGIES-DIGITAL-FACTORY/85639",
-   "reason": "titre exclu (lead)",
-   "at": "2026-10-27T20:46:02+00:00"
-  },
-  {
-   "id": "a4c0d875360f",
-   "company": "BPCE",
-   "title": "Acheteur Market Data (F/H)",
-   "url": "https://recrutement.bpce.fr/job/acheteur-market-data-f-h",
-   "reason": "expérience demandée ≥ 5 ans « justifiez d'une experience significative de 5 a 6 ans post formation dans les » (retirée)",
-   "at": "2026-10-27T20:43:11+00:00"
-  },
-  {
-   "id": "0a6beae7a2ff",
-   "company": "BPCE",
-   "title": "Chef de projet conformité & data F/H",
-   "url": "https://recrutement.bpce.fr/job/chef-de-projet-conformite-data-f-h",
-   "reason": "expérience demandée ≥ 3 ans « transformation digitale. vous disposez d'une experience confirmee et mature dans un etabli » (retirée)",
-   "at": "2026-10-27T20:43:02+00:00"
-  },
-  {
-   "id": "536c22c5b2bd",
-   "company": "BPCE",
-   "title": "CREDIT STRESS TEST QUANTITATIVE ANALYST (F/H) - CDD 6 mois",
-   "url": "https://recrutement.bpce.fr/job/credit-stress-test-quantitative-analyst-f-h-cdd-6-mois",
-   "reason": "expérience demandée ≥ 3 ans « nce, machine learning) vous beneficiez d'une experience confirmee dans le domaine des risq » (retirée)",
-   "at": "2026-10-27T20:42:45+00:00"
-  },
-  {
-   "id": "519a0d59715a",
-   "company": "BPCE",
-   "title": "Analyste Risque Transverse - Data & Innovation",
-   "url": "https://recrutement.bpce.fr/job/analyste-risque-transverse-data-innovation",
-   "reason": "expérience demandée ≥ 4 ans « it.e pour travailler avec nous : • vous avez plus de 3 annees d'experience dans un rol » (retirée)",
-   "at": "2026-10-27T20:42:29+00:00"
-  },
-  {
-   "id": "307deaa627a2",
-   "company": "BPCE",
-   "title": "CDD - Analyste Risques Financiers H/F",
-   "url": "https://recrutement.bpce.fr/job/cdd-analyste-risques-financiers-h-f",
-   "reason": "expérience demandée ≥ 3 ans « e formation superieure, vous justifiez d'une solide experience dans les metriques de su » (retirée)",
-   "at": "2026-10-27T20:42:21+00:00"
-  },
-  {
-   "id": "92d5a0d7e7c6",
-   "company": "Crédit Agricole",
-   "title": "Analyste risque de liquidité H/F",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/577-170464-4-analyste-risque-de-liquidite-hf-reference--2026-114164--/",
-   "reason": "expérience demandée ≥ 3 ans « e en normes ifrs et des normes prudentielles niveau d'experience minimum 3 - 5 ans competences recherchees com » (retirée)",
-   "at": "2026-10-27T20:41:17+00:00"
-  },
-  {
-   "id": "cc1d88147236",
-   "company": "Crédit Agricole",
-   "title": "STAGE - Investor Data Officer H/F",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170479-136-stage---investor-data-officer-hf-reference--2026-116914--/",
-   "reason": "titre exclu (stage)",
-   "at": "2026-10-27T20:41:17+00:00"
-  },
-  {
-   "id": "e1f30acf63ff",
-   "company": "Crédit Agricole",
-   "title": "Stage Data Officer - Data Management Pricing H/F",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170479-136-stage-data-officer---data-management-pricing-hf-reference--2026-108286--/",
-   "reason": "titre exclu (stage)",
-   "at": "2026-10-27T20:41:17+00:00"
-  },
-  {
-   "id": "ea3386d63c1c",
-   "company": "Crédit Agricole",
-   "title": "Senior Analyst / Associate - Corporate & Leveraged Finance (w/m/d)",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/577-170466-4-senior-analyst--associate---corporate-et-leveraged-finance-wmd-reference--2026-110854--/",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-27T20:41:15+00:00"
-  },
-  {
-   "id": "7b4386688844",
-   "company": "Alstom",
-   "title": "Internship - 6 months - Business Analyst & Digital Transformation Intern (F/M)",
-   "url": "https://jobsearch.alstom.com/job/Saint-Ouen-Internship-6-months-Business-Analyst-&-Digital-Transformation-Intern-%28FM%29/1447611933/",
-   "reason": "titre exclu (internship)",
-   "at": "2026-10-27T20:39:44+00:00"
-  },
-  {
-   "id": "928937b6c673",
-   "company": "SIX Group",
-   "title": "Data Licensing Specialist (100%)",
-   "url": "https://jobs.six-group.com/job/Zurich-Data-Licensing-Specialist-%28100%29/1448061833/",
-   "reason": "expérience demandée ≥ 3 ans « s impacting the organization. what you bring extensive experience in market data, referenc » (retirée)",
-   "at": "2026-10-27T16:01:34+00:00"
-  },
-  {
-   "id": "ef70d3002be2",
-   "company": "Orange",
-   "title": "SOC Analyst",
-   "url": "https://orange.jobs/fr/fr/job/ICM-583788/SOC-Analyst",
-   "reason": "expérience demandée ≥ 3 ans « t-family: verdana, geneva; font-size: 16px;\">3+ years of experience in securit » (retirée)",
-   "at": "2026-10-27T16:00:55+00:00"
-  },
-  {
-   "id": "932e322b190d",
-   "company": "Orange",
-   "title": "SOC Analyst",
-   "url": "https://orange.jobs/fr/fr/job/ICM-588846/SOC-Analyst",
-   "reason": "expérience demandée ≥ 3 ans « e: 16px;\" data-olk-copy-source=\"mailcompose\">3+ years of experience in securit » (retirée)",
-   "at": "2026-10-27T16:00:54+00:00"
-  },
-  {
-   "id": "189b8dd7a5b7",
-   "company": "BPCE",
-   "title": "Data Analyst Facturation - H/F",
-   "url": "https://recrutement.bpce.fr/job/data-analyst-facturation-h-f",
-   "reason": "expérience demandée ≥ 3 ans « rie, statistiques ou dans un domaine connexe experience significative en analyse de donnees, i » (retirée)",
-   "at": "2026-10-27T15:56:15+00:00"
-  },
-  {
-   "id": "d9c7eb43d88a",
-   "company": "BPCE",
-   "title": "Analyste support fonctionnel monétique commerçant (F/H)",
-   "url": "https://recrutement.bpce.fr/job/analyste-support-fonctionnel-monetique-commercant-f-h",
-   "reason": "expérience demandée ≥ 3 ans « e formation superieure, vous justifiez d'une experience significative dans un environnement mo » (retirée)",
-   "at": "2026-10-27T15:55:49+00:00"
-  },
-  {
-   "id": "2c7a6baa8513",
-   "company": "BPCE",
-   "title": "Analyste Engagements (F/H) - BTP Banque",
-   "url": "https://recrutement.bpce.fr/job/analyste-engagements-f-h-btp-banque",
-   "reason": "expérience demandée ≥ 4 ans « vement d'une experience confirmee de minimum 4/5 ans en tant que charge·e de »",
-   "at": "2026-10-27T15:54:58+00:00"
-  },
-  {
-   "id": "e2bd1917f277",
-   "company": "Crédit Agricole",
-   "title": "VIE - Operations Transformation & AI Support Analyst M/F",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/1478-170477-124-vie---operations-transformation-et-ai-support-analyst-mf--reference--2026-116915--/",
-   "reason": "titre exclu (VIE)",
-   "at": "2026-10-27T15:54:09+00:00"
-  },
-  {
-   "id": "61c5aeff4d27",
-   "company": "Alstom",
-   "title": "Business Analyst & Digital Transformation Intern M/F",
-   "url": "https://jobsearch.alstom.com/job/Saint-Ouen-Business-Analyst-&-Digital-Transformation-Intern-MF/1447611933/",
-   "reason": "titre exclu (intern)",
-   "at": "2026-10-27T15:51:58+00:00"
-  },
-  {
-   "id": "1ff05bd030c4",
-   "company": "Crédit Agricole",
-   "title": "Architect Cloud et Data H/F",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/577-170477-122-architect-cloud-et-data-hf-reference--2025-101481--/",
-   "reason": "titre exclu (architect) (retirée)",
-   "at": "2026-10-27T15:51:34+00:00"
-  },
-  {
-   "id": "9f090aa24154",
-   "company": "BPCE",
-   "title": "Team Leader Adjoint Réseaux Datacenter LAN MAN - F/H",
-   "url": "https://recrutement.bpce.fr/job/team-leader-adjoint-reseaux-datacenter-lan-man-f-h",
-   "reason": "titre exclu (leader) (retirée)",
-   "at": "2026-10-27T15:51:34+00:00"
-  },
-  {
-   "id": "c95f8118ef39",
-   "company": "Air France",
-   "title": "Coordinateur d'Équipes de Pratique Data, Recherche Opérationnelle & IA F/H",
-   "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=25600&idOrigine=502&offerReference=2026-25600",
-   "reason": "titre exclu (coordinateur) (retirée)",
-   "at": "2026-10-27T15:51:34+00:00"
-  },
-  {
-   "id": "e7479cca9fff",
-   "company": "TotalEnergies",
-   "title": "Quantitative Development & Data Science Intern",
-   "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Quantitative-Development-Data-Science-Intern/85607",
-   "reason": "titre exclu (intern)",
-   "at": "2026-10-27T09:24:07+00:00"
-  },
-  {
-   "id": "62c61289b6b8",
-   "company": "Crédit Agricole",
-   "title": "Business analyst confirmé(e) Moteurs de paiements H/F",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/577-170477-4-business-analyst-confirmee-moteurs-de-paiements-hf-reference--2025-105622--/",
-   "reason": "titre exclu (confirme)",
-   "at": "2026-10-27T01:28:50+00:00"
-  },
-  {
-   "id": "46c2cb3a36e5",
-   "company": "AXA",
-   "title": "Actuaire Data, Modélisation et Pilotage Business - IARD (F/H) - stage",
-   "url": "https://careers.axa.com/jobs/37164",
-   "reason": "titre exclu (stage)",
-   "at": "2026-10-26T21:40:41+00:00"
-  },
-  {
-   "id": "e9caf4f9c650",
-   "company": "AXA",
-   "title": "Actuaire assurance vie/ Data, IA ( F/H) - stage",
-   "url": "https://careers.axa.com/jobs/37119",
-   "reason": "titre exclu (stage)",
-   "at": "2026-10-26T21:40:41+00:00"
-  },
-  {
-   "id": "b7bf6d4c172d",
-   "company": "BPCE",
-   "title": "Stage - Data Analyst Risques (H/F)",
-   "url": "https://recrutement.bpce.fr/job/stage-data-analyst-risques-h-f",
-   "reason": "titre exclu (stage)",
-   "at": "2026-10-26T21:40:24+00:00"
-  },
-  {
-   "id": "569f77f7f3f7",
-   "company": "Advanzia Bank",
-   "title": "Our vacancies Customer Service Trainee – Italian & Spanish speaker Customer Service Customer Service Corporate Finance Analyst Finance Finan",
-   "url": "https://www.advanzia.com/en/job/customer-service-trainee-italian-spanish-speaker",
-   "reason": "titre exclu (trainee)",
-   "at": "2026-10-26T16:53:18+00:00"
-  },
-  {
-   "id": "ba1130b9dbf0",
-   "company": "Advanzia Bank",
-   "title": "Our vacancies Customer Service Trainee – Italian & Spanish speaker Customer Service Customer Service Corporate Finance Analyst Finance Finan",
-   "url": "https://www.advanzia.com/en/job/customers-service-and-complaints-officer-german-speaker",
-   "reason": "titre exclu (trainee)",
-   "at": "2026-10-26T16:53:18+00:00"
-  },
-  {
-   "id": "d207e3f07020",
-   "company": "Advanzia Bank",
-   "title": "Our vacancies Customer Service Trainee – Italian & Spanish speaker Customer Service Customer Service Corporate Finance Analyst Finance Finan",
-   "url": "https://www.advanzia.com/en/job/internal-audit-officer-full-part-time",
-   "reason": "titre exclu (trainee)",
-   "at": "2026-10-26T16:53:18+00:00"
-  },
-  {
-   "id": "6822142c70a1",
-   "company": "Advanzia Bank",
-   "title": "Our vacancies Customer Service Trainee – Italian & Spanish speaker Customer Service Customer Service Corporate Finance Analyst Finance Finan",
-   "url": "https://www.advanzia.com/en/job/risk-management-officer",
-   "reason": "titre exclu (trainee)",
-   "at": "2026-10-26T16:53:18+00:00"
-  },
-  {
-   "id": "b2eef3565eec",
-   "company": "Advanzia Bank",
-   "title": "Our vacancies Customer Service Trainee – Italian & Spanish speaker Customer Service Customer Service Corporate Finance Analyst Finance Finan",
-   "url": "https://www.advanzia.com/en/job/it-service-management-trainee",
-   "reason": "titre exclu (trainee)",
-   "at": "2026-10-26T16:53:18+00:00"
-  },
-  {
-   "id": "d54910275906",
-   "company": "Advanzia Bank",
-   "title": "Our vacancies Customer Service Trainee – Italian & Spanish speaker Customer Service Customer Service Corporate Finance Analyst Finance Finan",
-   "url": "https://www.advanzia.com/en/job/junior-software-engineer",
-   "reason": "titre exclu (trainee)",
-   "at": "2026-10-26T16:53:18+00:00"
-  },
-  {
-   "id": "7660535b29ca",
-   "company": "Advanzia Bank",
-   "title": "Our vacancies Customer Service Trainee – Italian & Spanish speaker Customer Service Customer Service Corporate Finance Analyst Finance Finan",
-   "url": "https://www.advanzia.com/en/job/customer-service-trainee-internships-german-speakers",
-   "reason": "titre exclu (trainee)",
-   "at": "2026-10-26T16:53:18+00:00"
-  },
-  {
-   "id": "732f92107537",
-   "company": "Advanzia Bank",
-   "title": "Our vacancies Customer Service Trainee – Italian & Spanish speaker Customer Service Customer Service Corporate Finance Analyst Finance Finan",
-   "url": "https://www.advanzia.com/en/job/payment-systems-and-automation-associate-director",
-   "reason": "titre exclu (trainee)",
-   "at": "2026-10-26T16:53:18+00:00"
-  },
-  {
-   "id": "3949a148342b",
-   "company": "TotalEnergies",
-   "title": "STAGE Analyste Data & Power Market H/F",
-   "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/STAGE-Analyste-Data-Power-Market-H-F/85144",
-   "reason": "titre exclu (stage)",
-   "at": "2026-10-26T16:51:51+00:00"
-  },
-  {
-   "id": "a790cd721824",
-   "company": "AXA",
-   "title": "Data Scientist / ML Engineer (F/H) stage",
-   "url": "https://careers.axa.com/jobs/37078",
-   "reason": "titre exclu (stage)",
-   "at": "2026-10-26T16:49:58+00:00"
-  },
-  {
-   "id": "7941753b438f",
-   "company": "AXA",
-   "title": "Datascientist - Actuaire (F/H) - Stage",
-   "url": "https://careers.axa.com/jobs/37305",
-   "reason": "titre exclu (stage)",
-   "at": "2026-10-26T16:49:58+00:00"
-  },
-  {
-   "id": "1c22eb79f774",
-   "company": "BPCE",
-   "title": "Ingénieur Méthodes et Qualité - Datacenter (F/H)",
-   "url": "https://recrutement.bpce.fr/job/ingenieur-methodes-et-qualite-datacenter-f-h",
-   "reason": "expérience demandée ≥ 3 ans",
-   "at": "2026-10-26T16:49:41+00:00"
-  },
-  {
-   "id": "b9555b9fb583",
-   "company": "BPCE",
-   "title": "Analyste Risque Reporting Prudentiel et Réglementaire F/H",
-   "url": "https://recrutement.bpce.fr/job/analyste-risque-reporting-prudentiel-et-reglementaire-f-h",
-   "reason": "expérience demandée ≥ 3 ans",
-   "at": "2026-10-26T16:49:24+00:00"
-  },
-  {
-   "id": "a8ffc3e19ca9",
-   "company": "BPCE",
-   "title": "V.I.E. 12 months - Credit Analyst F/M - Milan",
-   "url": "https://recrutement.bpce.fr/job/v-i-e-12-months-credit-analyst-f-m-milan",
-   "reason": "titre exclu (VIE)",
-   "at": "2026-10-26T16:49:16+00:00"
-  },
-  {
-   "id": "67cf7c5a4768",
-   "company": "Crédit Agricole",
-   "title": "VIE HR Analyst H/F M/F",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/1478-170475-136-vie-hr-analyst-hf-mf-reference--2026-116885--/",
-   "reason": "titre exclu (VIE)",
-   "at": "2026-10-26T16:48:19+00:00"
-  },
-  {
-   "id": "26e53b799218",
-   "company": "ING",
-   "title": "Sr. Analyst",
-   "url": "https://careers.ing.com/en/job/city-of-taguig/sr-analyst/3121/45689053504",
-   "reason": "titre exclu (sr)",
-   "at": "2026-10-26T10:10:25+00:00"
-  },
-  {
-   "id": "217a0e9feaa1",
-   "company": "ING",
-   "title": "Senior Specialist - Data Analyst",
-   "url": "https://careers.ing.com/en/job/silesia/senior-specialist-data-analyst/3121/43435291584",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-26T10:10:14+00:00"
-  },
-  {
-   "id": "4601c5632100",
-   "company": "ING",
-   "title": "Data Management Expert",
-   "url": "https://careers.ing.com/en/job/brussels/data-management-expert/3121/46176274432",
-   "reason": "titre exclu (expert)",
-   "at": "2026-10-26T10:10:12+00:00"
-  },
-  {
-   "id": "64ea4b7f26a3",
-   "company": "ING",
-   "title": "Senior Data Analyst (GenAI)",
-   "url": "https://careers.ing.com/en/job/istanbul/senior-data-analyst-genai/3121/46208587072",
-   "reason": "titre exclu (senior)",
-   "at": "2026-10-26T10:10:11+00:00"
   }
  ]
 }
