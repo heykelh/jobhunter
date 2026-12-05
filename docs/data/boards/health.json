@@ -1,94 +1,94 @@
 {
- "updated": "2026-12-04T16:05:50+00:00",
+ "updated": "2026-12-05T00:02:09+00:00",
  "companies": {
   "APEC": {
-   "checked_at": "2026-12-04T16:00:15+00:00",
+   "checked_at": "2026-12-04T23:56:46+00:00",
    "status": "désactivée",
    "failures": 0,
    "warnings": [],
    "error": "désactivée dans la configuration"
   },
   "HelloWork": {
-   "checked_at": "2026-12-04T16:01:41+00:00",
+   "checked_at": "2026-12-04T23:58:08+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 408,
-   "keyword_matches": 348,
-   "kept_this_run": 3,
+   "links_found": 403,
+   "keyword_matches": 344,
+   "kept_this_run": 2,
    "status": "ok",
-   "last_ok": "2026-12-04T16:03:16+00:00",
+   "last_ok": "2026-12-04T23:59:49+00:00",
    "failures": 0
   },
   "jobs.ch": {
-   "checked_at": "2026-12-04T16:04:01+00:00",
+   "checked_at": "2026-12-05T00:00:35+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 266,
-   "keyword_matches": 114,
-   "kept_this_run": 1,
+   "links_found": 263,
+   "keyword_matches": 115,
+   "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-04T16:04:40+00:00",
+   "last_ok": "2026-12-05T00:01:14+00:00",
    "failures": 0
   },
   "jobup.ch": {
-   "checked_at": "2026-12-04T16:04:40+00:00",
+   "checked_at": "2026-12-05T00:01:14+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 246,
-   "keyword_matches": 92,
-   "kept_this_run": 1,
+   "links_found": 244,
+   "keyword_matches": 89,
+   "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-04T16:05:22+00:00",
+   "last_ok": "2026-12-05T00:01:48+00:00",
    "failures": 0
   },
   "Moovijob (Luxembourg)": {
-   "checked_at": "2026-12-04T16:05:22+00:00",
+   "checked_at": "2026-12-05T00:01:48+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "vide",
-   "failures": 58
+   "failures": 59
   },
   "HelloWork (Transavia, RATP, ADP)": {
-   "checked_at": "2026-12-04T16:03:47+00:00",
+   "checked_at": "2026-12-05T00:00:17+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 192,
-   "keyword_matches": 5,
+   "links_found": 202,
+   "keyword_matches": 4,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-04T16:04:01+00:00",
+   "last_ok": "2026-12-05T00:00:35+00:00",
    "failures": 0
   },
   "France Travail": {
-   "checked_at": "2026-12-04T16:00:15+00:00",
+   "checked_at": "2026-12-04T23:56:46+00:00",
    "status": "désactivée",
    "failures": 0,
    "warnings": [],
    "error": "désactivée dans la configuration"
   },
   "Welcome to the Jungle": {
-   "checked_at": "2026-12-04T16:00:15+00:00",
+   "checked_at": "2026-12-04T23:56:46+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 949,
-   "keyword_matches": 949,
+   "links_found": 931,
+   "keyword_matches": 931,
    "status": "ok",
    "failures": 0,
    "kept_this_run": 5,
-   "last_ok": "2026-12-04T16:01:41+00:00"
+   "last_ok": "2026-12-04T23:58:08+00:00"
   },
   "HelloWork (ferroviaire et ingénierie)": {
-   "checked_at": "2026-12-04T16:03:16+00:00",
+   "checked_at": "2026-12-04T23:59:49+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 222,
-   "keyword_matches": 7,
+   "links_found": 221,
+   "keyword_matches": 9,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-04T16:03:47+00:00",
+   "last_ok": "2026-12-05T00:00:17+00:00",
    "failures": 0
   }
  }
