@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:31:57+00:00",
+ "updated": "2026-12-06T20:03:29+00:00",
  "keywords": [
   "data",
   "analyst",
@@ -30,11 +30,11 @@
   "Moovijob (Luxembourg)"
  ],
  "ai": {
-  "ok": 10,
+  "ok": 15,
   "errors": 0,
   "last_error": "",
   "model": "openai/gpt-oss-120b",
   "waits": 1,
-  "at": "2026-12-06T14:31:57+00:00"
+  "at": "2026-12-06T20:03:29+00:00"
  }
 }
