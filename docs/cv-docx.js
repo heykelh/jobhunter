@@ -82,15 +82,13 @@
       body.push(section("Profil"));
       body.push(new Paragraph({ alignment: AlignmentType.JUSTIFIED, spacing: { after: 0 }, children: [run(cv.profil)] }));
     }
-    // Compétences
-    const comps = (cv.competences || []).filter((g) => g.items && g.items.length);
-    if (comps.length) {
-      body.push(section("Compétences"));
-      for (const g of comps) {
-        body.push(new Paragraph({
-          spacing: { after: Math.round(GAP / 2) },
-          children: [run(clean(g.groupe) + " : ", { bold: true }), run(g.items.map(clean).join(", "))],
-        }));
+    // Expérience
+    const exps = (cv.experiences || []).filter((x) => x.inclus !== false);
+    if (exps.length) {
+      body.push(section("Expérience professionnelle"));
+      for (const e of exps) {
+        body.push(header([run(clean(e.titre), { bold: true }), run(e.entreprise ? ", " + clean(e.entreprise) : "")], e.dates));
+        for (const b of e.puces || []) if (clean(b)) body.push(bullet(b));
       }
     }
     // Projets
@@ -104,13 +102,15 @@
         for (const b of p.puces || []) if (clean(b)) body.push(bullet(b));
       }
     }
-    // Expérience
-    const exps = (cv.experiences || []).filter((x) => x.inclus !== false);
-    if (exps.length) {
-      body.push(section("Expérience professionnelle"));
-      for (const e of exps) {
-        body.push(header([run(clean(e.titre), { bold: true }), run(e.entreprise ? ", " + clean(e.entreprise) : "")], e.dates));
-        for (const b of e.puces || []) if (clean(b)) body.push(bullet(b));
+    // Compétences
+    const comps = (cv.competences || []).filter((g) => g.items && g.items.length);
+    if (comps.length) {
+      body.push(section("Compétences"));
+      for (const g of comps) {
+        body.push(new Paragraph({
+          spacing: { after: Math.round(GAP / 2) },
+          children: [run(clean(g.groupe) + " : ", { bold: true }), run(g.items.map(clean).join(", "))],
+        }));
       }
     }
     // Formation

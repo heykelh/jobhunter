@@ -55,11 +55,12 @@
 
     if (cv.profil) { section("Profil"); content.push({ text: clean(cv.profil), alignment: "justify" }); }
 
-    const comps = (cv.competences || []).filter((x) => x.items && x.items.length);
-    if (comps.length) {
-      section("Compétences");
-      for (const x of comps) {
-        content.push({ text: [{ text: clean(x.groupe) + " : ", bold: true }, x.items.map(clean).join(", ")], margin: [0, 0, 0, 1.5 * g] });
+    const exps = (cv.experiences || []).filter((x) => x.inclus !== false);
+    if (exps.length) {
+      section("Expérience professionnelle");
+      for (const e of exps) {
+        content.push(line([{ text: clean(e.titre), bold: true }, e.entreprise ? ", " + clean(e.entreprise) : ""], e.dates));
+        bullets(e.puces);
       }
     }
 
@@ -74,12 +75,11 @@
       }
     }
 
-    const exps = (cv.experiences || []).filter((x) => x.inclus !== false);
-    if (exps.length) {
-      section("Expérience professionnelle");
-      for (const e of exps) {
-        content.push(line([{ text: clean(e.titre), bold: true }, e.entreprise ? ", " + clean(e.entreprise) : ""], e.dates));
-        bullets(e.puces);
+    const comps = (cv.competences || []).filter((x) => x.items && x.items.length);
+    if (comps.length) {
+      section("Compétences");
+      for (const x of comps) {
+        content.push({ text: [{ text: clean(x.groupe) + " : ", bold: true }, x.items.map(clean).join(", ")], margin: [0, 0, 0, 1.5 * g] });
       }
     }
 

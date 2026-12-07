@@ -128,7 +128,7 @@ function compose() {
   return {
     nom: b.nom || "", contact, titre: g.titre || (JOB ? JOB.title : ""), profil: g.profil || "",
     competences: JSON.parse(JSON.stringify(g.competences || b.competences || [])),
-    projets: JSON.parse(JSON.stringify(g.projets || (b.projets || []).slice(0, 4))).map(p => ({ ...p, inclus: true })),
+    projets: JSON.parse(JSON.stringify(g.projets || (b.projets || []).slice(0, 3))).map(p => ({ ...p, inclus: true })),
     experiences: JSON.parse(JSON.stringify(b.experiences || [])),
     formations: JSON.parse(JSON.stringify(b.formations || [])),
     langues: b.langues || "", atouts: b.atouts || "",
@@ -185,16 +185,13 @@ function render() {
 
   <div class="panel"><h2>Profil</h2>${field("Texte", "profil", { area: true, rows: 5 })}</div>
 
-  <div class="panel"><h2>Compétences</h2>
-    ${cv.competences.map((c, i) => `<div class="card">
-      <div class="card-h"><span class="grow">${esc(c.groupe)}</span>
-        <button class="btn small" data-act="cmove" data-i="${i}" data-d="-1">↑</button>
-        <button class="btn small" data-act="cmove" data-i="${i}" data-d="1">↓</button>
-        <button class="btn small" data-act="cdel" data-i="${i}">Retirer</button></div>
-      ${field("Intitulé", `competences.${i}.groupe`)}
-      ${field("Éléments (un par ligne)", `competences.${i}.items`, { area: true, rows: 3 })}
+  <div class="panel"><h2>Expérience</h2>
+    ${cv.experiences.map((e, i) => `<div class="card ${e.inclus === false ? "off" : ""}">
+      ${cardHead("e", i, e)}
+      <div class="row">${field("Poste", `experiences.${i}.titre`)}${field("Entreprise", `experiences.${i}.entreprise`)}${field("Dates", `experiences.${i}.dates`)}</div>
+      ${field("Puces (une par ligne)", `experiences.${i}.puces`, { area: true, rows: 4 })}
     </div>`).join("")}
-    <button class="btn small" data-act="cadd">+ Groupe de compétences</button>
+    <button class="btn small" data-act="enew">+ Ajouter une expérience</button>
   </div>
 
   <div class="panel"><h2>Projets</h2>
@@ -215,13 +212,16 @@ function render() {
     </div>
   </div>
 
-  <div class="panel"><h2>Expérience</h2>
-    ${cv.experiences.map((e, i) => `<div class="card ${e.inclus === false ? "off" : ""}">
-      ${cardHead("e", i, e)}
-      <div class="row">${field("Poste", `experiences.${i}.titre`)}${field("Entreprise", `experiences.${i}.entreprise`)}${field("Dates", `experiences.${i}.dates`)}</div>
-      ${field("Puces (une par ligne)", `experiences.${i}.puces`, { area: true, rows: 4 })}
+  <div class="panel"><h2>Compétences</h2>
+    ${cv.competences.map((c, i) => `<div class="card">
+      <div class="card-h"><span class="grow">${esc(c.groupe)}</span>
+        <button class="btn small" data-act="cmove" data-i="${i}" data-d="-1">↑</button>
+        <button class="btn small" data-act="cmove" data-i="${i}" data-d="1">↓</button>
+        <button class="btn small" data-act="cdel" data-i="${i}">Retirer</button></div>
+      ${field("Intitulé", `competences.${i}.groupe`)}
+      ${field("Éléments (un par ligne)", `competences.${i}.items`, { area: true, rows: 3 })}
     </div>`).join("")}
-    <button class="btn small" data-act="enew">+ Ajouter une expérience</button>
+    <button class="btn small" data-act="cadd">+ Groupe de compétences</button>
   </div>
 
   <div class="panel"><h2>Formation</h2>
@@ -265,13 +265,13 @@ function preview() {
     <div class="p-contact" style="${fs(pt - 0.5)}">${contacts.join(" &nbsp;|&nbsp; ")}</div>
     <div style="${fs(pt)};line-height:1.2">
     ${cv.profil ? sec("Profil") + `<div class="p-just">${esc(CvDocx.clean(cv.profil))}</div>` : ""}
-    ${cv.competences.some(g => g.items.length) ? sec("Compétences") + cv.competences.filter(g => g.items.length).map(g => `<div style="margin-bottom:${2 * gap}px"><b>${esc(g.groupe)} :</b> ${esc(g.items.join(", "))}</div>`).join("") : ""}
+    ${exps.length ? sec("Expérience professionnelle") + exps.map(e => `
+      <div class="p-line" style="margin-top:${4 * gap}px"><span><b>${esc(e.titre)}</b>${e.entreprise ? ", " + esc(e.entreprise) : ""}</span><span class="r" style="${fs(pt - 0.5)}">${esc(e.dates)}</span></div>${ul(e.puces)}`).join("") : ""}
     ${projets.length ? sec("Projets data (portfolio)") + projets.map(p => `
       <div class="p-line" style="margin-top:${4 * gap}px"><b>${esc(CvDocx.clean(p.titre))}</b>${p.dates ? `<span class="r" style="${fs(pt - 0.5)}">${esc(p.dates)}</span>` : ""}</div>
       ${p.lien ? `<div style="${fs(pt - 0.5)}"><a href="${esc(href(p.lien))}" target="_blank" rel="noopener">${esc(p.lien)}</a></div>` : ""}
       ${p.stack ? `<div class="p-stack" style="${fs(pt - 0.5)}">${esc(p.stack)}</div>` : ""}${ul(p.puces)}`).join("") : ""}
-    ${exps.length ? sec("Expérience professionnelle") + exps.map(e => `
-      <div class="p-line" style="margin-top:${4 * gap}px"><span><b>${esc(e.titre)}</b>${e.entreprise ? ", " + esc(e.entreprise) : ""}</span><span class="r" style="${fs(pt - 0.5)}">${esc(e.dates)}</span></div>${ul(e.puces)}`).join("") : ""}
+    ${cv.competences.some(g => g.items.length) ? sec("Compétences") + cv.competences.filter(g => g.items.length).map(g => `<div style="margin-bottom:${2 * gap}px"><b>${esc(g.groupe)} :</b> ${esc(g.items.join(", "))}</div>`).join("") : ""}
     ${forms.length ? sec("Formation") + forms.map(f => `
       <div class="p-line" style="margin-top:${3 * gap}px"><span><b>${esc(f.titre)}</b>${f.ecole ? ", " + esc(f.ecole) : ""}</span><span class="r" style="${fs(pt - 0.5)}">${esc(f.dates)}</span></div>`).join("") : ""}
     ${(cv.langues || cv.atouts) ? sec("Langues et atouts") + [cv.langues, cv.atouts].filter(Boolean).map(x => `<div>${esc(x)}</div>`).join("") : ""}

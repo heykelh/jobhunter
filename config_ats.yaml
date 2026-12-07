@@ -146,6 +146,7 @@ companies:
     max_details: 6
 
   - name: Chanel
+    enabled: false              # toujours en panne (Workday bloque le robot), retirée le 06/12/2026
     source: workday
     api: https://cc.wd3.myworkdayjobs.com/wday/cxs/cc/ChanelCareers/jobs
     public_url: https://cc.wd3.myworkdayjobs.com/ChanelCareers
@@ -218,6 +219,7 @@ companies:
     max_details: 6
 
   - name: Ardian
+    enabled: false              # toujours en panne (Workday bloque le robot), retirée le 06/12/2026
     source: workday
     api: https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/jobs
     public_url: https://ardian.wd103.myworkdayjobs.com/ArdianCareers

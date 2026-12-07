@@ -1,5 +1,5 @@
 {
-  "_aide": "CV de référence. Le robot y choisit, pour chaque offre, les projets et compétences les plus pertinents. N'écris ici que des faits vrais et défendables en entretien. Pas de tiret long. Les 'tags' servent à relier un projet aux mots de l'offre.",
+  "_aide": "CV de référence. Le robot y choisit, pour chaque offre, les projets et compétences les plus pertinents. N'écris ici que des faits vrais et défendables en entretien. Pas de tiret long. Les 'tags' servent à relier un projet aux mots de l'offre. Ordre sur le CV : profil, expérience professionnelle, projets, compétences, formation.",
   "nom": "Heykel Hachiche",
   "contact": {
     "ville": "Lagny-sur-Marne (77)",
@@ -9,7 +9,7 @@
     "github": "github.com/heykelh",
     "linkedin": ""
   },
-  "profil_modele": "Profil data alliant 13 ans d'expérience opérationnelle au sein du Groupe SNCF, en environnement à forts enjeux de sécurité, et un Master Data Engineer / Data Product Manager (Bac+5, Mines Paris - PSL). Plus de 15 projets data réalisés et déployés sur mon portfolio, avec une montée en compétences continue, notamment en {domaines}.",
+  "profil_modele": "Data Engineer de formation, en mission indépendante depuis octobre 2026 : conception et développement d'une application d'analyse de données pour un client. 13 ans d'expérience opérationnelle au sein du Groupe SNCF, en environnement à forts enjeux de sécurité. Plus de 15 projets data réalisés et déployés sur mon portfolio, avec une montée en compétences continue, notamment en {domaines}.",
   "competences": [
     {
       "groupe": "Analyse de données",
@@ -33,7 +33,9 @@
         "AWS",
         "Supabase",
         "API REST",
-        "FastAPI"
+        "FastAPI",
+        "Pydantic",
+        "Collecte de données web (API, scraping)"
       ]
     },
     {
@@ -64,7 +66,9 @@
         "Next.js",
         "TypeScript",
         "Plotly",
-        "Recharts"
+        "Recharts",
+        "Vercel",
+        "Render"
       ]
     }
   ],
@@ -343,13 +347,22 @@
   ],
   "experiences": [
     {
+      "titre": "Data IA Engineer (indépendant)",
+      "entreprise": "Mission pour un client (confidentiel)",
+      "dates": "Oct. 2026 - Aujourd'hui",
+      "puces": [
+        "Conception de bout en bout d'une application SaaS d'analyse d'annonces en ligne pour un client du secteur automobile, destinée aux professionnels.",
+        "Collecte et normalisation de données externes, modèles validés avec Pydantic, calculs en Python ; API FastAPI (Render) et interface Next.js (Vercel).",
+        "Échanges réguliers avec le client : priorisation des fonctionnalités et préparation de la mise sur le marché."
+      ]
+    },
+    {
       "titre": "Technicien Supérieur de la Voie Ferrée",
       "entreprise": "SNCF Réseau",
-      "dates": "Oct. 2022 - Aujourd'hui",
+      "dates": "Oct. 2022 - Nov. 2026",
       "puces": [
-        "Pilotage d'équipes opérationnelles en environnement critique : décisions engageant la sécurité, sous forte contrainte de temps.",
-        "Coordination multi-acteurs (exploitation, maintenance, sous-traitants) et arbitrages en temps réel à partir d'indicateurs terrain.",
-        "Gestion des incidents, analyse des causes et suivi d'actions correctives, dans une culture du contrôle et de la traçabilité."
+        "Pilotage d'équipes opérationnelles en environnement critique : décisions de sécurité sous forte contrainte de temps.",
+        "Coordination multi-acteurs (exploitation, maintenance, sous-traitants) et arbitrages en temps réel."
       ]
     },
     {
@@ -357,8 +370,7 @@
       "entreprise": "SFERIS (Groupe SNCF)",
       "dates": "Déc. 2013 - Oct. 2022",
       "puces": [
-        "Mise en œuvre de dispositifs de sécurité sur chantiers ferroviaires, en conformité stricte avec le référentiel réglementaire.",
-        "Application de procédures normées et contribution à la maîtrise des risques opérationnels."
+        "Mise en œuvre de dispositifs de sécurité sur chantiers ferroviaires, en conformité stricte avec le référentiel réglementaire et les procédures de maîtrise des risques."
       ]
     }
   ],
@@ -371,9 +383,14 @@
     {
       "titre": "Licence Informatique",
       "ecole": "Université Montpellier 2",
-      "dates": ""
+      "dates": "2012"
+    },
+    {
+      "titre": "Baccalauréat scientifique (option mathématiques)",
+      "ecole": "",
+      "dates": "2008"
     }
   ],
-  "langues": "Français : langue maternelle. Anglais : niveau professionnel (C1).",
-  "atouts": "Plus de 15 projets data publiés sur heykelhachiche.com et github.com/heykelh, en montée en compétences continue."
+  "langues": "Français : langue maternelle. Anglais : B2 (professionnel).",
+  "atouts": ""
 }

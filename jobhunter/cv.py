@@ -22,7 +22,7 @@ from .store import ROOT, SITE_DATA, _save, now
 log = logging.getLogger("jobwatch")
 BASE_PATH = ROOT / "cv" / "base_cv.json"
 CV_DIR = SITE_DATA / "cv"
-N_PROJECTS = 4
+N_PROJECTS = 3   # avec l'expérience en tête, 3 projets tiennent sur une page
 FORBIDDEN_WORDS = ("harnais", "deterministe", "reconversion", "passionne", "disponible immediatement")
 
 # Vocabulaire repéré dans les offres, pour signaler les mots-clés absents du CV
@@ -115,8 +115,10 @@ def rewrite_with_llm(cv: dict, base: dict, title: str, company: str, description
         "offre": {"intitule": title, "entreprise": company, "texte": description[:5000]},
         "profil_actuel": cv["profil"],
         "projets": [{"id": p["id"], "titre": p["titre"], "puces": p["puces"]} for p in cv["projets"]],
-        "experience": "13 ans au Groupe SNCF (SNCF Réseau, SFERIS) en environnement critique ; "
-                      "Master Data Engineer / Data Product Manager Bac+5 Mines Paris - PSL ; 15+ projets data.",
+        "experience": "Data IA Engineer indépendant depuis oct. 2026 (mission confidentielle : application d'analyse "
+                      "de données pour un client, ne jamais nommer le client ni le produit) ; 13 ans au Groupe SNCF "
+                      "(SNCF Réseau, SFERIS) en environnement critique ; Master Data Engineer / Data Product Manager "
+                      "Bac+5 Mines Paris - PSL ; 15+ projets data.",
     }
     system = (
         "Tu adaptes un CV français à une offre d'emploi. Réponds uniquement en JSON : "
