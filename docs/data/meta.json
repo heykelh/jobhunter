@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:56:26+00:00",
+ "updated": "2026-12-07T22:46:09+00:00",
  "keywords": [
   "data",
   "analyst",
@@ -23,6 +23,7 @@
  "companies": [
   "Air France",
   "SNCF",
+  "SNCF (nouvelles offres)",
   "RATP Dev",
   "Groupe ADP",
   "Disneyland Paris",
@@ -67,10 +68,10 @@
   "ING"
  ],
  "ai": {
-  "ok": 1,
+  "ok": 5,
   "errors": 0,
   "last_error": "",
   "model": "openai/gpt-oss-120b",
-  "at": "2026-12-07T16:56:26+00:00"
+  "at": "2026-12-07T22:46:09+00:00"
  }
 }

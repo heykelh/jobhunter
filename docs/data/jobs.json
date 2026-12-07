@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:56:26+00:00",
+ "updated": "2026-12-07T22:46:09+00:00",
  "jobs": [
   {
    "id": "8eb505bf08c1",
@@ -14,7 +14,7 @@
    "junior": true,
    "published": "2026-10-22",
    "seed": false,
-   "rv": 7,
+   "rv": 8,
    "match": {
     "score": 100,
     "have": [
@@ -28,58 +28,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-07T16:47:33+00:00",
-   "last_seen": "2026-12-07T16:47:33+00:00"
-  },
-  {
-   "id": "5a0ca3fae4a8",
-   "company": "BPCE",
-   "title": "Chef de projet Data - F/H",
-   "url": "https://recrutement.bpce.fr/job/chef-de-projet-data-f-h",
-   "via": null,
-   "zone": "Île-de-France",
-   "country": "France",
-   "contract": "CDI",
-   "experience": "junior / débutant",
-   "junior": true,
-   "published": "2026-12-02",
-   "seed": false,
-   "rv": 7,
-   "match": {
-    "score": 71,
-    "have": [
-     "python",
-     "sql",
-     "dax",
-     "tableaux de bord",
-     "pilotage"
-    ],
-    "missing": [
-     "gcp",
-     "alteryx"
-    ]
-   },
-   "salary": null,
-   "first_seen": "2026-12-03T12:12:36+00:00",
-   "last_seen": "2026-12-07T16:47:24+00:00"
-  },
-  {
-   "id": "dd24184b2ff6",
-   "company": "BPCE",
-   "title": "Investment Analyst (F/M) - Mirova Kenya",
-   "url": "https://recrutement.bpce.fr/job/investment-analyst-f-m-mirova-kenya",
-   "via": null,
-   "zone": "Île-de-France",
-   "country": "France",
-   "contract": "CDI",
-   "experience": "2 ans min. · junior",
-   "junior": true,
-   "published": "2026-11-26",
-   "seed": false,
-   "rv": 7,
-   "match": null,
-   "salary": null,
-   "first_seen": "2026-11-26T23:05:58+00:00",
-   "last_seen": "2026-12-07T16:47:24+00:00"
+   "last_seen": "2026-12-07T22:36:03+00:00"
   },
   {
    "id": "90de972876a6",
@@ -129,7 +78,7 @@
    "junior": true,
    "published": "2026-11-24",
    "seed": false,
-   "rv": 7,
+   "rv": 8,
    "match": {
     "score": 67,
     "have": [
@@ -145,7 +94,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-25T23:25:31+00:00",
-   "last_seen": "2026-12-07T16:47:24+00:00"
+   "last_seen": "2026-12-07T22:35:22+00:00"
   },
   {
    "id": "828791575f90",
@@ -195,11 +144,11 @@
    "junior": true,
    "published": "2026-11-06",
    "seed": false,
-   "rv": 7,
+   "rv": 8,
    "match": null,
    "salary": null,
    "first_seen": "2026-11-23T14:44:21+00:00",
-   "last_seen": "2026-12-07T16:52:57+00:00"
+   "last_seen": "2026-12-07T22:41:54+00:00"
   },
   {
    "id": "f6657b237620",
@@ -214,7 +163,7 @@
    "junior": true,
    "published": "2026-11-09",
    "seed": false,
-   "rv": 7,
+   "rv": 8,
    "match": {
     "score": 71,
     "have": [
@@ -231,7 +180,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-21T19:47:08+00:00",
-   "last_seen": "2026-12-07T16:54:17+00:00"
+   "last_seen": "2026-12-07T22:43:22+00:00"
   },
   {
    "id": "0ffed69ed881",
@@ -276,7 +225,7 @@
    "junior": false,
    "published": "2026-11-20",
    "seed": false,
-   "rv": 7,
+   "rv": 8,
    "match": {
     "score": 50,
     "have": [
@@ -294,42 +243,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-20T13:03:59+00:00",
-   "last_seen": "2026-12-07T16:52:34+00:00"
-  },
-  {
-   "id": "48d982185dc9",
-   "company": "BPCE",
-   "title": "Business Analyst Technique - DSI LEASE - F/H",
-   "url": "https://recrutement.bpce.fr/job/business-analyst-technique-dsi-lease-f-h",
-   "via": null,
-   "zone": "Île-de-France",
-   "country": "France",
-   "contract": "CDI",
-   "experience": "2 ans min. · junior",
-   "junior": true,
-   "published": "2026-11-18",
-   "seed": false,
-   "rv": 7,
-   "match": {
-    "score": 70,
-    "have": [
-     "python",
-     "sql",
-     "power bi",
-     "conformité",
-     "recette",
-     "spécifications",
-     "business analyst"
-    ],
-    "missing": [
-     "agile",
-     "jira",
-     "oracle"
-    ]
-   },
-   "salary": null,
-   "first_seen": "2026-11-19T19:02:50+00:00",
-   "last_seen": "2026-12-07T16:47:24+00:00"
+   "last_seen": "2026-12-07T22:41:29+00:00"
   },
   {
    "id": "4ba618558c99",
@@ -443,42 +357,6 @@
    "salary": null,
    "first_seen": "2026-11-14T14:43:41+00:00",
    "last_seen": "2026-11-23T01:00:41+00:00"
-  },
-  {
-   "id": "61d98dcfaf61",
-   "company": "BPCE",
-   "title": "Chargé(e) Coordination Commerciale – Data Analyst (F/H)",
-   "url": "https://recrutement.bpce.fr/job/chargee-coordination-commerciale-data-analyst-f-h",
-   "via": null,
-   "zone": "Île-de-France",
-   "country": "France",
-   "contract": "CDI",
-   "experience": "junior / débutant",
-   "junior": true,
-   "published": "2026-11-08",
-   "seed": false,
-   "rv": 7,
-   "match": {
-    "score": 73,
-    "have": [
-     "python",
-     "sql",
-     "power bi",
-     "excel",
-     "intelligence artificielle",
-     "reporting",
-     "tableaux de bord",
-     "pilotage"
-    ],
-    "missing": [
-     "vba",
-     "statistiques",
-     "dataiku"
-    ]
-   },
-   "salary": null,
-   "first_seen": "2026-11-09T21:36:35+00:00",
-   "last_seen": "2026-12-07T16:47:24+00:00"
   },
   {
    "id": "78f165b6b23d",
@@ -843,23 +721,6 @@
    "last_seen": "2026-10-29T22:01:29+00:00"
   },
   {
-   "id": "77d6a6774f0a",
-   "company": "BPCE",
-   "title": "Data Scientist junior – Exploration de cas d’usage Data & IA (F/H) - CDD 6 mois",
-   "url": "https://recrutement.bpce.fr/job/data-scientist-junior-exploration-de-cas-dusage-data-ia-f-h-cdd-6-mois",
-   "zone": "Île-de-France",
-   "country": "France",
-   "contract": "CDD",
-   "experience": "junior / débutant",
-   "junior": true,
-   "published": "2026-10-28",
-   "seed": false,
-   "rv": 7,
-   "match": null,
-   "first_seen": "2026-10-28T10:34:45+00:00",
-   "last_seen": "2026-12-07T16:47:24+00:00"
-  },
-  {
    "id": "76bc150e9b01",
    "company": "BPCE",
    "title": "Data Scientist junior – Data & IA (F/H) – CDD 6 mois",
@@ -1188,96 +1049,6 @@
     ],
     "missing": [
      "modélisation"
-    ]
-   }
-  },
-  {
-   "id": "c18e4d27eaf9",
-   "company": "BPCE",
-   "title": "Ingénieur Système Data - F/H",
-   "url": "https://recrutement.bpce.fr/job/ingenieur-systeme-data-f-h",
-   "zone": "Île-de-France",
-   "contract": "CDI",
-   "experience": "junior / débutant",
-   "junior": true,
-   "published": "2026-10-08",
-   "seed": false,
-   "first_seen": "2026-10-20T13:58:07+00:00",
-   "last_seen": "2026-12-07T16:47:33+00:00",
-   "date_tries": 1,
-   "country": "France",
-   "rv": 7,
-   "match": {
-    "score": 40,
-    "have": [
-     "python",
-     "etl"
-    ],
-    "missing": [
-     "spark",
-     "data lake",
-     "data warehouse"
-    ]
-   }
-  },
-  {
-   "id": "a76e1272afc5",
-   "company": "BPCE",
-   "title": "Data Scientist Junior - CDD H/F",
-   "url": "https://recrutement.bpce.fr/job/data-scientist-junior-cdd-h-f",
-   "zone": "Île-de-France",
-   "contract": "CDD",
-   "experience": "1 an min. · junior",
-   "junior": true,
-   "published": "2026-10-14",
-   "seed": false,
-   "first_seen": "2026-10-20T13:57:31+00:00",
-   "last_seen": "2026-12-07T16:47:33+00:00",
-   "date_tries": 1,
-   "country": "France",
-   "rv": 7,
-   "match": {
-    "score": 78,
-    "have": [
-     "python",
-     "sql",
-     "power bi",
-     "machine learning",
-     "gouvernance",
-     "reporting",
-     "dashboard"
-    ],
-    "missing": [
-     "git",
-     "modélisation"
-    ]
-   }
-  },
-  {
-   "id": "93f48f9a0777",
-   "company": "BPCE",
-   "title": "BUSINESS ANALYST - F/H",
-   "url": "https://recrutement.bpce.fr/job/business-analyst-f-h-4",
-   "zone": "Île-de-France",
-   "contract": "CDI",
-   "experience": "1 an min. · junior",
-   "junior": true,
-   "published": "2026-10-18",
-   "seed": false,
-   "first_seen": "2026-10-20T13:56:45+00:00",
-   "last_seen": "2026-12-07T16:47:24+00:00",
-   "date_tries": 1,
-   "country": "France",
-   "rv": 7,
-   "match": {
-    "score": 75,
-    "have": [
-     "conformité",
-     "spécifications",
-     "business analyst"
-    ],
-    "missing": [
-     "cahier des charges"
     ]
    }
   },
