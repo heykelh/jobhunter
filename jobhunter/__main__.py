@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import re
 import time
 import logging
 import sys
@@ -30,17 +31,23 @@ log = logging.getLogger("jobwatch")
 
 # À augmenter quand les règles de tri changent : les offres déjà affichées sont alors
 # revérifiées (fiche rouverte) et retirées si elles ne passent plus.
-RULES_VERSION = 7   # v7 : contrat lu dans l'intitulé, communes d'Île-de-France ajoutées, fiches Workday non lues (21/11/2026)
+RULES_VERSION = 8   # v8 : lieu Workday lu dans l'adresse de l'offre (07/12/2026) ; v7 : contrat lu dans l'intitulé, communes d'Île-de-France ajoutées, fiches Workday non lues (21/11/2026)
 LISTS = ["main", "boards", "ats", "nz", "us"]   # sites carrière · sites d'emploi · Workday / SmartRecruiters · Nouvelle-Zélande
 CONFIGS = {"main": "config.yaml", "boards": "config_boards.yaml", "ats": "config_ats.yaml", "nz": "config_nz.yaml", "us": "config_us.yaml"}
 LATER = "__later__"  # pas de verdict possible ce passage (budget IA épuisé ou IA en panne) : on réessaiera
 
 
-def judge(crit: Criteria, ai: ExperienceAI, comp: dict, title: str, context: str, d) -> tuple[bool, str, object]:
+def workday_place(url: str) -> str:
+    """Adresse Workday …/job/LA-COURNEUVE/Analyste… : le lieu est le segment après /job/."""
+    m = re.search(r"myworkdayjobs\.com/.*?/job/([^/]+)/", url or "")
+    return m.group(1).replace("-", " ") if m else ""
+
+
+def judge(crit: Criteria, ai: ExperienceAI, comp: dict, title: str, context: str, d, url: str = "") -> tuple[bool, str, object]:
     """Verdict complet d'une offre : règles (filters.py) puis, si elles laissent passer, contrôle IA."""
     # Le texte autour du lien n'est fiable que s'il est court (sinon c'est toute la liste d'offres de la page)
     ctx = context if len(context or "") <= 400 else ""
-    structured = " ".join(filter(None, [ctx, d.structured if d else ""]))
+    structured = " ".join(filter(None, [ctx, d.structured if d else "", workday_place(url)]))
     text = d.text if d else ("" if ctx else context or "")
     v = crit.evaluate(title, structured, text, comp.get("default_location"))
     if not v.ok:
@@ -124,6 +131,12 @@ def run(argv=None) -> int:
     # Tour de rôle : on commence là où le passage précédent s'est arrêté (si coupé faute de temps)
     start = store.state.get("next_company", 0) % max(1, len(companies)) if not args.only else 0
     companies = companies[start:] + companies[:start]
+    # Workday refuse vite le robot (429) : ses sources passent en tête, la moins récemment lue d'abord,
+    #  pour qu'à chaque passage ce soient d'autres entreprises qui soient lues avant la pause.
+    wd = sorted((c for c in companies if c.get("source") == "workday"),
+                key=lambda c: (store.health.get(c["name"], {}).get("last_ok") or ""))
+    if wd and not args.only:
+        companies = wd + [c for c in companies if c.get("source") != "workday"]
     deadline = time.monotonic() + 60 * float(cfg.get("time_budget_minutes", 38))
     ai = ExperienceAI(enabled=cfg.get("experience_ai", True) and not args.diagnose,
                       budget=int(cfg.get("experience_ai_per_run", 40)))
@@ -172,9 +185,12 @@ def run(argv=None) -> int:
     # (la v3 ne lit plus le texte de toute une page de liste, qui faisait passer des CDI pour des stages)
     if not args.diagnose and store.state.get("rules_version", 1) < RULES_VERSION:
         before = len(store.rejected)
-        store.rejected = {k: r for k, r in store.rejected.items()
-                          if not r.get("reason", "").startswith(("contrat", "expérience non précisée (ni sur la fiche", "lieu inconnu"))
-                          and "myworkdayjobs.com" not in (r.get("url") or "")}
+        if store.state.get("rules_version", 1) < 7:
+            store.rejected = {k: r for k, r in store.rejected.items()
+                              if not r.get("reason", "").startswith(("contrat", "expérience non précisée (ni sur la fiche", "lieu inconnu"))
+                              and "myworkdayjobs.com" not in (r.get("url") or "")}
+        else:   # v8 : seules les offres au lieu inconnu sont réexaminées
+            store.rejected = {k: r for k, r in store.rejected.items() if not r.get("reason", "").startswith("lieu inconnu")}
         store.state["rules_version"] = RULES_VERSION
         log.info("Règles v%d : %d offre(s) écartée(s) seront réexaminées", RULES_VERSION, before - len(store.rejected))
     # Offres d'une zone retirée de config.yaml (ex. Londres) : on les retire du site
@@ -268,7 +284,7 @@ def run(argv=None) -> int:
                 render_detail = comp.get("render_detail", comp.get("render", False))
                 for l in matching:
                     l.title = html.unescape(l.title)
-                    jid = job_id(name, l.url)
+                    jid = job_id(comp.get("id_as", name), l.url)   # id_as : même offre lue par 2 sources du même site = 1 seule offre
                     if store.has(jid):
                         store.touch(jid)
                         job = store.jobs[jid]
@@ -284,7 +300,7 @@ def run(argv=None) -> int:
                             rechecks -= 1
                             try:
                                 dd = detail_once()
-                                ok, reason, v = judge(crit, ai, comp, l.title, l.context, dd)
+                                ok, reason, v = judge(crit, ai, comp, l.title, l.context, dd, l.url)
                             except Exception as e:
                                 log.warning("  revérification impossible (%s) : %s", type(e).__name__, l.title)
                                 ok, reason, v = True, "", None
@@ -342,7 +358,7 @@ def run(argv=None) -> int:
                             log.warning("  fiche illisible (%s) : %s", type(e).__name__, l.url)
                     title = l.title
                     text = d.text if d else ""
-                    ok, reason, v = judge(crit, ai, comp, title, l.context, d)
+                    ok, reason, v = judge(crit, ai, comp, title, l.context, d, l.url)
                     if not ok and reason == LATER:
                         continue          # relue au prochain passage, quand l'IA aura du budget
                     if not ok:

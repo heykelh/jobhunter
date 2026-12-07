@@ -167,23 +167,20 @@ companies:
       - https://recrutement.airfrance.com/handlers/offerRss.ashx?LCID=1036&Rss_Contract=3443
 
   - name: SNCF
-    source: html                # offres lues dans le JSON de la page (groupe SNCF : Voyageurs, Réseau, Hexafret, Connect & Tech…)
-    urls:
-      - https://emploi.sncf.com/nos-offres?page={page}
-      # Recherche par mot-clé (04/12/2026) : les ~600 offres SNCF sont surtout des postes terrain, les postes data
-      #  n'apparaissaient pas dans les plus récentes. Le nom exact du champ « Mot clé » n'est pas connu : chaque
-      #  variante est essayée ; celles que le site ignore renvoient les offres récentes (doublons sans effet).
-      - https://emploi.sncf.com/nos-offres?k={q}
-      - https://emploi.sncf.com/nos-offres?kw={q}
-      - https://emploi.sncf.com/nos-offres?keywords={q}
-      - https://emploi.sncf.com/nos-offres?keys={q}
-      - https://emploi.sncf.com/nos-offres?search={q}
-      - https://emploi.sncf.com/nos-offres?q={q}
-      - https://emploi.sncf.com/nos-offres?search_api_fulltext={q}
-    search_terms: [data, analyste, analyst, pricing]
-    pages: [0, 1, 2, 3]
+    source: html                # le JSON de la page contient ~215 offres récentes (le même quelle que soit la page :
+    urls:                       #  ?page= et les paramètres de recherche sont ignorés, essai du 04/12/2026)
+      - https://emploi.sncf.com/nos-offres
     link_pattern: /nos-offres/\d{5,}$       # les vraies offres ont un n° à 6 chiffres (les petits = catégories)
     url_template: https://emploi.sncf.com/nos-offres/{id}
+
+  - name: SNCF (nouvelles offres)
+    source: sequence            # chaque nouvelle fiche SNCF est lue par son numéro (899940, 899941…) :
+    url_template: https://emploi.sncf.com/nos-offres/{n}   # aucune offre data publiée ne passe à côté
+    start: 899900               # front des nouvelles offres le 04/12/2026 ; mis à jour automatiquement
+    max_probe: 120
+    max_miss: 40
+    id_as: SNCF                 # mêmes fiches que la source « SNCF » : une offre vue par les deux n'apparaît qu'une fois
+    companies: [SNCF Voyageurs, SNCF Réseau, SNCF Gares & Connexions, Hexafret, SNCF Connect, SNCF Optimservices, OUIGO, SNCF]
 
   - name: RATP Dev
     source: html                # site carrière careers.ratpdev.com

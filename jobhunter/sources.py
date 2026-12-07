@@ -603,10 +603,23 @@ class Postponed(Exception):
     """Source pas lue ce passage (le site a demandé une pause) : ce n'est pas une panne."""
 
 
-# Workday limite les requêtes par adresse IP, toutes entreprises confondues : après un refus (429),
-# on laisse Workday tranquille pendant WORKDAY_PAUSE secondes pour toutes les entreprises suivantes.
+# Workday limite les requêtes par adresse IP, sur chaque serveur (wd1, wd3, wd5, wd103…) : après un refus (429),
+# on laisse CE serveur tranquille pendant WORKDAY_PAUSE secondes ; les entreprises des autres serveurs sont lues.
 WORKDAY_PAUSE = 30 * 60
-_workday_blocked_until = {"t": 0.0}
+_workday_blocked_until: dict[str, float] = {}
+
+
+def _wd_server(url: str) -> str:
+    m = re.search(r"\.(wd\d+)\.myworkday", url or "")
+    return m.group(1) if m else re.sub(r"https?://([^/]+).*", r"\1", url or "")
+
+
+def _wd_paused(url: str) -> bool:
+    return time.time() < _workday_blocked_until.get(_wd_server(url), 0.0)
+
+
+def _wd_pause(url: str) -> None:
+    _workday_blocked_until[_wd_server(url)] = time.time() + WORKDAY_PAUSE
 
 WD_COUNTRIES = {"france", "switzerland", "suisse", "schweiz", "svizzera", "luxembourg", "luxemburg"}
 
@@ -635,8 +648,8 @@ def collect_workday(comp: dict, fetcher: Fetcher, keywords: list[str], keyword_h
     """Sites Workday : API publique POST …/wday/cxs/<tenant>/<site>/jobs.
     Workday limite fort le nombre de requêtes (erreur 429) : peu de requêtes, espacées, filtrées par pays."""
     api, public = comp["api"].rstrip("/"), comp["public_url"].rstrip("/")
-    if time.time() < _workday_blocked_until["t"]:
-        raise Postponed("Workday a demandé une pause (trop de requêtes) : lue au prochain passage")
+    if _wd_paused(api):
+        raise Postponed(f"Workday ({_wd_server(api)}) a demandé une pause (trop de requêtes) : lue au prochain passage")
     out, errors = {}, []
     headers = {"Accept": "application/json", "Content-Type": "application/json", "Origin": re.sub(r"(https://[^/]+).*", r"\1", public),
                "Referer": public, "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.8"}
@@ -669,7 +682,7 @@ def collect_workday(comp: dict, fetcher: Fetcher, keywords: list[str], keyword_h
             wait = r.headers.get("Retry-After", "")
             if attempt == 0:
                 time.sleep(min(45, int(wait)) if wait.isdigit() else 20)
-        _workday_blocked_until["t"] = time.time() + WORKDAY_PAUSE
+        _wd_pause(api)
         return r
 
     facets = dict(comp.get("facets", {}))
@@ -745,7 +758,7 @@ def fetch_workday_detail(comp: dict, fetcher: Fetcher, url: str) -> Detail:
     api_url = api[: -len("/jobs")] + path if api.endswith("/jobs") else api + path
     path = path.split("?", 1)[0]
     api_url = api[: -len("/jobs")] + path if api.endswith("/jobs") else api + path
-    if time.time() < _workday_blocked_until["t"]:
+    if _wd_paused(api_url):
         raise RuntimeError("Workday en pause (429)")
     for attempt in range(2):
         fetcher._polite(api_url)
@@ -755,7 +768,7 @@ def fetch_workday_detail(comp: dict, fetcher: Fetcher, url: str) -> Detail:
             break
         time.sleep(20)
     if r.status_code == 429:
-        _workday_blocked_until["t"] = time.time() + WORKDAY_PAUSE
+        _wd_pause(api_url)
         raise RuntimeError("Workday limite les requêtes (429)")   # fiche non lue : l'offre sera relue plus tard
     if r.status_code >= 400:
         return fetch_detail(fetcher, url)                   # repli : la page publique

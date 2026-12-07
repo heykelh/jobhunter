@@ -50,6 +50,9 @@ ZONES: dict[str, re.Pattern] = {
         r"|chatillon|vanves|pantin|bobigny|clamart|meudon|saclay|palaiseau|charenton|nogent|vincennes"
         r"|neuilly|suresnes|gennevilliers|colombes|antony|torcy|lagny|chessy|serris|bussy|meaux|melun"
         r"|saint[\s\-]cloud|sevres|boissy|fontenay|bagnolet|aubervilliers|tremblay|beauchamp|trappes"
+        r"|(?<![a-z])(?:la courneuve|drancy|aulnay|villeneuve[\s\-]la[\s\-]garenne|stains|epinay[\s\-]sur[\s\-]seine|bondy|rosny"
+        r"|champs[\s\-]sur[\s\-]marne|chelles|pontault|lieusaint|elancourt|les mureaux|mantes|saint[\s\-]germain[\s\-]en[\s\-]laye)(?![a-z])"
+        r"|(?<![a-z])le de france(?![a-z])|(?<![a-z])vlizy"   # adresses Workday : lettres accentuées supprimées (Île, Vélizy)
     ),
     "Nouvelle-Zélande": re.compile(
         r"nouvelle[\s\-]zelande|new zealand|aotearoa|(?<![a-z])nz(?![a-z])|auckland|wellington(?![a-z\s]*(?:management|ma\b|massachusetts|boston))"

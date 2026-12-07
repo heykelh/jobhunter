@@ -114,6 +114,7 @@ companies:
 
   # ─── Luxembourg ──────────────────────────────────────────────────
   - name: Moovijob (Luxembourg)
+    enabled: false              # plus aucune offre lue depuis 68 passages (site changé) : retirée le 07/12/2026
     source: html                # n°1 au Luxembourg : banques, Big Four, IT…
     aggregator: true
     render: true

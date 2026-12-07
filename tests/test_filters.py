@@ -479,7 +479,7 @@ def test_workday_429_pauses_all_workday_sources(monkeypatch):
     import pytest
     import jobhunter.sources as src
     monkeypatch.setattr(src.time, "sleep", lambda s: None)
-    src._workday_blocked_until["t"] = 0
+    src._workday_blocked_until.clear()
     calls = []
     def post(url, json=None, headers=None, timeout=0):
         calls.append(url)
@@ -493,7 +493,12 @@ def test_workday_429_pauses_all_workday_sources(monkeypatch):
     with pytest.raises(src.Postponed):                     # l'entreprise suivante n'interroge même pas Workday
         src.collect({**comp, "name": "Y"}, f, ["data"], None)
     assert len(calls) == n == 2
-    src._workday_blocked_until["t"] = 0
+    other = {**comp, "name": "Z", "api": "https://z.wd5.myworkdayjobs.com/wday/cxs/z/S/jobs",
+             "public_url": "https://z.wd5.myworkdayjobs.com/S"}
+    with pytest.raises(src.Postponed):                     # un autre serveur Workday (wd5) est quand même interrogé
+        src.collect(other, f, ["data"], None)
+    assert len(calls) == n + 2
+    src._workday_blocked_until.clear()
     from jobhunter.filters import detect_contracts
     assert detect_contracts("Type de contrat : Unlimited employment") == {"CDI"}
     assert detect_contracts("Contrat fixe, 80-100%") == {"CDI"}
@@ -626,3 +631,13 @@ def test_diag_dump_never_keeps_keys():
     out = _clean_dump('<script>L.mapbox.accessToken="pk.eyJ1IjoieCIsImEiOiJ5In0.abcdefghijklmnop12";</script>'
                       '<a href="/job/1">Data</a> <i data-k="AIzaSyD-1234567890abcdefghijklmnopqrstu"></i> "apiKey":"abcdef1234567890xyz"')
     assert "pk.eyJ" not in out and "AIza" not in out and "abcdef1234567890xyz" not in out and 'href="/job/1"' in out
+
+
+def test_workday_place_from_url():
+    from jobhunter.__main__ import workday_place
+    from jobhunter.filters import detect_zone
+    u = "https://bdf.wd103.myworkdayjobs.com/recrutement-banque-de-france/job/LA-COURNEUVE/Analyste_R1"
+    assert detect_zone(workday_place(u)) == "Île-de-France"
+    assert detect_zone(workday_place("https://h.wd1.myworkdayjobs.com/h/job/Vlizy-Villacoublay-le-de-France-France/X_R0")) == "Île-de-France"
+    assert detect_zone(workday_place("https://n.wd1.myworkdayjobs.com/n/job/Manila-Philippines/A_1")) is None
+    assert detect_zone("maintains quality") is None
