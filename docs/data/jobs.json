@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-07T15:24:19+00:00",
+ "updated": "2026-12-07T16:56:26+00:00",
  "jobs": [
+  {
+   "id": "8eb505bf08c1",
+   "company": "BPCE",
+   "title": "Business Analyst (F/H) - BANCARISATION ET TENUE DE COMPTE MYSYS (F/H)",
+   "url": "https://recrutement.bpce.fr/job/business-analyst-f-h-bancarisation-et-tenue-de-compte-mysys-f-h",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "junior / débutant",
+   "junior": true,
+   "published": "2026-10-22",
+   "seed": false,
+   "rv": 7,
+   "match": {
+    "score": 100,
+    "have": [
+     "reporting",
+     "pilotage",
+     "recette",
+     "spécifications",
+     "business analyst"
+    ],
+    "missing": []
+   },
+   "salary": null,
+   "first_seen": "2026-12-07T16:47:33+00:00",
+   "last_seen": "2026-12-07T16:47:33+00:00"
+  },
   {
    "id": "5a0ca3fae4a8",
    "company": "BPCE",
@@ -31,7 +60,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T12:12:36+00:00",
-   "last_seen": "2026-12-07T15:16:11+00:00"
+   "last_seen": "2026-12-07T16:47:24+00:00"
   },
   {
    "id": "dd24184b2ff6",
@@ -50,7 +79,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-26T23:05:58+00:00",
-   "last_seen": "2026-12-07T15:16:11+00:00"
+   "last_seen": "2026-12-07T16:47:24+00:00"
   },
   {
    "id": "90de972876a6",
@@ -116,7 +145,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-25T23:25:31+00:00",
-   "last_seen": "2026-12-07T15:16:11+00:00"
+   "last_seen": "2026-12-07T16:47:24+00:00"
   },
   {
    "id": "828791575f90",
@@ -170,7 +199,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-23T14:44:21+00:00",
-   "last_seen": "2026-12-07T15:20:38+00:00"
+   "last_seen": "2026-12-07T16:52:57+00:00"
   },
   {
    "id": "f6657b237620",
@@ -202,7 +231,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-21T19:47:08+00:00",
-   "last_seen": "2026-12-07T15:22:00+00:00"
+   "last_seen": "2026-12-07T16:54:17+00:00"
   },
   {
    "id": "0ffed69ed881",
@@ -265,7 +294,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-20T13:03:59+00:00",
-   "last_seen": "2026-12-07T15:20:15+00:00"
+   "last_seen": "2026-12-07T16:52:34+00:00"
   },
   {
    "id": "48d982185dc9",
@@ -300,7 +329,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-19T19:02:50+00:00",
-   "last_seen": "2026-12-07T15:16:11+00:00"
+   "last_seen": "2026-12-07T16:47:24+00:00"
   },
   {
    "id": "4ba618558c99",
@@ -449,7 +478,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-09T21:36:35+00:00",
-   "last_seen": "2026-12-07T15:16:11+00:00"
+   "last_seen": "2026-12-07T16:47:24+00:00"
   },
   {
    "id": "78f165b6b23d",
@@ -828,7 +857,7 @@
    "rv": 7,
    "match": null,
    "first_seen": "2026-10-28T10:34:45+00:00",
-   "last_seen": "2026-12-07T15:16:11+00:00"
+   "last_seen": "2026-12-07T16:47:24+00:00"
   },
   {
    "id": "76bc150e9b01",
@@ -1174,7 +1203,7 @@
    "published": "2026-10-08",
    "seed": false,
    "first_seen": "2026-10-20T13:58:07+00:00",
-   "last_seen": "2026-12-07T15:16:11+00:00",
+   "last_seen": "2026-12-07T16:47:33+00:00",
    "date_tries": 1,
    "country": "France",
    "rv": 7,
@@ -1203,7 +1232,7 @@
    "published": "2026-10-14",
    "seed": false,
    "first_seen": "2026-10-20T13:57:31+00:00",
-   "last_seen": "2026-12-07T15:16:11+00:00",
+   "last_seen": "2026-12-07T16:47:33+00:00",
    "date_tries": 1,
    "country": "France",
    "rv": 7,
@@ -1236,7 +1265,7 @@
    "published": "2026-10-18",
    "seed": false,
    "first_seen": "2026-10-20T13:56:45+00:00",
-   "last_seen": "2026-12-07T15:16:11+00:00",
+   "last_seen": "2026-12-07T16:47:24+00:00",
    "date_tries": 1,
    "country": "France",
    "rv": 7,
