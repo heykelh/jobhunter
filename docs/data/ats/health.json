@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T05:32:10+00:00",
+ "updated": "2026-12-08T13:59:44+00:00",
  "companies": {
   "Banque de France": {
-   "checked_at": "2026-12-08T05:30:15+00:00",
+   "checked_at": "2026-12-08T13:57:46+00:00",
    "error": "Workday (wd103) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 20,
@@ -13,7 +13,7 @@
    "failures": 0
   },
   "Sanofi": {
-   "checked_at": "2026-12-08T05:29:46+00:00",
+   "checked_at": "2026-12-08T13:57:13+00:00",
    "error": "Workday (wd3) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 0,
@@ -24,7 +24,7 @@
    "failures": 4
   },
   "Pernod Ricard": {
-   "checked_at": "2026-12-08T05:29:46+00:00",
+   "checked_at": "2026-12-08T13:57:13+00:00",
    "error": "Workday (wd3) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 0,
@@ -35,14 +35,14 @@
    "failures": 3
   },
   "Chanel": {
-   "checked_at": "2026-12-08T05:29:17+00:00",
+   "checked_at": "2026-12-08T13:56:43+00:00",
    "status": "désactivée",
    "failures": 0,
    "warnings": [],
    "error": "désactivée dans la configuration"
   },
   "Meetic": {
-   "checked_at": "2026-12-08T05:31:19+00:00",
+   "checked_at": "2026-12-08T13:58:51+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
@@ -50,10 +50,10 @@
    "kept_this_run": 0,
    "status": "ok",
    "failures": 0,
-   "last_ok": "2026-12-08T05:31:20+00:00"
+   "last_ok": "2026-12-08T13:58:53+00:00"
   },
   "Tradelab": {
-   "checked_at": "2026-12-08T05:31:20+00:00",
+   "checked_at": "2026-12-08T13:58:53+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
@@ -61,10 +61,10 @@
    "kept_this_run": 0,
    "status": "ok",
    "failures": 0,
-   "last_ok": "2026-12-08T05:31:22+00:00"
+   "last_ok": "2026-12-08T13:58:54+00:00"
   },
   "Transaction Connect": {
-   "checked_at": "2026-12-08T05:31:22+00:00",
+   "checked_at": "2026-12-08T13:58:54+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
@@ -72,131 +72,131 @@
    "kept_this_run": 0,
    "status": "ok",
    "failures": 0,
-   "last_ok": "2026-12-08T05:31:23+00:00"
+   "last_ok": "2026-12-08T13:58:56+00:00"
   },
   "Talan": {
-   "checked_at": "2026-12-08T05:31:23+00:00",
+   "checked_at": "2026-12-08T13:58:56+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 97,
-   "keyword_matches": 97,
+   "links_found": 98,
+   "keyword_matches": 98,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-08T05:31:31+00:00",
+   "last_ok": "2026-12-08T13:59:05+00:00",
    "failures": 0
   },
   "Wavestone": {
-   "checked_at": "2026-12-08T05:31:31+00:00",
+   "checked_at": "2026-12-08T13:59:05+00:00",
    "error": "",
    "warnings": [],
    "links_found": 111,
    "keyword_matches": 111,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-08T05:31:41+00:00",
+   "last_ok": "2026-12-08T13:59:12+00:00",
    "failures": 0
   },
   "Sia Partners": {
-   "checked_at": "2026-12-08T05:31:41+00:00",
+   "checked_at": "2026-12-08T13:59:12+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 37,
-   "keyword_matches": 37,
+   "links_found": 36,
+   "keyword_matches": 36,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-08T05:31:46+00:00",
+   "last_ok": "2026-12-08T13:59:18+00:00",
    "failures": 0
   },
   "Magellan Partners": {
-   "checked_at": "2026-12-08T05:31:46+00:00",
+   "checked_at": "2026-12-08T13:59:18+00:00",
    "error": "",
    "warnings": [],
    "links_found": 41,
    "keyword_matches": 41,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-08T05:31:50+00:00",
+   "last_ok": "2026-12-08T13:59:23+00:00",
    "failures": 0
   },
   "Meritis": {
-   "checked_at": "2026-12-08T05:31:50+00:00",
+   "checked_at": "2026-12-08T13:59:23+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 39,
-   "keyword_matches": 39,
+   "links_found": 40,
+   "keyword_matches": 40,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-08T05:31:53+00:00",
+   "last_ok": "2026-12-08T13:59:27+00:00",
    "failures": 0
   },
   "NEXTON": {
-   "checked_at": "2026-12-08T05:31:53+00:00",
+   "checked_at": "2026-12-08T13:59:27+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 50,
-   "keyword_matches": 50,
+   "links_found": 51,
+   "keyword_matches": 51,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-08T05:31:58+00:00",
+   "last_ok": "2026-12-08T13:59:32+00:00",
    "failures": 0
   },
   "Everience": {
-   "checked_at": "2026-12-08T05:31:58+00:00",
+   "checked_at": "2026-12-08T13:59:32+00:00",
    "error": "",
    "warnings": [],
    "links_found": 22,
    "keyword_matches": 22,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-08T05:32:02+00:00",
+   "last_ok": "2026-12-08T13:59:36+00:00",
    "failures": 0
   },
   "Bertelsmann": {
-   "checked_at": "2026-12-08T05:32:02+00:00",
+   "checked_at": "2026-12-08T13:59:36+00:00",
    "error": "",
    "warnings": [],
    "links_found": 2,
    "keyword_matches": 2,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-08T05:32:04+00:00",
+   "last_ok": "2026-12-08T13:59:38+00:00",
    "failures": 0
   },
   "Swiss Medical Network": {
-   "checked_at": "2026-12-08T05:32:04+00:00",
+   "checked_at": "2026-12-08T13:59:38+00:00",
    "error": "",
    "warnings": [],
    "links_found": 1,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-08T05:32:07+00:00",
+   "last_ok": "2026-12-08T13:59:41+00:00",
    "failures": 0
   },
   "Nexthink": {
-   "checked_at": "2026-12-08T05:32:07+00:00",
+   "checked_at": "2026-12-08T13:59:41+00:00",
    "error": "",
    "warnings": [],
    "links_found": 1,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-08T05:32:08+00:00",
+   "last_ok": "2026-12-08T13:59:42+00:00",
    "failures": 0
   },
   "Evooq": {
-   "checked_at": "2026-12-08T05:32:08+00:00",
+   "checked_at": "2026-12-08T13:59:42+00:00",
    "error": "",
    "warnings": [],
    "links_found": 1,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-08T05:32:10+00:00",
+   "last_ok": "2026-12-08T13:59:44+00:00",
    "failures": 0
   },
   "Renault Group": {
-   "checked_at": "2026-12-08T05:29:46+00:00",
+   "checked_at": "2026-12-08T13:57:14+00:00",
    "error": "Workday (wd3) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 0,
@@ -207,7 +207,7 @@
    "last_ok": "2026-11-22T13:02:57+00:00"
   },
   "FDJ United": {
-   "checked_at": "2026-12-08T05:29:46+00:00",
+   "checked_at": "2026-12-08T13:57:14+00:00",
    "error": "Workday a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 0,
@@ -218,7 +218,7 @@
    "last_ok": "2026-11-22T13:05:34+00:00"
   },
   "AG2R La Mondiale": {
-   "checked_at": "2026-12-08T05:30:15+00:00",
+   "checked_at": "2026-12-08T13:57:45+00:00",
    "error": "Workday (wd3) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 52,
@@ -229,7 +229,7 @@
    "failures": 0
   },
   "Deloitte France": {
-   "checked_at": "2026-12-08T05:30:15+00:00",
+   "checked_at": "2026-12-08T13:57:46+00:00",
    "error": "Workday (wd103) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 132,
@@ -240,7 +240,7 @@
    "failures": 0
   },
   "PwC (jeunes diplômés)": {
-   "checked_at": "2026-12-08T05:30:15+00:00",
+   "checked_at": "2026-12-08T13:57:46+00:00",
    "error": "Workday (wd3) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 128,
@@ -251,7 +251,7 @@
    "last_ok": "2026-11-23T19:35:27+00:00"
   },
   "Pierre Fabre": {
-   "checked_at": "2026-12-08T05:30:15+00:00",
+   "checked_at": "2026-12-08T13:57:46+00:00",
    "error": "Workday (wd3) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 88,
@@ -262,7 +262,7 @@
    "last_ok": "2026-11-23T19:36:09+00:00"
   },
   "Rothschild & Co": {
-   "checked_at": "2026-12-08T05:30:15+00:00",
+   "checked_at": "2026-12-08T13:57:43+00:00",
    "error": "Workday (wd3) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 0,
@@ -273,7 +273,7 @@
    "failures": 2
   },
   "Ipsen": {
-   "checked_at": "2026-12-08T05:30:15+00:00",
+   "checked_at": "2026-12-08T13:57:44+00:00",
    "error": "Workday (wd103) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 0,
@@ -284,14 +284,14 @@
    "last_ok": "2026-11-22T22:40:14+00:00"
   },
   "Ardian": {
-   "checked_at": "2026-12-08T05:29:17+00:00",
+   "checked_at": "2026-12-08T13:56:43+00:00",
    "status": "désactivée",
    "failures": 0,
    "warnings": [],
    "error": "désactivée dans la configuration"
   },
   "onepoint": {
-   "checked_at": "2026-12-08T05:30:15+00:00",
+   "checked_at": "2026-12-08T13:57:44+00:00",
    "error": "Workday (wd3) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 0,
@@ -302,7 +302,7 @@
    "last_ok": "2026-11-22T22:41:29+00:00"
   },
   "Paris Saint-Germain": {
-   "checked_at": "2026-12-08T05:29:17+00:00",
+   "checked_at": "2026-12-08T13:56:43+00:00",
    "error": "Workday a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 0,
@@ -311,7 +311,7 @@
    "failures": 6
   },
   "Open": {
-   "checked_at": "2026-12-08T05:30:15+00:00",
+   "checked_at": "2026-12-08T13:57:45+00:00",
    "error": "Workday (wd103) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 0,
@@ -322,7 +322,7 @@
    "last_ok": "2026-11-23T15:35:47+00:00"
   },
   "Avanade": {
-   "checked_at": "2026-12-08T05:30:15+00:00",
+   "checked_at": "2026-12-08T13:57:45+00:00",
    "error": "Workday (wd103) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 0,
@@ -333,7 +333,7 @@
    "last_ok": "2026-11-23T15:39:29+00:00"
   },
   "Deutsche Bank": {
-   "checked_at": "2026-12-08T05:30:15+00:00",
+   "checked_at": "2026-12-08T13:57:44+00:00",
    "error": "Workday (wd3) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 0,
@@ -344,7 +344,7 @@
    "failures": 2
   },
   "Visa": {
-   "checked_at": "2026-12-08T05:30:15+00:00",
+   "checked_at": "2026-12-08T13:57:47+00:00",
    "error": "Workday a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 6,
@@ -355,7 +355,7 @@
    "last_ok": "2026-12-07T22:25:32+00:00"
   },
   "Barclays": {
-   "checked_at": "2026-12-08T05:30:15+00:00",
+   "checked_at": "2026-12-08T13:57:45+00:00",
    "error": "Workday (wd3) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 0,
@@ -366,7 +366,7 @@
    "last_ok": "2026-11-23T15:52:16+00:00"
   },
   "Lombard Odier": {
-   "checked_at": "2026-12-08T05:29:46+00:00",
+   "checked_at": "2026-12-08T13:57:13+00:00",
    "error": "Workday (wd3) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 0,
@@ -375,7 +375,7 @@
    "failures": 5
   },
   "Apex Group": {
-   "checked_at": "2026-12-08T05:30:15+00:00",
+   "checked_at": "2026-12-08T13:57:44+00:00",
    "error": "Workday (wd3) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 0,
@@ -386,7 +386,7 @@
    "last_ok": "2026-11-22T22:49:37+00:00"
   },
   "Northern Trust": {
-   "checked_at": "2026-12-08T05:30:43+00:00",
+   "checked_at": "2026-12-08T13:58:15+00:00",
    "error": "Workday a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 20,
@@ -397,7 +397,7 @@
    "last_ok": "2026-12-07T22:26:36+00:00"
   },
   "Fidelity International": {
-   "checked_at": "2026-12-08T05:30:15+00:00",
+   "checked_at": "2026-12-08T13:57:43+00:00",
    "error": "Workday (wd3) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 0,
@@ -408,7 +408,7 @@
    "last_ok": "2026-11-22T13:36:00+00:00"
   },
   "Saxo Bank": {
-   "checked_at": "2026-12-08T05:29:46+00:00",
+   "checked_at": "2026-12-08T13:57:13+00:00",
    "error": "Workday (wd3) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 0,
@@ -417,7 +417,7 @@
    "failures": 5
   },
   "Publicis Groupe": {
-   "checked_at": "2026-12-08T05:31:11+00:00",
+   "checked_at": "2026-12-08T13:58:43+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
@@ -425,21 +425,21 @@
    "kept_this_run": 0,
    "status": "ok",
    "failures": 0,
-   "last_ok": "2026-12-08T05:31:11+00:00"
+   "last_ok": "2026-12-08T13:58:44+00:00"
   },
   "Iliad - Free": {
-   "checked_at": "2026-12-08T05:31:11+00:00",
+   "checked_at": "2026-12-08T13:58:44+00:00",
    "error": "",
    "warnings": [],
    "links_found": 11,
    "keyword_matches": 11,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-08T05:31:16+00:00",
+   "last_ok": "2026-12-08T13:58:48+00:00",
    "failures": 0
   },
   "Les Mousquetaires": {
-   "checked_at": "2026-12-08T05:31:16+00:00",
+   "checked_at": "2026-12-08T13:58:48+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
@@ -447,17 +447,17 @@
    "kept_this_run": 0,
    "status": "ok",
    "failures": 0,
-   "last_ok": "2026-12-08T05:31:17+00:00"
+   "last_ok": "2026-12-08T13:58:50+00:00"
   },
   "Free2move": {
-   "checked_at": "2026-12-08T05:31:17+00:00",
+   "checked_at": "2026-12-08T13:58:50+00:00",
    "error": "",
    "warnings": [],
    "links_found": 1,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-08T05:31:19+00:00",
+   "last_ok": "2026-12-08T13:58:51+00:00",
    "failures": 0
   }
  }

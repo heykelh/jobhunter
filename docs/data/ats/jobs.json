@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:32:10+00:00",
+ "updated": "2026-12-08T13:59:44+00:00",
  "jobs": [
   {
    "id": "d70d1fadbe71",
@@ -18,7 +18,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-04T17:29:28+00:00",
-   "last_seen": "2026-12-08T05:31:38+00:00"
+   "last_seen": "2026-12-08T13:59:12+00:00"
   },
   {
    "id": "17280c76234c",
@@ -48,7 +48,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-04T17:29:16+00:00",
-   "last_seen": "2026-12-08T05:31:38+00:00"
+   "last_seen": "2026-12-08T13:59:12+00:00"
   },
   {
    "id": "083f959db0d5",
@@ -76,7 +76,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-04T17:29:14+00:00",
-   "last_seen": "2026-12-08T05:31:38+00:00"
+   "last_seen": "2026-12-08T13:59:12+00:00"
   },
   {
    "id": "c1ef156aa69a",
@@ -107,7 +107,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-04T17:29:13+00:00",
-   "last_seen": "2026-12-08T05:31:38+00:00"
+   "last_seen": "2026-12-08T13:59:12+00:00"
   },
   {
    "id": "1fde48108130",
@@ -134,7 +134,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-04T17:29:11+00:00",
-   "last_seen": "2026-12-08T05:31:38+00:00"
+   "last_seen": "2026-12-08T13:59:12+00:00"
   },
   {
    "id": "8032490700de",
@@ -162,7 +162,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-04T17:29:10+00:00",
-   "last_seen": "2026-12-08T05:31:38+00:00"
+   "last_seen": "2026-12-08T13:59:12+00:00"
   },
   {
    "id": "f32e75edca5c",
@@ -189,7 +189,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T08:15:17+00:00",
-   "last_seen": "2026-12-08T05:31:38+00:00"
+   "last_seen": "2026-12-08T13:59:12+00:00"
   },
   {
    "id": "337ecbe4828d",
@@ -1330,11 +1330,11 @@
    },
    "salary": null,
    "first_seen": "2026-11-22T00:47:13+00:00",
-   "last_seen": "2026-12-08T05:31:19+00:00",
+   "last_seen": "2026-12-08T13:58:51+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 2036 jours (depuis le 11/05/2021)"
+     "en ligne depuis 2037 jours (depuis le 11/05/2021)"
     ],
     "reposts": 0,
     "since": "2021-05-11"
@@ -1465,11 +1465,11 @@
    },
    "salary": null,
    "first_seen": "2026-11-21T22:59:54+00:00",
-   "last_seen": "2026-12-08T05:31:38+00:00",
+   "last_seen": "2026-12-08T13:59:12+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 363 jours (depuis le 09/12/2025)"
+     "en ligne depuis 364 jours (depuis le 09/12/2025)"
     ],
     "reposts": 0,
     "since": "2025-12-09"
@@ -1519,11 +1519,11 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-21T22:59:32+00:00",
-   "last_seen": "2026-12-08T05:31:38+00:00",
+   "last_seen": "2026-12-08T13:59:12+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 201 jours (depuis le 20/05/2026)"
+     "en ligne depuis 202 jours (depuis le 20/05/2026)"
     ],
     "reposts": 0,
     "since": "2026-05-20"
@@ -1546,11 +1546,11 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-21T22:59:29+00:00",
-   "last_seen": "2026-12-08T05:31:38+00:00",
+   "last_seen": "2026-12-08T13:59:12+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 175 jours (depuis le 15/06/2026)"
+     "en ligne depuis 176 jours (depuis le 15/06/2026)"
     ],
     "reposts": 0,
     "since": "2026-06-15"
@@ -1581,7 +1581,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-21T22:59:14+00:00",
-   "last_seen": "2026-12-08T05:31:38+00:00"
+   "last_seen": "2026-12-08T13:59:12+00:00"
   },
   {
    "id": "e2a0f1985c3a",
@@ -1776,7 +1776,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-21T22:58:48+00:00",
-   "last_seen": "2026-12-08T05:31:38+00:00"
+   "last_seen": "2026-12-08T13:59:12+00:00"
   }
  ]
 }
