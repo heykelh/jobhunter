@@ -1,85 +1,85 @@
 {
- "updated": "2026-12-08T02:57:49+00:00",
+ "updated": "2026-12-08T13:58:07+00:00",
  "companies": {
   "SEEK": {
-   "checked_at": "2026-12-08T02:57:04+00:00",
+   "checked_at": "2026-12-08T13:57:31+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 108,
-   "keyword_matches": 108,
+   "links_found": 111,
+   "keyword_matches": 111,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-08T02:57:41+00:00",
+   "last_ok": "2026-12-08T13:57:59+00:00",
    "failures": 0
   },
   "Accor Pacific": {
-   "checked_at": "2026-12-08T02:57:41+00:00",
+   "checked_at": "2026-12-08T13:57:59+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-08T02:57:42+00:00",
+   "last_ok": "2026-12-08T13:58:00+00:00",
    "failures": 0
   },
   "Deloitte NZ": {
-   "checked_at": "2026-12-08T02:57:42+00:00",
+   "checked_at": "2026-12-08T13:58:00+00:00",
    "error": "",
    "warnings": [],
    "links_found": 11,
    "keyword_matches": 11,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-08T02:57:43+00:00",
+   "last_ok": "2026-12-08T13:58:01+00:00",
    "failures": 0
   },
   "Contact Energy": {
-   "checked_at": "2026-12-08T02:57:43+00:00",
+   "checked_at": "2026-12-08T13:58:01+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-08T02:57:45+00:00",
+   "last_ok": "2026-12-08T13:58:03+00:00",
    "failures": 0
   },
   "University of Auckland": {
-   "checked_at": "2026-12-08T02:57:45+00:00",
+   "checked_at": "2026-12-08T13:58:03+00:00",
    "error": "",
    "warnings": [],
    "links_found": 2,
    "keyword_matches": 2,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-08T02:57:46+00:00",
+   "last_ok": "2026-12-08T13:58:04+00:00",
    "failures": 0
   },
   "AsureQuality": {
-   "checked_at": "2026-12-08T02:57:46+00:00",
+   "checked_at": "2026-12-08T13:58:04+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-08T02:57:48+00:00",
+   "last_ok": "2026-12-08T13:58:06+00:00",
    "failures": 0
   },
   "Hato Hone St John": {
-   "checked_at": "2026-12-08T02:57:48+00:00",
+   "checked_at": "2026-12-08T13:58:06+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 1,
-   "keyword_matches": 1,
+   "links_found": 0,
+   "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-08T02:57:49+00:00",
+   "last_ok": "2026-12-08T13:58:07+00:00",
    "failures": 0
   },
   "Pernod Ricard Winemakers NZ": {
-   "checked_at": "2026-12-08T02:57:04+00:00",
+   "checked_at": "2026-12-08T13:57:21+00:00",
    "error": "Workday (wd3) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "status": "en attente",
@@ -90,20 +90,25 @@
    "failures": 0
   },
   "PwC New Zealand": {
-   "checked_at": "2026-12-08T02:56:26+00:00",
-   "error": "Workday a demandé une pause (trop de requêtes) : lue au prochain passage",
+   "checked_at": "2026-12-08T13:56:13+00:00",
+   "error": "",
    "warnings": [],
-   "status": "en attente"
+   "status": "ok",
+   "links_found": 36,
+   "keyword_matches": 13,
+   "kept_this_run": 0,
+   "last_ok": "2026-12-08T13:57:21+00:00",
+   "failures": 0
   },
   "Te Whatu Ora (Health NZ)": {
-   "checked_at": "2026-12-08T02:56:54+00:00",
+   "checked_at": "2026-12-08T13:57:21+00:00",
    "error": "",
    "warnings": [],
    "status": "ok",
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
-   "last_ok": "2026-12-08T02:57:04+00:00",
+   "last_ok": "2026-12-08T13:57:30+00:00",
    "failures": 0
   }
  }

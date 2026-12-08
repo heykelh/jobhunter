@@ -1,6 +1,182 @@
 {
- "updated": "2026-12-08T02:57:49+00:00",
+ "updated": "2026-12-08T13:58:07+00:00",
  "items": [
+  {
+   "id": "575987d6627a",
+   "company": "SEEK",
+   "title": "Commissioning Manager - Data Centres",
+   "url": "https://www.seek.co.nz/job/96353279",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-08T13:57:59+00:00"
+  },
+  {
+   "id": "c015726e9204",
+   "company": "SEEK",
+   "title": "Intermediate Data Engineer",
+   "url": "https://www.seek.co.nz/job/96350209",
+   "reason": "expérience non précisée (ni sur la fiche, ni par l'IA)",
+   "at": "2026-12-08T13:57:56+00:00"
+  },
+  {
+   "id": "8dd2ca1e2141",
+   "company": "SEEK",
+   "title": "Technical Business Analyst",
+   "url": "https://www.seek.co.nz/job/96350256",
+   "reason": "expérience non précisée (ni sur la fiche, ni par l'IA)",
+   "at": "2026-12-08T13:57:55+00:00"
+  },
+  {
+   "id": "470629d096ea",
+   "company": "SEEK",
+   "title": "Market Research Analyst",
+   "url": "https://www.seek.co.nz/job/96354608",
+   "reason": "expérience non précisée (ni sur la fiche, ni par l'IA)",
+   "at": "2026-12-08T13:57:53+00:00"
+  },
+  {
+   "id": "ad84401d983a",
+   "company": "SEEK",
+   "title": "Design Manager - Data Centres",
+   "url": "https://www.seek.co.nz/job/96353602",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-08T13:57:53+00:00"
+  },
+  {
+   "id": "ae38e2e0cf5c",
+   "company": "SEEK",
+   "title": "Senior Business Analyst",
+   "url": "https://www.seek.co.nz/job/96351908",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-08T13:57:53+00:00"
+  },
+  {
+   "id": "fc2ffeb2013c",
+   "company": "SEEK",
+   "title": "Senior Policy Analyst",
+   "url": "https://www.seek.co.nz/job/96350770",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-08T13:57:53+00:00"
+  },
+  {
+   "id": "b6bcb6d573d4",
+   "company": "SEEK",
+   "title": "Campaign Data Specialist",
+   "url": "https://www.seek.co.nz/job/96356275",
+   "reason": "expérience non précisée (ni sur la fiche, ni par l'IA)",
+   "at": "2026-12-08T13:57:52+00:00"
+  },
+  {
+   "id": "ed9acf572f6a",
+   "company": "SEEK",
+   "title": "Data Architect",
+   "url": "https://www.seek.co.nz/job/96357453",
+   "reason": "titre exclu (architect)",
+   "at": "2026-12-08T13:57:51+00:00"
+  },
+  {
+   "id": "49d19596f12a",
+   "company": "PwC New Zealand",
+   "title": "Business Analyst",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Brussels/Business-Analyst_765816WD",
+   "reason": "lieu hors zones (Belgique)",
+   "at": "2026-12-08T13:57:21+00:00"
+  },
+  {
+   "id": "6e5308d12e55",
+   "company": "PwC New Zealand",
+   "title": "Salesforce Business Analyst, Senior Associate (Bilingual FR/EN)",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Montral/Senior-Associate--Salesforce-Business-Analyst_740476WD",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-08T13:57:21+00:00"
+  },
+  {
+   "id": "66385a7cfd89",
+   "company": "PwC New Zealand",
+   "title": "Business/Data Analyst – Financial Crime team",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Prague/Business-Data-Analyst---Financial-Crime-team_776759WD",
+   "reason": "lieu inconnu ou hors zones",
+   "at": "2026-12-08T13:57:20+00:00"
+  },
+  {
+   "id": "05741b28682b",
+   "company": "PwC New Zealand",
+   "title": "Business Analyst (freelance)",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Warszawa/Business-Analyst--freelance-_777819WD",
+   "reason": "titre exclu (freelance)",
+   "at": "2026-12-08T13:57:20+00:00"
+  },
+  {
+   "id": "c22b6ab283cd",
+   "company": "PwC New Zealand",
+   "title": "Senior Financial Data Analyst - Deals (M&A) - F/H",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Neuilly-sur-Seine/Senior-Financial-Data-Analyst---Deals--M-A----CDI---H-F_674493WD",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-08T13:57:20+00:00"
+  },
+  {
+   "id": "48a139e12831",
+   "company": "PwC New Zealand",
+   "title": "IN_Specialist 3_Data Analyst _GCC_ Advisory_ Gurgaon",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Gurugram-Downtown-4/IN-Senior-Associate-Azure-AI-ML-Agentic-AI-Engineer-GCC-Advisory-Bangalore_755097WD-1",
+   "reason": "lieu inconnu ou hors zones",
+   "at": "2026-12-08T13:57:18+00:00"
+  },
+  {
+   "id": "5f3b4ad05234",
+   "company": "PwC New Zealand",
+   "title": "Sales Manager - Data Analytics & AI",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Prague/Sales-Manager---Data-Analytics---AI_778868WD-1",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-08T13:57:16+00:00"
+  },
+  {
+   "id": "09afe4fcdef3",
+   "company": "PwC New Zealand",
+   "title": "IN_-Senior Associate_Databricks Engineer _GCC_ Advisory_Bangalore",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Bengaluru-Millenia/IN-Senior-Associate-Big-Data-Engineer-Data-Analytics-Advisory-Bangalore_736217WD-1",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-08T13:57:16+00:00"
+  },
+  {
+   "id": "96ee52581611",
+   "company": "PwC New Zealand",
+   "title": "IN_Manager_AWS Data Engineer_GCC_Advisory_Bangalore",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Bengaluru-Millenia/IN-Senior-Associate-Snowflake-Data-Analytics-Advisory-Bangalore_742615WD-1",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-08T13:57:16+00:00"
+  },
+  {
+   "id": "a9876ad6673c",
+   "company": "PwC New Zealand",
+   "title": "AI Solution Architect and Presales Lead",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Athens/AI-Solution-Architect-and-Presales-Lead_719982WD",
+   "reason": "titre exclu (architect)",
+   "at": "2026-12-08T13:57:16+00:00"
+  },
+  {
+   "id": "b4c9d26ab391",
+   "company": "PwC New Zealand",
+   "title": "Billing and Collections Analyst",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Buenos-Aires/Billing---Collections-Analyst---US-Client--Olivos-Barracas-_754987WD-2",
+   "reason": "lieu inconnu ou hors zones",
+   "at": "2026-12-08T13:57:16+00:00"
+  },
+  {
+   "id": "792b5ab07834",
+   "company": "PwC New Zealand",
+   "title": "Code Review Services (CRS) Analyst - Senior Associate 2",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/CABA/Code-Review-Services--CRS--Analyst---Senior-Associate-2_772252WD",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-08T13:57:16+00:00"
+  },
+  {
+   "id": "131b3732eb00",
+   "company": "PwC New Zealand",
+   "title": "IT Service Management Analyst - Manager",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/CABA/IT-Service-Management-Analyst---Manager_766495WD",
+   "reason": "titre exclu (manager)",
+   "at": "2026-12-08T13:57:16+00:00"
+  },
   {
    "id": "5cfe47c803a1",
    "company": "Deloitte NZ",
