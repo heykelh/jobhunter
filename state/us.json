@@ -16,9 +16,11 @@
   "Palantir",
   "Amazon",
   "Salesforce",
-  "NVIDIA"
+  "NVIDIA",
+  "Adobe",
+  "Morgan Stanley"
  ],
  "zones_sig": "Luxembourg,Suisse,Île-de-France",
- "rules_version": 7,
+ "rules_version": 8,
  "next_company": 0
 }
