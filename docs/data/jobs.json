@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-09T02:12:15+00:00",
+ "updated": "2026-12-09T13:08:39+00:00",
  "jobs": [
+  {
+   "id": "909d974c267e",
+   "company": "Crédit Agricole",
+   "title": "Analyste Quantitatif Equity — Indices Propriétaires H/F",
+   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/577-170466-4-analyste-quantitatif-equity--indices-proprietaires-hf-reference--2026-116340--/",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "débutant accepté",
+   "junior": true,
+   "published": "2026-12-09",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 67,
+    "have": [
+     "intelligence artificielle",
+     "gouvernance",
+     "pricing",
+     "anglais"
+    ],
+    "missing": [
+     "modélisation",
+     "statistiques"
+    ]
+   },
+   "salary": null,
+   "first_seen": "2026-12-09T12:57:02+00:00",
+   "last_seen": "2026-12-09T12:57:02+00:00"
+  },
   {
    "id": "cb889ea36ae3",
    "company": "Orange",
@@ -21,7 +52,7 @@
     "pool:e profils inscrits dans notre talent community . aucune decision finale n'es"
    ],
    "first_seen": "2026-12-09T02:09:51+00:00",
-   "last_seen": "2026-12-09T02:09:51+00:00",
+   "last_seen": "2026-12-09T13:06:19+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
@@ -56,7 +87,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T01:56:38+00:00",
-   "last_seen": "2026-12-09T01:56:38+00:00"
+   "last_seen": "2026-12-09T12:53:45+00:00"
   },
   {
    "id": "01a14fbeb4c1",
@@ -93,7 +124,7 @@
     "pool:ues et metiers. proactivite : anticiper les besoins en scalabilite et reduire la"
    ],
    "first_seen": "2026-12-09T01:55:05+00:00",
-   "last_seen": "2026-12-09T01:55:05+00:00",
+   "last_seen": "2026-12-09T12:52:18+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
@@ -130,7 +161,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-07T16:47:33+00:00",
-   "last_seen": "2026-12-09T02:03:05+00:00"
+   "last_seen": "2026-12-09T12:59:46+00:00"
   },
   {
    "id": "90de972876a6",
@@ -196,7 +227,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-25T23:25:31+00:00",
-   "last_seen": "2026-12-09T02:02:56+00:00"
+   "last_seen": "2026-12-09T12:59:46+00:00"
   },
   {
    "id": "828791575f90",
@@ -250,7 +281,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-23T14:44:21+00:00",
-   "last_seen": "2026-12-09T02:08:41+00:00"
+   "last_seen": "2026-12-09T13:05:12+00:00"
   },
   {
    "id": "f6657b237620",
@@ -282,7 +313,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-21T19:47:08+00:00",
-   "last_seen": "2026-12-09T02:10:03+00:00"
+   "last_seen": "2026-12-09T13:06:30+00:00"
   },
   {
    "id": "0ffed69ed881",
@@ -721,7 +752,7 @@
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 123 jours (depuis le 07/08/2026)"
+     "en ligne depuis 124 jours (depuis le 07/08/2026)"
     ],
     "reposts": 0,
     "since": "2026-08-07"
