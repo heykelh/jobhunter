@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:34:56+00:00",
+ "updated": "2026-12-09T06:08:44+00:00",
  "keywords": [
   "data",
   "analyst",
@@ -45,11 +45,10 @@
   "BlackRock"
  ],
  "ai": {
-  "ok": 7,
+  "ok": 2,
   "errors": 0,
   "last_error": "",
-  "model": "openai/gpt-oss-20b",
-  "waits": 1,
-  "at": "2026-12-03T08:15:43+00:00"
+  "model": "openai/gpt-oss-120b",
+  "at": "2026-12-09T06:08:44+00:00"
  }
 }
