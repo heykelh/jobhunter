@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:13:48+00:00",
+ "updated": "2026-12-09T02:12:15+00:00",
  "keywords": [
   "data",
   "analyst",
@@ -61,17 +61,16 @@
   "Eiffage",
   "Orange",
   "L'Oréal",
-  "Julius Baer",
   "UBS",
   "SIX Group",
   "Advanzia Bank",
   "ING"
  ],
  "ai": {
-  "ok": 1,
+  "ok": 15,
   "errors": 0,
   "last_error": "",
   "model": "openai/gpt-oss-120b",
-  "at": "2026-12-08T16:13:48+00:00"
+  "at": "2026-12-09T02:12:15+00:00"
  }
 }

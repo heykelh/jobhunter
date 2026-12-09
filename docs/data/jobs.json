@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-08T16:13:48+00:00",
+ "updated": "2026-12-09T02:12:15+00:00",
  "jobs": [
+  {
+   "id": "cb889ea36ae3",
+   "company": "Orange",
+   "title": "Analyste des Travaux Programmés des Services Audiovisuels F/H",
+   "url": "https://orange.jobs/fr/fr/job/CTS-2026-55652/Analyste-des-Travaux-Programmés-des-Services-Audiovisuels-F-H",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "?",
+   "experience": "junior / débutant",
+   "junior": true,
+   "published": "2026-12-08",
+   "seed": false,
+   "rv": 9,
+   "match": null,
+   "salary": null,
+   "ghost_text": [
+    "pool:e profils inscrits dans notre talent community . aucune decision finale n'es"
+   ],
+   "first_seen": "2026-12-09T02:09:51+00:00",
+   "last_seen": "2026-12-09T02:09:51+00:00",
+   "ghost": {
+    "score": 2,
+    "reasons": [
+     "annonce de vivier « e profils inscrits dans notre talent community . aucune decision finale n'es »"
+    ],
+    "reposts": 0,
+    "since": "2026-12-08"
+   }
+  },
+  {
+   "id": "3f11a7d29a5d",
+   "company": "Sopra Steria",
+   "title": "Business Analyst RSE - Analyse du cycle de vie (ACV) - Lyon",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000166013500",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "?",
+   "experience": "junior / débutant",
+   "junior": true,
+   "published": "2026-12-08T15:59:31+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 100,
+    "have": [
+     "tableaux de bord",
+     "spécifications",
+     "business analyst"
+    ],
+    "missing": []
+   },
+   "salary": null,
+   "first_seen": "2026-12-09T01:56:38+00:00",
+   "last_seen": "2026-12-09T01:56:38+00:00"
+  },
+  {
+   "id": "01a14fbeb4c1",
+   "company": "Accor",
+   "title": "Data Analytics Engineer \"MATE\" - F/H/X",
+   "url": "https://jobs.smartrecruiters.com/accorcorpo/744000158773040",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "?",
+   "experience": "débutant accepté",
+   "junior": true,
+   "published": "2026-10-30T15:13:52+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 44,
+    "have": [
+     "python",
+     "aws",
+     "anglais",
+     "fastapi"
+    ],
+    "missing": [
+     "snowflake",
+     "dbt",
+     "airflow",
+     "azure",
+     "gcp"
+    ]
+   },
+   "salary": null,
+   "ghost_text": [
+    "pool:ues et metiers. proactivite : anticiper les besoins en scalabilite et reduire la"
+   ],
+   "first_seen": "2026-12-09T01:55:05+00:00",
+   "last_seen": "2026-12-09T01:55:05+00:00",
+   "ghost": {
+    "score": 2,
+    "reasons": [
+     "annonce de vivier « ues et metiers. proactivite : anticiper les besoins en scalabilite et reduire la »"
+    ],
+    "reposts": 0,
+    "since": "2026-10-30"
+   }
+  },
   {
    "id": "8eb505bf08c1",
    "company": "BPCE",
@@ -14,7 +116,7 @@
    "junior": true,
    "published": "2026-10-22",
    "seed": false,
-   "rv": 8,
+   "rv": 9,
    "match": {
     "score": 100,
     "have": [
@@ -28,7 +130,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-07T16:47:33+00:00",
-   "last_seen": "2026-12-08T16:05:55+00:00"
+   "last_seen": "2026-12-09T02:03:05+00:00"
   },
   {
    "id": "90de972876a6",
@@ -78,7 +180,7 @@
    "junior": true,
    "published": "2026-11-24",
    "seed": false,
-   "rv": 8,
+   "rv": 9,
    "match": {
     "score": 67,
     "have": [
@@ -94,7 +196,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-25T23:25:31+00:00",
-   "last_seen": "2026-12-08T16:05:55+00:00"
+   "last_seen": "2026-12-09T02:02:56+00:00"
   },
   {
    "id": "828791575f90",
@@ -144,11 +246,11 @@
    "junior": true,
    "published": "2026-11-06",
    "seed": false,
-   "rv": 8,
+   "rv": 9,
    "match": null,
    "salary": null,
    "first_seen": "2026-11-23T14:44:21+00:00",
-   "last_seen": "2026-12-08T16:10:20+00:00"
+   "last_seen": "2026-12-09T02:08:41+00:00"
   },
   {
    "id": "f6657b237620",
@@ -163,7 +265,7 @@
    "junior": true,
    "published": "2026-11-09",
    "seed": false,
-   "rv": 8,
+   "rv": 9,
    "match": {
     "score": 71,
     "have": [
@@ -180,7 +282,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-21T19:47:08+00:00",
-   "last_seen": "2026-12-08T16:11:39+00:00"
+   "last_seen": "2026-12-09T02:10:03+00:00"
   },
   {
    "id": "0ffed69ed881",
@@ -225,7 +327,7 @@
    "junior": false,
    "published": "2026-11-20",
    "seed": false,
-   "rv": 8,
+   "rv": 9,
    "match": {
     "score": 50,
     "have": [
@@ -243,7 +345,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-20T13:03:59+00:00",
-   "last_seen": "2026-12-08T16:09:57+00:00"
+   "last_seen": "2026-12-09T02:08:15+00:00"
   },
   {
    "id": "4ba618558c99",
@@ -423,36 +525,6 @@
    "salary": null,
    "first_seen": "2026-11-06T12:00:54+00:00",
    "last_seen": "2026-11-08T11:14:13+00:00"
-  },
-  {
-   "id": "14b6b2a2613c",
-   "company": "Julius Baer",
-   "title": "GPS Associate: Quantitative Analyst, 100% (f/m/d)",
-   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/GPS-Associate--Quantitative-Analyst--100---f-m-d-_r-19945-2",
-   "via": null,
-   "zone": "Suisse",
-   "country": "Suisse",
-   "contract": "CDI",
-   "experience": "2 ans min. · junior",
-   "junior": true,
-   "published": "2026-11-05",
-   "seed": false,
-   "rv": 5,
-   "match": {
-    "score": 60,
-    "have": [
-     "python",
-     "sql",
-     "reporting"
-    ],
-    "missing": [
-     "tableau",
-     "vba"
-    ]
-   },
-   "salary": null,
-   "first_seen": "2026-11-05T01:01:30+00:00",
-   "last_seen": "2026-11-17T22:06:48+00:00"
   },
   {
    "id": "664b3cc7e12f",
@@ -858,7 +930,7 @@
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 131 jours (depuis le 30/07/2026)"
+     "en ligne depuis 132 jours (depuis le 30/07/2026)"
     ],
     "reposts": 0,
     "since": "2026-07-30"
@@ -936,7 +1008,7 @@
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 173 jours (depuis le 18/06/2026)"
+     "en ligne depuis 174 jours (depuis le 18/06/2026)"
     ],
     "reposts": 0,
     "since": "2026-06-18"
@@ -959,7 +1031,7 @@
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 154 jours (depuis le 07/07/2026)"
+     "en ligne depuis 155 jours (depuis le 07/07/2026)"
     ],
     "reposts": 0,
     "since": "2026-07-07"
