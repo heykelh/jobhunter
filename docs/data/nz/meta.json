@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:30:12+00:00",
+ "updated": "2026-12-09T12:42:12+00:00",
  "keywords": [
   "data",
   "analyst",
@@ -31,10 +31,10 @@
   "Te Whatu Ora (Health NZ)"
  ],
  "ai": {
-  "ok": 1,
+  "ok": 2,
   "errors": 0,
   "last_error": "",
   "model": "openai/gpt-oss-120b",
-  "at": "2026-12-02T04:21:18+00:00"
+  "at": "2026-12-09T12:42:12+00:00"
  }
 }
