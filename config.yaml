@@ -102,7 +102,7 @@ country_rules: {}
 
 # Si l'info n'est pas trouvée dans l'offre : keep = on garde (avec "?"), drop = on écarte
 # (l'expérience est d'abord cherchée par l'IA ; si elle ne trouve rien non plus, l'offre est écartée)
-unknown_contract: drop
+unknown_contract: keep        # 09/12/2026 : les ESN et sites américains n'écrivent presque jamais « CDI » ; stages et alternances restent écartés
 unknown_experience: drop
 unknown_location: drop
 
@@ -485,6 +485,7 @@ companies:
     link_pattern: /(?:job|emploi)/[^/]+/[^/]+/3456/\d+   # 3456 = L'Oréal sur cette plateforme
   # ─── Banque et assurance : Luxembourg / Suisse ───────────────────
   - name: Julius Baer
+    enabled: false              # Workday bloque le robot depuis le 21/11 : retirée le 09/12/2026
     source: workday             # API publique Workday (Zurich, Luxembourg, Genève…)
     api: https://juliusbaer.wd3.myworkdayjobs.com/wday/cxs/juliusbaer/External/jobs
     public_url: https://juliusbaer.wd3.myworkdayjobs.com/en-US/External

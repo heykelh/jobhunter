@@ -31,7 +31,7 @@ log = logging.getLogger("jobwatch")
 
 # À augmenter quand les règles de tri changent : les offres déjà affichées sont alors
 # revérifiées (fiche rouverte) et retirées si elles ne passent plus.
-RULES_VERSION = 8   # v8 : lieu Workday lu dans l'adresse de l'offre (07/12/2026) ; v7 : contrat lu dans l'intitulé, communes d'Île-de-France ajoutées, fiches Workday non lues (21/11/2026)
+RULES_VERSION = 9   # v9 : offres sans contrat indiqué gardées avec « Contrat non précisé » (09/12/2026) ; v8 : lieu Workday lu dans l'adresse de l'offre (07/12/2026) ; v7 : contrat lu dans l'intitulé, communes d'Île-de-France ajoutées, fiches Workday non lues (21/11/2026)
 LISTS = ["main", "boards", "ats", "nz", "us"]   # sites carrière · sites d'emploi · Workday / SmartRecruiters · Nouvelle-Zélande
 CONFIGS = {"main": "config.yaml", "boards": "config_boards.yaml", "ats": "config_ats.yaml", "nz": "config_nz.yaml", "us": "config_us.yaml"}
 LATER = "__later__"  # pas de verdict possible ce passage (budget IA épuisé ou IA en panne) : on réessaiera
@@ -169,10 +169,9 @@ def run(argv=None) -> int:
         # État de santé des sources supprimées de la config (ex. Oman) : on l'oublie
         known = {c["name"] for c in cfg.get("companies", [])}
         store.health = {k: v for k, v in store.health.items() if k in known}
-        for c in cfg.get("companies", []):          # source désactivée : affichée comme telle, plus comme « vide »
+        for c in cfg.get("companies", []):          # source désactivée : retirée de l'état des sources
             if not c.get("enabled", True):
-                store.health[c["name"]] = {"checked_at": now(), "status": "désactivée", "failures": 0, "warnings": [],
-                                           "error": "désactivée dans la configuration"}
+                store.health.pop(c["name"], None)
     # Offres déjà affichées dont le contrat ou l'expérience n'ont pas été trouvés : écartées si "drop"
     if not args.diagnose:
         for jid, job in list(store.jobs.items()):
@@ -189,8 +188,9 @@ def run(argv=None) -> int:
             store.rejected = {k: r for k, r in store.rejected.items()
                               if not r.get("reason", "").startswith(("contrat", "expérience non précisée (ni sur la fiche", "lieu inconnu"))
                               and "myworkdayjobs.com" not in (r.get("url") or "")}
-        else:   # v8 : seules les offres au lieu inconnu sont réexaminées
-            store.rejected = {k: r for k, r in store.rejected.items() if not r.get("reason", "").startswith("lieu inconnu")}
+        else:   # v8 : offres au lieu inconnu réexaminées ; v9 : offres sans contrat indiqué réexaminées
+            again = (("lieu inconnu",) if store.state.get("rules_version", 1) < 8 else ()) + ("contrat non précisé",)
+            store.rejected = {k: r for k, r in store.rejected.items() if not r.get("reason", "").startswith(again)}
         store.state["rules_version"] = RULES_VERSION
         log.info("Règles v%d : %d offre(s) écartée(s) seront réexaminées", RULES_VERSION, before - len(store.rejected))
     # Offres d'une zone retirée de config.yaml (ex. Londres) : on les retire du site

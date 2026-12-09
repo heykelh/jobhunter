@@ -1329,6 +1329,8 @@ def collect_sequence(comp: dict, fetcher: Fetcher, state: dict) -> tuple[list[Li
             fetcher._polite(url)
             r = fetcher.s.get(url, timeout=30)
             if r.status_code >= 400:
+                if r.status_code not in (404, 410):     # 403 / 429 / 5xx : le site refuse le robot, on le signale
+                    errors.append(f"{url} → HTTP {r.status_code}")
                 return None
             soup = BeautifulSoup(r.text, "lxml")
             h = soup.find("h1") or soup.find("h2")

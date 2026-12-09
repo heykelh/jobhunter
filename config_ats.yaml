@@ -236,6 +236,7 @@ companies:
     max_details: 6
 
   - name: Paris Saint-Germain
+    enabled: false              # jamais lue (Workday bloque le robot) : retirée le 09/12/2026
     source: workday
     api: https://parissaintgermain.wd3.myworkdayjobs.com/wday/cxs/parissaintgermain/rejoigneznous/jobs
     public_url: https://parissaintgermain.wd3.myworkdayjobs.com/rejoigneznous
