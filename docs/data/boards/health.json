@@ -1,70 +1,70 @@
 {
- "updated": "2026-12-11T09:34:43+00:00",
+ "updated": "2026-12-11T11:01:08+00:00",
  "companies": {
   "HelloWork": {
-   "checked_at": "2026-12-11T09:30:39+00:00",
+   "checked_at": "2026-12-11T10:57:38+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 413,
+   "links_found": 414,
    "keyword_matches": 353,
-   "kept_this_run": 1,
+   "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-11T09:32:24+00:00",
+   "last_ok": "2026-12-11T10:59:26+00:00",
    "failures": 0
   },
   "jobs.ch": {
-   "checked_at": "2026-12-11T09:33:03+00:00",
+   "checked_at": "2026-12-11T11:00:06+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 274,
-   "keyword_matches": 126,
+   "links_found": 273,
+   "keyword_matches": 125,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-11T09:33:50+00:00",
+   "last_ok": "2026-12-11T11:00:41+00:00",
    "failures": 0
   },
   "jobup.ch": {
-   "checked_at": "2026-12-11T09:33:50+00:00",
+   "checked_at": "2026-12-11T11:00:41+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 265,
+   "links_found": 267,
    "keyword_matches": 106,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-11T09:34:42+00:00",
+   "last_ok": "2026-12-11T11:01:08+00:00",
    "failures": 0
   },
   "HelloWork (Transavia, RATP, ADP)": {
-   "checked_at": "2026-12-11T09:32:48+00:00",
+   "checked_at": "2026-12-11T10:59:49+00:00",
    "error": "",
    "warnings": [],
    "links_found": 202,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-11T09:33:03+00:00",
+   "last_ok": "2026-12-11T11:00:06+00:00",
    "failures": 0
   },
   "Welcome to the Jungle": {
-   "checked_at": "2026-12-11T09:29:15+00:00",
+   "checked_at": "2026-12-11T10:56:15+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 935,
-   "keyword_matches": 935,
+   "links_found": 938,
+   "keyword_matches": 938,
    "status": "ok",
    "failures": 0,
    "kept_this_run": 0,
-   "last_ok": "2026-12-11T09:30:39+00:00"
+   "last_ok": "2026-12-11T10:57:38+00:00"
   },
   "HelloWork (ferroviaire et ingénierie)": {
-   "checked_at": "2026-12-11T09:32:24+00:00",
+   "checked_at": "2026-12-11T10:59:26+00:00",
    "error": "",
    "warnings": [],
    "links_found": 225,
    "keyword_matches": 6,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-11T09:32:48+00:00",
+   "last_ok": "2026-12-11T10:59:49+00:00",
    "failures": 0
   }
  }
