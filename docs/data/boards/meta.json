@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:22:29+00:00",
+ "updated": "2026-12-11T09:34:43+00:00",
  "keywords": [
   "data",
   "analyst",
@@ -29,11 +29,11 @@
   "jobup.ch"
  ],
  "ai": {
-  "ok": 13,
+  "ok": 21,
   "errors": 0,
   "last_error": "",
-  "model": "openai/gpt-oss-20b",
-  "waits": 1,
-  "at": "2026-12-10T21:22:29+00:00"
+  "model": "openai/gpt-oss-120b",
+  "waits": 3,
+  "at": "2026-12-11T09:34:43+00:00"
  }
 }
