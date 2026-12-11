@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:45:57+00:00",
+ "updated": "2026-12-11T21:05:02+00:00",
  "jobs": [
   {
    "id": "425f687e78f4",
@@ -18,7 +18,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-11T16:38:07+00:00",
-   "last_seen": "2026-12-11T16:38:07+00:00"
+   "last_seen": "2026-12-11T20:57:34+00:00"
   },
   {
    "id": "f7f3faec7085",
@@ -47,7 +47,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-10T21:27:52+00:00",
-   "last_seen": "2026-12-11T16:33:33+00:00"
+   "last_seen": "2026-12-11T20:53:01+00:00"
   },
   {
    "id": "2e230b8459fb",
@@ -85,7 +85,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-10T21:25:51+00:00",
-   "last_seen": "2026-12-11T16:31:29+00:00"
+   "last_seen": "2026-12-11T20:51:16+00:00"
   },
   {
    "id": "aeb1c5b446d4",
@@ -124,7 +124,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T17:57:53+00:00",
-   "last_seen": "2026-12-11T16:31:29+00:00"
+   "last_seen": "2026-12-11T20:51:16+00:00"
   },
   {
    "id": "5302241d3a7d",
@@ -168,7 +168,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T17:57:47+00:00",
-   "last_seen": "2026-12-11T16:31:29+00:00"
+   "last_seen": "2026-12-11T20:51:16+00:00"
   },
   {
    "id": "909d974c267e",
@@ -221,7 +221,7 @@
     "pool:e profils inscrits dans notre talent community . aucune decision finale n'es"
    ],
    "first_seen": "2026-12-09T02:09:51+00:00",
-   "last_seen": "2026-12-11T16:43:35+00:00",
+   "last_seen": "2026-12-11T21:02:46+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
@@ -256,7 +256,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T01:56:38+00:00",
-   "last_seen": "2026-12-11T16:31:00+00:00"
+   "last_seen": "2026-12-11T20:50:47+00:00"
   },
   {
    "id": "01a14fbeb4c1",
@@ -293,7 +293,7 @@
     "pool:ues et metiers. proactivite : anticiper les besoins en scalabilite et reduire la"
    ],
    "first_seen": "2026-12-09T01:55:05+00:00",
-   "last_seen": "2026-12-11T16:29:22+00:00",
+   "last_seen": "2026-12-11T20:49:24+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
@@ -330,7 +330,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-07T16:47:33+00:00",
-   "last_seen": "2026-12-11T16:36:56+00:00"
+   "last_seen": "2026-12-11T20:56:24+00:00"
   },
   {
    "id": "90de972876a6",
@@ -396,7 +396,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-25T23:25:31+00:00",
-   "last_seen": "2026-12-11T16:36:56+00:00"
+   "last_seen": "2026-12-11T20:56:24+00:00"
   },
   {
    "id": "828791575f90",
@@ -450,7 +450,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-23T14:44:21+00:00",
-   "last_seen": "2026-12-11T16:42:21+00:00"
+   "last_seen": "2026-12-11T21:01:46+00:00"
   },
   {
    "id": "f6657b237620",
@@ -1148,9 +1148,9 @@
    "published": "2026-10-12",
    "seed": false,
    "first_seen": "2026-10-23T14:25:55+00:00",
-   "last_seen": "2026-10-28T10:36:56+00:00",
+   "last_seen": "2026-12-11T21:01:20+00:00",
    "country": "France",
-   "rv": 2,
+   "rv": 9,
    "match": {
     "score": 67,
     "have": [
