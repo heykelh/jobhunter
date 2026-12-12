@@ -1,72 +1,70 @@
 {
- "updated": "2026-12-11T16:28:47+00:00",
+ "updated": "2026-12-12T04:21:03+00:00",
  "companies": {
   "HelloWork": {
-   "checked_at": "2026-12-11T16:25:57+00:00",
+   "checked_at": "2026-12-12T04:17:31+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 410,
+   "links_found": 412,
    "keyword_matches": 351,
-   "kept_this_run": 1,
+   "kept_this_run": 2,
    "status": "ok",
-   "last_ok": "2026-12-11T16:27:00+00:00",
+   "last_ok": "2026-12-12T04:19:08+00:00",
    "failures": 0
   },
   "jobs.ch": {
-   "checked_at": "2026-12-11T16:27:40+00:00",
+   "checked_at": "2026-12-12T04:19:49+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 272,
-   "keyword_matches": 120,
+   "links_found": 267,
+   "keyword_matches": 130,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-11T16:28:14+00:00",
+   "last_ok": "2026-12-12T04:20:29+00:00",
    "failures": 0
   },
   "jobup.ch": {
-   "checked_at": "2026-12-11T16:28:14+00:00",
+   "checked_at": "2026-12-12T04:20:29+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 263,
-   "keyword_matches": 106,
-   "kept_this_run": 1,
+   "links_found": 260,
+   "keyword_matches": 105,
+   "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-11T16:28:46+00:00",
+   "last_ok": "2026-12-12T04:21:02+00:00",
    "failures": 0
   },
   "HelloWork (Transavia, RATP, ADP)": {
-   "checked_at": "2026-12-11T16:27:25+00:00",
+   "checked_at": "2026-12-12T04:19:34+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 197,
+   "links_found": 198,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-11T16:27:40+00:00",
+   "last_ok": "2026-12-12T04:19:49+00:00",
    "failures": 0
   },
   "Welcome to the Jungle": {
-   "checked_at": "2026-12-11T16:24:35+00:00",
+   "checked_at": "2026-12-12T04:16:10+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 943,
-   "keyword_matches": 943,
+   "links_found": 975,
+   "keyword_matches": 975,
    "status": "ok",
    "failures": 0,
    "kept_this_run": 1,
-   "last_ok": "2026-12-11T16:25:57+00:00"
+   "last_ok": "2026-12-12T04:17:31+00:00"
   },
   "HelloWork (ferroviaire et ingénierie)": {
-   "checked_at": "2026-12-11T16:27:00+00:00",
+   "checked_at": "2026-12-12T04:19:08+00:00",
    "error": "",
-   "warnings": [
-    "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Segula&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1 → HTTPError: 502 Server Error: Bad Gateway for url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Segula&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1"
-   ],
-   "links_found": 196,
+   "warnings": [],
+   "links_found": 226,
    "keyword_matches": 7,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-11T16:27:25+00:00",
+   "last_ok": "2026-12-12T04:19:34+00:00",
    "failures": 0
   }
  }
