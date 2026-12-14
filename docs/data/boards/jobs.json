@@ -1,6 +1,65 @@
 {
- "updated": "2026-12-14T12:57:30+00:00",
+ "updated": "2026-12-14T22:50:56+00:00",
  "jobs": [
+  {
+   "id": "7ea4a82047b9",
+   "company": "Seqens",
+   "title": "Analyste Charges Locatives H/F Seqens",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86470141.html",
+   "via": "HelloWork",
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "junior / débutant",
+   "junior": true,
+   "published": "2026-12-14T14:38:20+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": null,
+   "salary": null,
+   "first_seen": "2026-12-14T22:48:45+00:00",
+   "last_seen": "2026-12-14T22:48:45+00:00"
+  },
+  {
+   "id": "f9436ac0d53f",
+   "company": "Edenred France",
+   "title": "Product Owner AI/RPA & Builder (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/edenred/jobs/product-owner-ai-rpa-builder-h-f_montrouge",
+   "via": "Welcome to the Jungle",
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "2 ans min.",
+   "junior": false,
+   "published": "2026-11-23T09:42:01+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 69,
+    "have": [
+     "python",
+     "sql",
+     "aws",
+     "intelligence artificielle",
+     "rag",
+     "qualité des données",
+     "gouvernance",
+     "rgpd",
+     "ai act",
+     "conformité"
+    ],
+    "missing": [
+     "databricks",
+     "azure",
+     "agile",
+     "scrum",
+     "jira"
+    ]
+   },
+   "salary": null,
+   "first_seen": "2026-12-14T22:47:40+00:00",
+   "last_seen": "2026-12-14T22:47:40+00:00"
+  },
   {
    "id": "313fed5513f4",
    "company": "Accenture France",
@@ -18,7 +77,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-14T12:55:18+00:00",
-   "last_seen": "2026-12-14T12:55:18+00:00"
+   "last_seen": "2026-12-14T22:48:39+00:00"
   },
   {
    "id": "7ecbc6cc642e",
@@ -46,7 +105,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-14T12:53:57+00:00",
-   "last_seen": "2026-12-14T12:53:57+00:00"
+   "last_seen": "2026-12-14T22:46:53+00:00"
   },
   {
    "id": "d378052c4976",
@@ -65,7 +124,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-14T12:53:46+00:00",
-   "last_seen": "2026-12-14T12:53:46+00:00"
+   "last_seen": "2026-12-14T22:46:48+00:00"
   },
   {
    "id": "5c88cd7658a2",
@@ -94,7 +153,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-14T01:03:09+00:00",
-   "last_seen": "2026-12-14T12:56:11+00:00"
+   "last_seen": "2026-12-14T22:49:35+00:00"
   },
   {
    "id": "1dc4c7cc72ac",
@@ -113,7 +172,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-13T09:09:42+00:00",
-   "last_seen": "2026-12-14T12:54:37+00:00"
+   "last_seen": "2026-12-14T22:46:59+00:00"
   },
   {
    "id": "ae7dc45a73a5",
@@ -171,7 +230,7 @@
     "agency:cadre d'une mission chez l'un de nos clients, acteur majeur de l'assurance"
    ],
    "first_seen": "2026-12-12T04:18:38+00:00",
-   "last_seen": "2026-12-14T12:55:18+00:00",
+   "last_seen": "2026-12-14T22:48:43+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
@@ -199,7 +258,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-12T04:17:58+00:00",
-   "last_seen": "2026-12-14T12:55:08+00:00"
+   "last_seen": "2026-12-14T22:48:10+00:00"
   },
   {
    "id": "4b8daa53048b",
@@ -226,7 +285,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-12T04:16:50+00:00",
-   "last_seen": "2026-12-14T12:53:48+00:00"
+   "last_seen": "2026-12-14T22:46:49+00:00"
   },
   {
    "id": "c3e664fea8d3",
@@ -256,7 +315,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-11T16:28:42+00:00",
-   "last_seen": "2026-12-14T12:57:22+00:00"
+   "last_seen": "2026-12-14T22:50:48+00:00"
   },
   {
    "id": "5d1e6dd0f853",
@@ -275,7 +334,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-11T16:26:50+00:00",
-   "last_seen": "2026-12-14T12:55:19+00:00"
+   "last_seen": "2026-12-14T22:48:43+00:00"
   },
   {
    "id": "0ab424cee409",
@@ -337,7 +396,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-11T09:32:05+00:00",
-   "last_seen": "2026-12-14T12:55:45+00:00"
+   "last_seen": "2026-12-14T22:49:03+00:00"
   },
   {
    "id": "8d32dd7cdf8b",
@@ -368,7 +427,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-10T21:02:06+00:00",
-   "last_seen": "2026-12-14T12:57:28+00:00"
+   "last_seen": "2026-12-14T22:50:54+00:00"
   },
   {
    "id": "169bdc6c60f2",
@@ -401,7 +460,7 @@
     "agency:! a propos du role notre client, une banque privee renommee a gen"
    ],
    "first_seen": "2026-12-10T21:02:04+00:00",
-   "last_seen": "2026-12-14T12:57:28+00:00"
+   "last_seen": "2026-12-14T22:50:54+00:00"
   },
   {
    "id": "012e80ea40d9",
@@ -431,7 +490,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-10T21:00:06+00:00",
-   "last_seen": "2026-12-14T12:55:38+00:00"
+   "last_seen": "2026-12-14T22:48:53+00:00"
   },
   {
    "id": "c1b609415f31",
@@ -499,7 +558,7 @@
     "agency:e offre. c'est note cabinet de recrutement@titlemarkup> cette offre est"
    ],
    "first_seen": "2026-12-10T20:58:22+00:00",
-   "last_seen": "2026-12-14T12:55:08+00:00"
+   "last_seen": "2026-12-14T22:48:12+00:00"
   },
   {
    "id": "964ca990e576",
@@ -518,7 +577,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-10T20:57:36+00:00",
-   "last_seen": "2026-12-14T12:54:32+00:00"
+   "last_seen": "2026-12-14T22:46:58+00:00"
   },
   {
    "id": "8cfd04a711aa",
@@ -555,7 +614,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-10T20:57:00+00:00",
-   "last_seen": "2026-12-14T12:53:52+00:00"
+   "last_seen": "2026-12-14T22:46:53+00:00"
   },
   {
    "id": "70857985a11e",
@@ -588,7 +647,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-10T20:56:57+00:00",
-   "last_seen": "2026-12-14T12:53:50+00:00"
+   "last_seen": "2026-12-14T22:46:53+00:00"
   },
   {
    "id": "205c18c0d070",
@@ -622,7 +681,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T22:36:17+00:00",
-   "last_seen": "2026-12-14T12:57:28+00:00"
+   "last_seen": "2026-12-14T22:50:54+00:00"
   },
   {
    "id": "b872aa0b5592",
@@ -661,7 +720,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T22:34:40+00:00",
-   "last_seen": "2026-12-14T12:55:45+00:00"
+   "last_seen": "2026-12-14T22:49:08+00:00"
   },
   {
    "id": "fc0da216fdf8",
@@ -705,7 +764,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T22:34:31+00:00",
-   "last_seen": "2026-12-14T12:55:38+00:00"
+   "last_seen": "2026-12-14T22:48:53+00:00"
   },
   {
    "id": "d3129afe1293",
@@ -753,7 +812,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T22:32:40+00:00",
-   "last_seen": "2026-12-14T12:55:08+00:00"
+   "last_seen": "2026-12-14T22:48:14+00:00"
   },
   {
    "id": "1dcc4a803cc2",
@@ -831,7 +890,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T22:30:42+00:00",
-   "last_seen": "2026-12-14T12:53:52+00:00"
+   "last_seen": "2026-12-14T22:46:53+00:00"
   },
   {
    "id": "4de7ed084c60",
@@ -892,7 +951,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T12:51:18+00:00",
-   "last_seen": "2026-12-14T12:55:45+00:00"
+   "last_seen": "2026-12-14T22:49:05+00:00"
   },
   {
    "id": "52301d2141f3",
@@ -945,7 +1004,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-09T12:47:59+00:00",
-   "last_seen": "2026-12-14T12:54:22+00:00"
+   "last_seen": "2026-12-14T22:46:58+00:00"
   },
   {
    "id": "6aaac51f1f7a",
@@ -1008,7 +1067,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T05:54:58+00:00",
-   "last_seen": "2026-12-14T12:55:16+00:00"
+   "last_seen": "2026-12-14T22:48:36+00:00"
   },
   {
    "id": "9bc4e05fd0d8",
@@ -1136,7 +1195,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-08T19:46:18+00:00",
-   "last_seen": "2026-12-14T12:54:37+00:00"
+   "last_seen": "2026-12-14T22:47:02+00:00"
   },
   {
    "id": "be1bb9017b30",
@@ -1223,7 +1282,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-08T14:00:51+00:00",
-   "last_seen": "2026-12-14T12:55:19+00:00"
+   "last_seen": "2026-12-14T22:48:45+00:00"
   },
   {
    "id": "e1b3d214d425",
@@ -1242,7 +1301,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-08T13:57:29+00:00",
-   "last_seen": "2026-12-14T12:54:45+00:00"
+   "last_seen": "2026-12-14T22:47:14+00:00"
   },
   {
    "id": "0c544d2c424c",
@@ -1280,7 +1339,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-08T13:56:43+00:00",
-   "last_seen": "2026-12-14T12:54:45+00:00"
+   "last_seen": "2026-12-14T22:47:47+00:00"
   },
   {
    "id": "71b5829e295f",
@@ -1686,7 +1745,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-07T09:35:29+00:00",
-   "last_seen": "2026-12-14T12:54:45+00:00"
+   "last_seen": "2026-12-14T22:47:47+00:00"
   },
   {
    "id": "e7d9ad0bc7b3",
@@ -1919,7 +1978,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-05T22:21:24+00:00",
-   "last_seen": "2026-12-14T12:54:45+00:00"
+   "last_seen": "2026-12-14T22:47:47+00:00"
   },
   {
    "id": "d9f26f66a822",
@@ -2064,7 +2123,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-04T23:58:36+00:00",
-   "last_seen": "2026-12-14T12:55:45+00:00"
+   "last_seen": "2026-12-14T22:49:10+00:00"
   },
   {
    "id": "3182760792b5",
@@ -2083,7 +2142,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-04T23:57:44+00:00",
-   "last_seen": "2026-12-14T12:54:37+00:00"
+   "last_seen": "2026-12-14T22:47:04+00:00"
   },
   {
    "id": "91cc8598b280",
@@ -2111,7 +2170,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-04T23:57:42+00:00",
-   "last_seen": "2026-12-14T12:54:37+00:00"
+   "last_seen": "2026-12-14T22:47:04+00:00"
   },
   {
    "id": "24eefd0200f5",
@@ -2172,7 +2231,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-04T23:57:13+00:00",
-   "last_seen": "2026-12-14T12:53:45+00:00"
+   "last_seen": "2026-12-14T22:46:48+00:00"
   },
   {
    "id": "439e35869401",
@@ -2237,7 +2296,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-04T16:04:40+00:00",
-   "last_seen": "2026-12-14T12:56:55+00:00"
+   "last_seen": "2026-12-14T22:50:23+00:00"
   },
   {
    "id": "c18f126c7df2",
@@ -2336,7 +2395,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-04T16:00:53+00:00",
-   "last_seen": "2026-12-14T12:54:37+00:00"
+   "last_seen": "2026-12-14T22:47:04+00:00"
   },
   {
    "id": "5a8347ea5509",
@@ -2355,7 +2414,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-04T16:00:48+00:00",
-   "last_seen": "2026-12-14T12:54:37+00:00"
+   "last_seen": "2026-12-14T22:47:04+00:00"
   },
   {
    "id": "59127be520d6",
@@ -2423,7 +2482,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-04T07:01:27+00:00",
-   "last_seen": "2026-12-14T12:55:34+00:00"
+   "last_seen": "2026-12-14T22:48:51+00:00"
   },
   {
    "id": "586c434af289",
@@ -2549,7 +2608,7 @@
     "agency:fficher. c'est note cabinet de recrutement@titlemarkup> cette offre est"
    ],
    "first_seen": "2026-12-03T18:09:37+00:00",
-   "last_seen": "2026-12-14T12:55:18+00:00"
+   "last_seen": "2026-12-14T22:48:43+00:00"
   },
   {
    "id": "b4cfc3e8e3d7",
@@ -2568,7 +2627,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-03T18:08:59+00:00",
-   "last_seen": "2026-12-14T12:55:14+00:00"
+   "last_seen": "2026-12-14T22:48:27+00:00"
   },
   {
    "id": "49190ac65df0",
@@ -2628,7 +2687,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T18:08:21+00:00",
-   "last_seen": "2026-12-14T12:54:37+00:00"
+   "last_seen": "2026-12-14T22:47:02+00:00"
   },
   {
    "id": "9c86e4a76b37",
@@ -2657,7 +2716,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T18:08:19+00:00",
-   "last_seen": "2026-12-14T12:54:37+00:00"
+   "last_seen": "2026-12-14T22:47:02+00:00"
   },
   {
    "id": "cbf046973b0b",
@@ -2684,7 +2743,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T12:06:41+00:00",
-   "last_seen": "2026-12-14T12:54:37+00:00"
+   "last_seen": "2026-12-14T22:47:02+00:00"
   },
   {
    "id": "4ecaab024cb3",
@@ -2703,7 +2762,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-03T12:06:38+00:00",
-   "last_seen": "2026-12-14T12:54:45+00:00"
+   "last_seen": "2026-12-14T22:47:14+00:00"
   },
   {
    "id": "e5bc899fa573",
@@ -2730,7 +2789,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T12:06:31+00:00",
-   "last_seen": "2026-12-14T12:54:45+00:00"
+   "last_seen": "2026-12-14T22:47:14+00:00"
   },
   {
    "id": "a348d7a891f5",
@@ -2759,7 +2818,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T12:06:29+00:00",
-   "last_seen": "2026-12-14T12:54:37+00:00"
+   "last_seen": "2026-12-14T22:46:58+00:00"
   },
   {
    "id": "2df90c8004d3",
@@ -2787,7 +2846,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T12:06:26+00:00",
-   "last_seen": "2026-12-14T12:54:45+00:00"
+   "last_seen": "2026-12-14T22:47:11+00:00"
   },
   {
    "id": "b8f157e94c6f",
@@ -2897,7 +2956,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-03T09:08:14+00:00",
-   "last_seen": "2026-12-14T12:54:45+00:00"
+   "last_seen": "2026-12-14T22:47:47+00:00"
   },
   {
    "id": "faba6b9796f1",
@@ -2943,7 +3002,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-03T08:19:32+00:00",
-   "last_seen": "2026-12-14T12:55:36+00:00"
+   "last_seen": "2026-12-14T22:48:53+00:00"
   },
   {
    "id": "583743abf5ea",
@@ -2972,7 +3031,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T08:19:21+00:00",
-   "last_seen": "2026-12-14T12:55:32+00:00"
+   "last_seen": "2026-12-14T22:48:49+00:00"
   },
   {
    "id": "b6cf57f88831",
@@ -3042,7 +3101,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T08:18:53+00:00",
-   "last_seen": "2026-12-14T12:55:08+00:00"
+   "last_seen": "2026-12-14T22:48:14+00:00"
   },
   {
    "id": "5a4abaf86d57",
@@ -3147,7 +3206,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-03T08:17:06+00:00",
-   "last_seen": "2026-12-14T12:54:37+00:00"
+   "last_seen": "2026-12-14T22:47:05+00:00"
   },
   {
    "id": "030d75da7062",
@@ -3178,7 +3237,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T08:16:54+00:00",
-   "last_seen": "2026-12-14T12:53:49+00:00"
+   "last_seen": "2026-12-14T22:46:53+00:00"
   },
   {
    "id": "86db9dd7d9b4",
@@ -3317,7 +3376,7 @@
     "agency:os developpements ? notre client, un cabinet specialise en ia gene"
    ],
    "first_seen": "2026-12-01T17:40:57+00:00",
-   "last_seen": "2026-12-14T12:55:34+00:00"
+   "last_seen": "2026-12-14T22:48:51+00:00"
   },
   {
    "id": "2e4a232015c8",
@@ -3353,7 +3412,7 @@
     "agency:ees en entreprise ? notre client, un cabinet de conseil specialise"
    ],
    "first_seen": "2026-12-01T17:40:45+00:00",
-   "last_seen": "2026-12-14T12:55:34+00:00"
+   "last_seen": "2026-12-14T22:48:51+00:00"
   },
   {
    "id": "30417cc256f4",
@@ -3381,7 +3440,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-01T17:40:28+00:00",
-   "last_seen": "2026-12-14T12:55:18+00:00"
+   "last_seen": "2026-12-14T22:48:43+00:00"
   },
   {
    "id": "4c2fb2856f20",
@@ -3409,7 +3468,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-01T17:40:08+00:00",
-   "last_seen": "2026-12-14T12:55:10+00:00"
+   "last_seen": "2026-12-14T22:48:17+00:00"
   },
   {
    "id": "cbcf72cc1a63",
@@ -3440,7 +3499,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-01T07:47:07+00:00",
-   "last_seen": "2026-12-14T12:56:49+00:00"
+   "last_seen": "2026-12-14T22:50:13+00:00"
   },
   {
    "id": "9bbac215c65d",
@@ -3533,7 +3592,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-30T16:59:51+00:00",
-   "last_seen": "2026-12-14T12:55:16+00:00"
+   "last_seen": "2026-12-14T22:48:39+00:00"
   },
   {
    "id": "7713b33d8500",
@@ -3826,7 +3885,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-27T15:10:27+00:00",
-   "last_seen": "2026-12-14T12:55:19+00:00"
+   "last_seen": "2026-12-14T22:48:49+00:00"
   },
   {
    "id": "5d09cf875671",
@@ -3963,42 +4022,6 @@
    "salary": null,
    "first_seen": "2026-11-26T11:40:41+00:00",
    "last_seen": "2026-11-26T23:56:50+00:00"
-  },
-  {
-   "id": "60ec6babae6f",
-   "company": "Start People",
-   "title": "Data Scientist H/F Start People",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85887547.html",
-   "via": "HelloWork",
-   "zone": "Île-de-France",
-   "country": "France",
-   "contract": "CDI",
-   "experience": "1 an min. · junior",
-   "junior": true,
-   "published": "2026-11-26T00:05:11+00:00",
-   "seed": false,
-   "rv": 7,
-   "match": {
-    "score": 82,
-    "have": [
-     "python",
-     "sql",
-     "power bi",
-     "looker",
-     "excel",
-     "intelligence artificielle",
-     "tableaux de bord",
-     "business analyst",
-     "pricing"
-    ],
-    "missing": [
-     "tableau",
-     "statistiques"
-    ]
-   },
-   "salary": null,
-   "first_seen": "2026-11-26T01:01:35+00:00",
-   "last_seen": "2026-11-26T15:22:34+00:00"
   },
   {
    "id": "7e8223b08e11",
@@ -4367,7 +4390,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-23T16:03:29+00:00",
-   "last_seen": "2026-12-14T12:55:18+00:00"
+   "last_seen": "2026-12-14T22:48:40+00:00"
   },
   {
    "id": "6bbb75598ea6",
@@ -4457,7 +4480,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-22T01:24:33+00:00",
-   "last_seen": "2026-12-14T12:55:19+00:00"
+   "last_seen": "2026-12-14T22:48:45+00:00"
   },
   {
    "id": "a598dd04ac6b",
@@ -4526,7 +4549,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-21T13:32:11+00:00",
-   "last_seen": "2026-12-14T12:55:32+00:00"
+   "last_seen": "2026-12-14T22:48:49+00:00"
   },
   {
    "id": "a430f78976b4",
@@ -4612,7 +4635,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-20T22:16:27+00:00",
-   "last_seen": "2026-12-14T12:55:14+00:00"
+   "last_seen": "2026-12-14T22:48:25+00:00"
   },
   {
    "id": "d0a8297f90ef",
@@ -4861,7 +4884,7 @@
     "agency:te xr groupe est un cabinet de recrutement et une agence de travail temp"
    ],
    "first_seen": "2026-11-19T18:53:00+00:00",
-   "last_seen": "2026-12-14T12:55:34+00:00"
+   "last_seen": "2026-12-14T22:48:49+00:00"
   },
   {
    "id": "9c68fc8e8caf",
@@ -4898,7 +4921,7 @@
     "agency:te xr groupe est un cabinet de recrutement et une agence de travail temp"
    ],
    "first_seen": "2026-11-19T18:52:58+00:00",
-   "last_seen": "2026-12-14T12:55:34+00:00"
+   "last_seen": "2026-12-14T22:48:49+00:00"
   },
   {
    "id": "7d518775a9d3",
@@ -4930,7 +4953,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-19T18:52:42+00:00",
-   "last_seen": "2026-12-14T12:55:32+00:00"
+   "last_seen": "2026-12-14T22:48:49+00:00"
   },
   {
    "id": "5572a90eb073",
@@ -5845,7 +5868,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-14T18:47:18+00:00",
-   "last_seen": "2026-12-14T12:55:19+00:00"
+   "last_seen": "2026-12-14T22:48:49+00:00"
   },
   {
    "id": "13d63f3b52dc",
@@ -5903,7 +5926,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-14T18:47:00+00:00",
-   "last_seen": "2026-12-14T12:55:19+00:00"
+   "last_seen": "2026-12-14T22:48:45+00:00"
   },
   {
    "id": "61a8caa018a5",
@@ -6009,7 +6032,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-14T14:31:38+00:00",
-   "last_seen": "2026-12-14T12:55:18+00:00"
+   "last_seen": "2026-12-14T22:48:43+00:00"
   },
   {
    "id": "41cbcdba1165",
@@ -6058,7 +6081,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-14T14:31:18+00:00",
-   "last_seen": "2026-12-14T12:55:18+00:00"
+   "last_seen": "2026-12-14T22:48:43+00:00"
   },
   {
    "id": "f0a9dfd3fc4c",
@@ -6077,7 +6100,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-14T14:31:13+00:00",
-   "last_seen": "2026-12-14T12:55:18+00:00"
+   "last_seen": "2026-12-14T22:48:43+00:00"
   },
   {
    "id": "681d4db27c4d",
@@ -6187,7 +6210,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-14T14:30:44+00:00",
-   "last_seen": "2026-12-14T12:55:18+00:00"
+   "last_seen": "2026-12-14T22:48:40+00:00"
   },
   {
    "id": "5f95b3735f81",
@@ -6206,7 +6229,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-14T14:30:31+00:00",
-   "last_seen": "2026-12-14T12:55:18+00:00"
+   "last_seen": "2026-12-14T22:48:40+00:00"
   },
   {
    "id": "d427c42a954d",
@@ -6310,7 +6333,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-14T14:29:38+00:00",
-   "last_seen": "2026-12-14T12:55:16+00:00"
+   "last_seen": "2026-12-14T22:48:37+00:00"
   },
   {
    "id": "ca18f43a6208",
@@ -6340,7 +6363,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-14T14:29:37+00:00",
-   "last_seen": "2026-12-14T12:55:16+00:00"
+   "last_seen": "2026-12-14T22:48:37+00:00"
   },
   {
    "id": "5896d4044ebe",
@@ -6406,7 +6429,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-13T13:11:32+00:00",
-   "last_seen": "2026-12-14T12:55:45+00:00"
+   "last_seen": "2026-12-14T22:49:05+00:00"
   },
   {
    "id": "91b0fa8c2e39",
@@ -6585,7 +6608,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-09T13:58:33+00:00",
-   "last_seen": "2026-12-14T12:55:16+00:00"
+   "last_seen": "2026-12-14T22:48:34+00:00"
   },
   {
    "id": "46344461dce7",
@@ -6822,7 +6845,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-04T13:03:01+00:00",
-   "last_seen": "2026-12-14T12:55:16+00:00"
+   "last_seen": "2026-12-14T22:48:31+00:00"
   },
   {
    "id": "d64df06f428a",
@@ -6841,7 +6864,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-04T01:27:05+00:00",
-   "last_seen": "2026-12-14T12:55:14+00:00"
+   "last_seen": "2026-12-14T22:48:25+00:00"
   },
   {
    "id": "4d46820a66f9",
@@ -7287,7 +7310,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-01T21:48:36+00:00",
-   "last_seen": "2026-12-14T12:55:34+00:00"
+   "last_seen": "2026-12-14T22:48:51+00:00"
   },
   {
    "id": "30db7fd81f59",
@@ -7496,7 +7519,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-01T21:46:50+00:00",
-   "last_seen": "2026-12-14T12:55:34+00:00"
+   "last_seen": "2026-12-14T22:48:51+00:00"
   },
   {
    "id": "0cd6c2c7cff6",
@@ -7720,7 +7743,7 @@
    },
    "salary": null,
    "first_seen": "2026-10-30T19:04:28+00:00",
-   "last_seen": "2026-12-14T12:55:14+00:00"
+   "last_seen": "2026-12-14T22:48:25+00:00"
   },
   {
    "id": "34748263bec3",
