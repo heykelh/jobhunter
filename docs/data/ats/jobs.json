@@ -1,6 +1,197 @@
 {
- "updated": "2026-12-16T00:51:45+00:00",
+ "updated": "2026-12-16T15:46:31+00:00",
  "jobs": [
+  {
+   "id": "a0807f603a66",
+   "company": "Meritis",
+   "title": "Business Analyst Front Office - Equity (H/F)",
+   "url": "https://jobs.smartrecruiters.com/Meritis/744000167447378",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "?",
+   "experience": "1 an min. · junior",
+   "junior": true,
+   "published": "2026-12-16T14:39:13+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 100,
+    "have": [
+     "sql",
+     "spécifications",
+     "business analyst",
+     "anglais"
+    ],
+    "missing": []
+   },
+   "salary": null,
+   "first_seen": "2026-12-16T15:46:01+00:00",
+   "last_seen": "2026-12-16T15:46:01+00:00"
+  },
+  {
+   "id": "fd8d2855dd09",
+   "company": "Wavestone",
+   "title": "CTO, CIO & IA - Consultant·e Junior en Transformation Digitale – CTO/CIO Advisory - CDI",
+   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167454859",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "junior / débutant",
+   "junior": true,
+   "published": "2026-12-16T15:11:43+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": null,
+   "salary": null,
+   "first_seen": "2026-12-16T15:45:36+00:00",
+   "last_seen": "2026-12-16T15:45:36+00:00"
+  },
+  {
+   "id": "d4aebad7c0c9",
+   "company": "Wavestone",
+   "title": "Accompagner les Tech Leaders à l'ère de l'IA - Consultant·e Junior en Transformation Digitale - CDI",
+   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167454959",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "junior / débutant",
+   "junior": true,
+   "published": "2026-12-16T15:11:58+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 80,
+    "have": [
+     "aws",
+     "gouvernance",
+     "dashboard",
+     "pilotage"
+    ],
+    "missing": [
+     "gcp"
+    ]
+   },
+   "salary": null,
+   "first_seen": "2026-12-16T15:45:27+00:00",
+   "last_seen": "2026-12-16T15:45:27+00:00"
+  },
+  {
+   "id": "7ff8c21b0969",
+   "company": "Wavestone",
+   "title": "Cloud & IA - Consultant·e Junior en Transformation Digitale – CDI",
+   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167454741",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "junior / débutant",
+   "junior": true,
+   "published": "2026-12-16T15:12:10+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 100,
+    "have": [
+     "machine learning",
+     "intelligence artificielle",
+     "gouvernance",
+     "conformité"
+    ],
+    "missing": []
+   },
+   "salary": null,
+   "first_seen": "2026-12-16T15:45:26+00:00",
+   "last_seen": "2026-12-16T15:45:26+00:00"
+  },
+  {
+   "id": "4972eca42118",
+   "company": "Wavestone",
+   "title": "Plateformes digitales & IA - Consultant·e Junior en Transformation Digitale – CTO Advisory - CDI",
+   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167451453",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "junior / débutant",
+   "junior": true,
+   "published": "2026-12-16T15:13:01+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 50,
+    "have": [
+     "intelligence artificielle",
+     "gouvernance",
+     "pilotage"
+    ],
+    "missing": [
+     "azure",
+     "salesforce",
+     "dataiku"
+    ]
+   },
+   "salary": null,
+   "first_seen": "2026-12-16T15:45:24+00:00",
+   "last_seen": "2026-12-16T15:45:24+00:00"
+  },
+  {
+   "id": "1103617789f5",
+   "company": "Wavestone",
+   "title": "IA & Digital Workplace - Consultant·e Junior en Transformation Digitale - CTO Advisory – CDI",
+   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167452797",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "junior / débutant",
+   "junior": true,
+   "published": "2026-12-16T15:13:15+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 100,
+    "have": [
+     "machine learning",
+     "intelligence artificielle",
+     "pilotage"
+    ],
+    "missing": []
+   },
+   "salary": null,
+   "first_seen": "2026-12-16T15:45:22+00:00",
+   "last_seen": "2026-12-16T15:45:22+00:00"
+  },
+  {
+   "id": "4ee1cc1f287d",
+   "company": "Wavestone",
+   "title": "IA & SI – Consultant·e Junior - CTO Advisory - CDI",
+   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167455879",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "junior / débutant",
+   "junior": true,
+   "published": "2026-12-16T15:13:42+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 100,
+    "have": [
+     "intelligence artificielle",
+     "gouvernance",
+     "rgpd",
+     "ai act"
+    ],
+    "missing": []
+   },
+   "salary": null,
+   "first_seen": "2026-12-16T15:45:21+00:00",
+   "last_seen": "2026-12-16T15:45:21+00:00"
+  },
   {
    "id": "6ccd91d3655d",
    "company": "Wavestone",
@@ -18,7 +209,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-10T21:20:47+00:00",
-   "last_seen": "2026-12-16T00:51:14+00:00"
+   "last_seen": "2026-12-16T15:45:36+00:00"
   },
   {
    "id": "e5d8e6bfc51a",
@@ -54,7 +245,7 @@
    "ghost": {
     "score": 3,
     "reasons": [
-     "en ligne depuis 594 jours (depuis le 30/04/2025)",
+     "en ligne depuis 595 jours (depuis le 30/04/2025)",
      "cabinet qui cache son client « pour l'un de nos clients, acteur majeur dans le monde »"
     ],
     "reposts": 0,
@@ -125,7 +316,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T12:52:59+00:00",
-   "last_seen": "2026-12-16T00:51:21+00:00"
+   "last_seen": "2026-12-16T15:45:41+00:00"
   },
   {
    "id": "eeb9e55d858b",
@@ -164,7 +355,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T12:52:58+00:00",
-   "last_seen": "2026-12-16T00:51:21+00:00"
+   "last_seen": "2026-12-16T15:45:41+00:00"
   },
   {
    "id": "7d0e19a4a0d4",
@@ -200,7 +391,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T12:52:47+00:00",
-   "last_seen": "2026-12-16T00:51:21+00:00"
+   "last_seen": "2026-12-16T15:45:41+00:00"
   },
   {
    "id": "0849716027ed",
@@ -219,7 +410,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-09T12:52:41+00:00",
-   "last_seen": "2026-12-16T00:51:21+00:00"
+   "last_seen": "2026-12-16T15:45:41+00:00"
   },
   {
    "id": "4657c6eaf421",
@@ -238,7 +429,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-09T12:52:40+00:00",
-   "last_seen": "2026-12-16T00:51:21+00:00"
+   "last_seen": "2026-12-16T15:45:41+00:00"
   },
   {
    "id": "dc844c0bc9a7",
@@ -274,7 +465,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T12:52:31+00:00",
-   "last_seen": "2026-12-16T00:51:21+00:00"
+   "last_seen": "2026-12-16T15:45:41+00:00"
   },
   {
    "id": "a31d2f331128",
@@ -333,7 +524,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T12:52:00+00:00",
-   "last_seen": "2026-12-16T00:51:14+00:00",
+   "last_seen": "2026-12-16T15:45:36+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
@@ -374,11 +565,11 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T12:51:55+00:00",
-   "last_seen": "2026-12-16T00:51:14+00:00",
+   "last_seen": "2026-12-16T15:45:36+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 139 jours (depuis le 29/07/2026)"
+     "en ligne depuis 140 jours (depuis le 29/07/2026)"
     ],
     "reposts": 0,
     "since": "2026-07-29"
@@ -422,11 +613,11 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T12:51:54+00:00",
-   "last_seen": "2026-12-16T00:51:14+00:00",
+   "last_seen": "2026-12-16T15:45:36+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 98 jours (depuis le 08/09/2026)"
+     "en ligne depuis 99 jours (depuis le 08/09/2026)"
     ],
     "reposts": 0,
     "since": "2026-09-08"
@@ -467,7 +658,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T12:51:47+00:00",
-   "last_seen": "2026-12-16T00:51:14+00:00"
+   "last_seen": "2026-12-16T15:45:36+00:00"
   },
   {
    "id": "222a0d77024e",
@@ -494,7 +685,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T12:51:29+00:00",
-   "last_seen": "2026-12-16T00:51:14+00:00"
+   "last_seen": "2026-12-16T15:45:36+00:00"
   },
   {
    "id": "a77852bfd8dc",
@@ -521,7 +712,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T12:51:25+00:00",
-   "last_seen": "2026-12-16T00:51:14+00:00"
+   "last_seen": "2026-12-16T15:45:36+00:00"
   },
   {
    "id": "d70d1fadbe71",
@@ -711,7 +902,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T08:15:17+00:00",
-   "last_seen": "2026-12-16T00:51:14+00:00"
+   "last_seen": "2026-12-16T15:45:36+00:00"
   },
   {
    "id": "337ecbe4828d",
@@ -1860,11 +2051,11 @@
    },
    "salary": null,
    "first_seen": "2026-11-22T00:47:13+00:00",
-   "last_seen": "2026-12-16T00:50:53+00:00",
+   "last_seen": "2026-12-16T15:44:58+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 2044 jours (depuis le 11/05/2021)"
+     "en ligne depuis 2045 jours (depuis le 11/05/2021)"
     ],
     "reposts": 0,
     "since": "2021-05-11"
@@ -1995,11 +2186,11 @@
    },
    "salary": null,
    "first_seen": "2026-11-21T22:59:54+00:00",
-   "last_seen": "2026-12-16T00:51:14+00:00",
+   "last_seen": "2026-12-16T15:45:36+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 371 jours (depuis le 09/12/2025)"
+     "en ligne depuis 372 jours (depuis le 09/12/2025)"
     ],
     "reposts": 0,
     "since": "2025-12-09"
@@ -2049,11 +2240,11 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-21T22:59:32+00:00",
-   "last_seen": "2026-12-16T00:51:14+00:00",
+   "last_seen": "2026-12-16T15:45:36+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 209 jours (depuis le 20/05/2026)"
+     "en ligne depuis 210 jours (depuis le 20/05/2026)"
     ],
     "reposts": 0,
     "since": "2026-05-20"
@@ -2076,11 +2267,11 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-21T22:59:29+00:00",
-   "last_seen": "2026-12-16T00:51:14+00:00",
+   "last_seen": "2026-12-16T15:45:36+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 183 jours (depuis le 15/06/2026)"
+     "en ligne depuis 184 jours (depuis le 15/06/2026)"
     ],
     "reposts": 0,
     "since": "2026-06-15"
@@ -2111,7 +2302,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-21T22:59:14+00:00",
-   "last_seen": "2026-12-16T00:51:14+00:00"
+   "last_seen": "2026-12-16T15:45:36+00:00"
   },
   {
    "id": "e2a0f1985c3a",
@@ -2306,7 +2497,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-21T22:58:48+00:00",
-   "last_seen": "2026-12-16T00:51:14+00:00"
+   "last_seen": "2026-12-16T15:45:36+00:00"
   }
  ]
 }
