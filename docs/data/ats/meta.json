@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:46:31+00:00",
+ "updated": "2026-12-16T23:19:44+00:00",
  "keywords": [
   "data",
   "analyst",
@@ -63,11 +63,10 @@
   "Saxo Bank"
  ],
  "ai": {
-  "ok": 10,
+  "ok": 7,
   "errors": 0,
   "last_error": "",
   "model": "openai/gpt-oss-120b",
-  "waits": 1,
-  "at": "2026-12-16T15:46:31+00:00"
+  "at": "2026-12-16T23:19:44+00:00"
  }
 }
