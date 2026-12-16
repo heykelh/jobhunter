@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T08:56:33+00:00",
+ "updated": "2026-12-16T21:41:53+00:00",
  "companies": {
   "SEEK": {
-   "checked_at": "2026-12-16T08:56:16+00:00",
+   "checked_at": "2026-12-16T21:41:36+00:00",
    "error": "RuntimeError: https://www.seek.co.nz/api/jobsearch/v5/search [data analyst/1] → HTTPError: 403 Client Error: Forbidden for url: https://www.seek.co.nz/api/jobsearch/v5/search?siteKey=NZ-Main&where=All+New+Zealan",
    "warnings": [
     "https://www.seek.co.nz/api/jobsearch/v5/search [data analyst/1] → HTTPError: 403 Client Error: Forbidden for url: https://www.seek.co.nz/api/jobsearch/v5/search?siteKey=NZ-Main&where=All+New+Zealan",
@@ -16,76 +16,76 @@
    "kept_this_run": 0,
    "status": "erreur",
    "last_ok": "2026-12-15T14:40:17+00:00",
-   "failures": 1
+   "failures": 2
   },
   "Accor Pacific": {
-   "checked_at": "2026-12-16T08:56:25+00:00",
+   "checked_at": "2026-12-16T21:41:45+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-16T08:56:25+00:00",
+   "last_ok": "2026-12-16T21:41:45+00:00",
    "failures": 0
   },
   "Deloitte NZ": {
-   "checked_at": "2026-12-16T08:56:25+00:00",
+   "checked_at": "2026-12-16T21:41:45+00:00",
    "error": "",
    "warnings": [],
    "links_found": 11,
    "keyword_matches": 11,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-16T08:56:27+00:00",
+   "last_ok": "2026-12-16T21:41:47+00:00",
    "failures": 0
   },
   "Contact Energy": {
-   "checked_at": "2026-12-16T08:56:27+00:00",
+   "checked_at": "2026-12-16T21:41:47+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-16T08:56:28+00:00",
+   "last_ok": "2026-12-16T21:41:48+00:00",
    "failures": 0
   },
   "University of Auckland": {
-   "checked_at": "2026-12-16T08:56:28+00:00",
+   "checked_at": "2026-12-16T21:41:48+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-16T08:56:30+00:00",
+   "last_ok": "2026-12-16T21:41:50+00:00",
    "failures": 0
   },
   "AsureQuality": {
-   "checked_at": "2026-12-16T08:56:30+00:00",
+   "checked_at": "2026-12-16T21:41:50+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-16T08:56:31+00:00",
+   "last_ok": "2026-12-16T21:41:51+00:00",
    "failures": 0
   },
   "Hato Hone St John": {
-   "checked_at": "2026-12-16T08:56:31+00:00",
+   "checked_at": "2026-12-16T21:41:51+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-16T08:56:33+00:00",
+   "last_ok": "2026-12-16T21:41:53+00:00",
    "failures": 0
   },
   "Pernod Ricard Winemakers NZ": {
-   "checked_at": "2026-12-16T08:55:37+00:00",
+   "checked_at": "2026-12-16T21:40:58+00:00",
    "error": "Workday a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "status": "en attente",
@@ -96,7 +96,7 @@
    "failures": 0
   },
   "PwC New Zealand": {
-   "checked_at": "2026-12-16T08:56:06+00:00",
+   "checked_at": "2026-12-16T21:41:27+00:00",
    "error": "Workday (wd3) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "status": "en attente",
@@ -107,14 +107,14 @@
    "failures": 0
   },
   "Te Whatu Ora (Health NZ)": {
-   "checked_at": "2026-12-16T08:56:06+00:00",
+   "checked_at": "2026-12-16T21:41:27+00:00",
    "error": "",
    "warnings": [],
    "status": "ok",
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
-   "last_ok": "2026-12-16T08:56:16+00:00",
+   "last_ok": "2026-12-16T21:41:36+00:00",
    "failures": 0
   }
  }
