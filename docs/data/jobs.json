@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-16T15:41:02+00:00",
+ "updated": "2026-12-16T23:05:30+00:00",
  "jobs": [
+  {
+   "id": "e767fc0aa035",
+   "company": "TotalEnergies",
+   "title": "CDD – Post-doctorant IA & Mathématiques Appliquées pour la Prévision Météorologique Long Terme (H/F/X)",
+   "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/CDD-Post-doctorant-IA-Math-matiques-Appliqu-es-pour-la-Pr-vision-M-t-orologique-Long-Terme-H-F-X/82932",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDD",
+   "experience": "débutant accepté",
+   "junior": false,
+   "published": "2026-12-16",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 50,
+    "have": [
+     "python",
+     "machine learning",
+     "intelligence artificielle",
+     "anglais"
+    ],
+    "missing": [
+     "modélisation",
+     "statistiques",
+     "prévision",
+     "pytorch"
+    ]
+   },
+   "salary": null,
+   "first_seen": "2026-12-16T23:01:47+00:00",
+   "last_seen": "2026-12-16T23:01:47+00:00"
+  },
+  {
+   "id": "72e582ab0685",
+   "company": "Société Générale",
+   "title": "Analyste quantitatif - Modélisation risque de crédit et risques non financiers",
+   "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-quantitatif-modelisation-risque-de-credit-et-risques-non-financiers-26000GDQ-fr",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "1 an min. · junior",
+   "junior": true,
+   "published": "2026-12-16",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 50,
+    "have": [
+     "python",
+     "conformité",
+     "pilotage"
+    ],
+    "missing": [
+     "sas",
+     "modélisation",
+     "statistiques"
+    ]
+   },
+   "salary": null,
+   "first_seen": "2026-12-16T22:53:30+00:00",
+   "last_seen": "2026-12-16T22:53:30+00:00"
+  },
   {
    "id": "bbe5806c410f",
    "company": "Société Générale",
@@ -29,7 +93,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-16T15:28:32+00:00",
-   "last_seen": "2026-12-16T15:28:32+00:00"
+   "last_seen": "2026-12-16T22:53:28+00:00"
   },
   {
    "id": "805186f24421",
@@ -62,7 +126,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-15T22:31:09+00:00",
-   "last_seen": "2026-12-16T15:28:32+00:00"
+   "last_seen": "2026-12-16T22:53:30+00:00"
   },
   {
    "id": "425f687e78f4",
@@ -81,7 +145,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-11T16:38:07+00:00",
-   "last_seen": "2026-12-16T15:33:15+00:00"
+   "last_seen": "2026-12-16T22:57:59+00:00"
   },
   {
    "id": "f7f3faec7085",
@@ -148,7 +212,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-10T21:25:51+00:00",
-   "last_seen": "2026-12-16T15:26:46+00:00"
+   "last_seen": "2026-12-16T22:51:43+00:00"
   },
   {
    "id": "aeb1c5b446d4",
@@ -187,7 +251,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T17:57:53+00:00",
-   "last_seen": "2026-12-16T15:26:46+00:00"
+   "last_seen": "2026-12-16T22:51:43+00:00"
   },
   {
    "id": "5302241d3a7d",
@@ -231,7 +295,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T17:57:47+00:00",
-   "last_seen": "2026-12-16T15:26:46+00:00"
+   "last_seen": "2026-12-16T22:51:43+00:00"
   },
   {
    "id": "909d974c267e",
@@ -284,7 +348,7 @@
     "pool:e profils inscrits dans notre talent community . aucune decision finale n'es"
    ],
    "first_seen": "2026-12-09T02:09:51+00:00",
-   "last_seen": "2026-12-16T15:38:45+00:00",
+   "last_seen": "2026-12-16T23:03:09+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
@@ -319,7 +383,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T01:56:38+00:00",
-   "last_seen": "2026-12-16T15:26:16+00:00"
+   "last_seen": "2026-12-16T22:51:13+00:00"
   },
   {
    "id": "01a14fbeb4c1",
@@ -356,7 +420,7 @@
     "pool:ues et metiers. proactivite : anticiper les besoins en scalabilite et reduire la"
    ],
    "first_seen": "2026-12-09T01:55:05+00:00",
-   "last_seen": "2026-12-16T15:24:47+00:00",
+   "last_seen": "2026-12-16T22:49:51+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
@@ -393,7 +457,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-07T16:47:33+00:00",
-   "last_seen": "2026-12-16T15:32:04+00:00"
+   "last_seen": "2026-12-16T22:56:49+00:00"
   },
   {
    "id": "90de972876a6",
@@ -459,7 +523,7 @@
    },
    "salary": null,
    "first_seen": "2026-11-25T23:25:31+00:00",
-   "last_seen": "2026-12-16T15:32:04+00:00"
+   "last_seen": "2026-12-16T22:56:49+00:00"
   },
   {
    "id": "828791575f90",
@@ -513,7 +577,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-23T14:44:21+00:00",
-   "last_seen": "2026-12-16T15:37:31+00:00"
+   "last_seen": "2026-12-16T23:02:10+00:00"
   },
   {
    "id": "f6657b237620",
@@ -1211,7 +1275,7 @@
    "published": "2026-10-12",
    "seed": false,
    "first_seen": "2026-10-23T14:25:55+00:00",
-   "last_seen": "2026-12-16T15:37:08+00:00",
+   "last_seen": "2026-12-16T23:01:47+00:00",
    "country": "France",
    "rv": 9,
    "match": {
