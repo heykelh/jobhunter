@@ -1,72 +1,70 @@
 {
- "updated": "2026-12-16T23:29:49+00:00",
+ "updated": "2026-12-17T11:48:07+00:00",
  "companies": {
   "HelloWork": {
-   "checked_at": "2026-12-16T23:27:34+00:00",
+   "checked_at": "2026-12-17T11:45:41+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 405,
-   "keyword_matches": 344,
-   "kept_this_run": 1,
+   "links_found": 408,
+   "keyword_matches": 346,
+   "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-16T23:28:12+00:00",
+   "last_ok": "2026-12-17T11:46:22+00:00",
    "failures": 0
   },
   "jobs.ch": {
-   "checked_at": "2026-12-16T23:28:51+00:00",
+   "checked_at": "2026-12-17T11:47:01+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 272,
-   "keyword_matches": 122,
-   "kept_this_run": 1,
+   "links_found": 274,
+   "keyword_matches": 123,
+   "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-16T23:29:19+00:00",
+   "last_ok": "2026-12-17T11:47:31+00:00",
    "failures": 0
   },
   "jobup.ch": {
-   "checked_at": "2026-12-16T23:29:19+00:00",
+   "checked_at": "2026-12-17T11:47:31+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 259,
+   "links_found": 255,
    "keyword_matches": 111,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-16T23:29:48+00:00",
+   "last_ok": "2026-12-17T11:48:06+00:00",
    "failures": 0
   },
   "HelloWork (Transavia, RATP, ADP)": {
-   "checked_at": "2026-12-16T23:28:36+00:00",
+   "checked_at": "2026-12-17T11:46:46+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 200,
+   "links_found": 202,
    "keyword_matches": 3,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-16T23:28:51+00:00",
+   "last_ok": "2026-12-17T11:47:01+00:00",
    "failures": 0
   },
   "Welcome to the Jungle": {
-   "checked_at": "2026-12-16T23:27:34+00:00",
-   "error": "RuntimeError: Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)",
-   "warnings": [
-    "Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)"
-   ],
-   "links_found": 0,
-   "keyword_matches": 0,
-   "status": "erreur",
-   "failures": 2,
-   "kept_this_run": 2,
-   "last_ok": "2026-12-16T12:24:40+00:00"
-  },
-  "HelloWork (ferroviaire et ingénierie)": {
-   "checked_at": "2026-12-16T23:28:12+00:00",
+   "checked_at": "2026-12-17T11:44:17+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 232,
+   "links_found": 914,
+   "keyword_matches": 914,
+   "status": "ok",
+   "failures": 0,
+   "kept_this_run": 4,
+   "last_ok": "2026-12-17T11:45:41+00:00"
+  },
+  "HelloWork (ferroviaire et ingénierie)": {
+   "checked_at": "2026-12-17T11:46:22+00:00",
+   "error": "",
+   "warnings": [],
+   "links_found": 233,
    "keyword_matches": 7,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-16T23:28:36+00:00",
+   "last_ok": "2026-12-17T11:46:46+00:00",
    "failures": 0
   }
  }
