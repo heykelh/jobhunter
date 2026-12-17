@@ -62,11 +62,11 @@
  ],
  "sequence": {
   "EDF / Enedis": {
-   "last": 189161,
-   "empty_runs": 1
+   "last": 189666,
+   "empty_runs": 0
   },
   "SNCF (nouvelles offres)": {
-   "last": 899940,
+   "last": 899942,
    "empty_runs": 0
   }
  },
