@@ -214,7 +214,24 @@ def run(argv=None) -> int:
     seeded_summary: list[str] = []
     diagnose: dict = {}
     progress.emit(state="start", companies=[c["name"] for c in companies], n=len(companies))
+    # Garde-fou : une source qui bloque (site qui ne répond plus) ne doit pas faire dépasser le délai de
+    #  GitHub (55 min), sinon le passage est tué et rien n'est publié. Au-delà du budget + 6 min, on arrête
+    #  la source en cours, on la met en fin de file et on publie ce qui a été trouvé.
+    import signal
+
+    class TimeUp(BaseException):
+        pass
+
+    def _time_up(*_):
+        raise TimeUp()
+
+    hard = int(60 * (float(cfg.get("time_budget_minutes", 38)) + 6))
+    if not args.diagnose and hasattr(signal, "SIGALRM"):
+        signal.signal(signal.SIGALRM, _time_up)
+        signal.alarm(hard)
+    name = ""
     try:
+      try:
         for i, comp in enumerate(companies):
             name = comp["name"]
             if not args.diagnose and time.monotonic() > deadline:
@@ -419,7 +436,16 @@ def run(argv=None) -> int:
             store.health[name] = h
             progress.emit(state="company", company=name, i=i + 1, n=len(companies), status=h.get("status"),
                           links=h.get("links_found", 0), kept=h.get("kept_this_run", 0), error=(h.get("error") or "")[:160])
+      except TimeUp:
+        log.error("⏱ %s bloque le passage (plus de %d min au total) : arrêtée, lue en dernier la prochaine fois", name, hard // 60)
+        store.health[name] = dict(store.health.get(name, {}), checked_at=now(), status="erreur",
+                                  error="le site ne répond plus assez vite : lecture arrêtée pour ne pas bloquer le passage",
+                                  failures=store.health.get(name, {}).get("failures", 0) + 1)
+        if name in all_names:
+            store.state["next_company"] = (all_names.index(name) + 1) % len(all_names)
     finally:
+        if hasattr(signal, "SIGALRM"):
+            signal.alarm(0)
         fetcher.close()
 
     if args.diagnose:
