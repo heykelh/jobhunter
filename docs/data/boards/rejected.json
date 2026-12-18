@@ -1,6 +1,526 @@
 {
- "updated": "2026-12-18T22:44:23+00:00",
+ "updated": "2026-12-18T22:54:08+00:00",
  "items": [
+  {
+   "id": "068a4af073d6",
+   "company": "HelloWork (ferroviaire et ingénierie)",
+   "title": "Business Analyst H/F Akkodis",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86514374.html",
+   "reason": "expérience non précisée (ni sur la fiche, ni par l'IA)",
+   "at": "2026-12-18T22:53:01+00:00"
+  },
+  {
+   "id": "fcd85393a373",
+   "company": "Welcome to the Jungle",
+   "title": "Data Science Engineer",
+   "url": "https://www.welcometothejungle.com/fr/companies/fetcherr/jobs/data-science-engineer_miami_4kik5d3d",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:52:12+00:00"
+  },
+  {
+   "id": "5338bb8627b4",
+   "company": "Welcome to the Jungle",
+   "title": "Architecte Transformation AI FIRST – Stratégie & Architecture - Services Financiers – Le Mans",
+   "url": "https://www.welcometothejungle.com/fr/companies/sopra-steria/jobs/architecte-transformation-ai-first-strategie-architecture-services-financiers-le-mans_le-mans",
+   "reason": "titre exclu (architecte)",
+   "at": "2026-12-18T22:52:12+00:00"
+  },
+  {
+   "id": "d16334981834",
+   "company": "Welcome to the Jungle",
+   "title": "Architecte Transformation AI FIRST – Stratégie & Architecture – Services Financiers - Ile de France",
+   "url": "https://www.welcometothejungle.com/fr/companies/sopra-steria/jobs/architecte-transformation-ai-first-strategie-architecture-services-financiers-ile-de-france_paris",
+   "reason": "titre exclu (architecte)",
+   "at": "2026-12-18T22:52:12+00:00"
+  },
+  {
+   "id": "4f7de06e9c3f",
+   "company": "Welcome to the Jungle",
+   "title": "Tech Lead AI FIRST - Services Financiers - Ile-de-France",
+   "url": "https://www.welcometothejungle.com/fr/companies/sopra-steria/jobs/tech-lead-ai-first-services-financiers-ile-de-france_paris",
+   "reason": "titre exclu (lead)",
+   "at": "2026-12-18T22:52:12+00:00"
+  },
+  {
+   "id": "ec9811e1fd06",
+   "company": "Welcome to the Jungle",
+   "title": "Tech Lead AI FIRST - Services Financiers - Le Mans",
+   "url": "https://www.welcometothejungle.com/fr/companies/sopra-steria/jobs/tech-lead-ai-first-services-financiers-le-mans_le-mans",
+   "reason": "titre exclu (lead)",
+   "at": "2026-12-18T22:52:12+00:00"
+  },
+  {
+   "id": "6de402cd9a86",
+   "company": "Welcome to the Jungle",
+   "title": "STAGE – Ingénieur en IA Agentique – LLM pour l'orchestration adaptive d'agents IA et la modélisation d'affordances par des ontologies (H/F) – 6 mois",
+   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/stage-ingenieur-en-ia-agentique-llm-pour-l-orchestration-adaptive-d-agents-ia-et-la-modelisation-d-affordances-par-des-ontologies-h-f-6-mois_palaiseau",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-18T22:52:12+00:00"
+  },
+  {
+   "id": "d8409950135c",
+   "company": "Welcome to the Jungle",
+   "title": "STAGE - Ingénieur IA & Développement Logiciel (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/stage-ingenieur-ia-developpement-logiciel-h-f_la-ferte-saint-aubin",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-18T22:52:12+00:00"
+  },
+  {
+   "id": "8716cd495aca",
+   "company": "Welcome to the Jungle",
+   "title": "STAGE - Ingénieur IA Générative appliquée à l'Automatisation des Tests Logiciels - F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/stage-ingenieur-ia-generative-appliquee-a-l-automatisation-des-tests-logiciels-h-f-f-h_bordeaux",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-18T22:52:12+00:00"
+  },
+  {
+   "id": "a68d1739b69e",
+   "company": "Welcome to the Jungle",
+   "title": "STAGE – Développeur solution Web / IA (Solution offres et projets) – F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/stage-developpeur-solution-web-ia-solution-offres-et-projets-f-h_massy",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-18T22:52:12+00:00"
+  },
+  {
+   "id": "2818a1bec202",
+   "company": "Welcome to the Jungle",
+   "title": "STAGE – Ingénieur en IA Générative – LLM/VLMs et graphes de connaissances pour la fusion et l’exploitation de données multi-modales (H/F) – 6 mois",
+   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/stage-ingenieur-en-ia-generative-llm-vlms-et-graphes-de-connaissances-pour-la-fusion-et-l-exploitation-de-donnees-multi-modales-h-f-6-mois_palaiseau",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-18T22:52:12+00:00"
+  },
+  {
+   "id": "66713e27aa3d",
+   "company": "Welcome to the Jungle",
+   "title": "Stage – Ingénieur Systèmes & Outil IA – (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/stage-ingenieur-systemes-outil-ia-h-f_cannes",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-18T22:52:12+00:00"
+  },
+  {
+   "id": "8ec394d4e2ba",
+   "company": "Welcome to the Jungle",
+   "title": "STAGE - Ingénieur IA pour la Vérification de Logiciels Critiques – F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/stage-ingenieur-ia-pour-la-verification-de-logiciels-critiques-f-h_toulouse",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-18T22:52:12+00:00"
+  },
+  {
+   "id": "09edab39ab62",
+   "company": "Welcome to the Jungle",
+   "title": "Consultant Transformartion IA Sénior (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/consultant-transformartion-ia-senior-h-f_velizy-villacoublay",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-18T22:52:12+00:00"
+  },
+  {
+   "id": "39e3fb12493d",
+   "company": "Welcome to the Jungle",
+   "title": "STAGE - Ingénieur Développement logiciel & IA - Conception d'une plateforme de gestion des exigences aéronautiques - F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/stage-ingenieur-developpement-logiciel-ia-conception-d-une-plateforme-de-gestion-des-exigences-aeronautiques-f-h_toulouse",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-18T22:52:12+00:00"
+  },
+  {
+   "id": "0ca3ebc841b3",
+   "company": "Welcome to the Jungle",
+   "title": "STAGE - Ingénieur Déploiement d’Agents IA en Environnement Contraint - F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/stage-ingenieur-deploiement-d-agents-ia-en-environnement-contraint-f-h_cholet-2",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-18T22:52:12+00:00"
+  },
+  {
+   "id": "9078ae231912",
+   "company": "Welcome to the Jungle",
+   "title": "Deal Desk Analyst (West Coast)",
+   "url": "https://www.welcometothejungle.com/fr/companies/cyera/jobs/deal-desk-analyst-west-coast_new-york_q5lmexr7",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:52:11+00:00"
+  },
+  {
+   "id": "015ed00e9ee7",
+   "company": "Welcome to the Jungle",
+   "title": "Deal Desk Analyst",
+   "url": "https://www.welcometothejungle.com/fr/companies/pointclickcare/jobs/deal-desk-analyst_us_trflrv7j",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:52:09+00:00"
+  },
+  {
+   "id": "651c4a0bf493",
+   "company": "Welcome to the Jungle",
+   "title": "Deal Desk Analyst (EMEA)",
+   "url": "https://www.welcometothejungle.com/fr/companies/cyera/jobs/deal-desk-analyst-emea_london_ufgmyqhr",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:52:08+00:00"
+  },
+  {
+   "id": "cee572c9368a",
+   "company": "Welcome to the Jungle",
+   "title": "Staff Compensation Analyst",
+   "url": "https://www.welcometothejungle.com/fr/companies/mozilla/jobs/staff-compensation-analyst_london_jysn4727",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:52:06+00:00"
+  },
+  {
+   "id": "aa8df45ed9b2",
+   "company": "Welcome to the Jungle",
+   "title": "Financial Analyst (Commercial)",
+   "url": "https://www.welcometothejungle.com/fr/companies/cohere-health/jobs/financial-analyst-commercial_us_art7jeig",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:52:04+00:00"
+  },
+  {
+   "id": "ea0d63d90339",
+   "company": "Welcome to the Jungle",
+   "title": "Founding Data Scientist (Capacity & Pricing Optimization)",
+   "url": "https://www.welcometothejungle.com/fr/companies/fireworks-ai/jobs/founding-data-scientist-capacity-pricing-optimization_us_3eaqb4b4",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:52:03+00:00"
+  },
+  {
+   "id": "3dc7dc9e6cd8",
+   "company": "Welcome to the Jungle",
+   "title": "Algorithmic Pricing Analyst",
+   "url": "https://www.welcometothejungle.com/fr/companies/ki/jobs/algorithmic-pricing-analyst_london_bpfiygh5",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:52:01+00:00"
+  },
+  {
+   "id": "919ac1f76b39",
+   "company": "Welcome to the Jungle",
+   "title": "Pricing Analyst",
+   "url": "https://www.welcometothejungle.com/fr/companies/policy-expert/jobs/pricing-analyst_london_PE_l8rLeoV",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:52:00+00:00"
+  },
+  {
+   "id": "feff0a2d69f8",
+   "company": "Welcome to the Jungle",
+   "title": "Talent Pool - Actuaire (Pricing / Profitability)",
+   "url": "https://www.welcometothejungle.com/fr/companies/seyna/jobs/talent-pool-actuaire-pricing-profitability_paris",
+   "reason": "expérience non précisée (ni sur la fiche, ni par l'IA)",
+   "at": "2026-12-18T22:51:59+00:00"
+  },
+  {
+   "id": "b951c633e26b",
+   "company": "Welcome to the Jungle",
+   "title": "Risk Pricing Analyst",
+   "url": "https://www.welcometothejungle.com/fr/companies/policy-expert/jobs/risk-pricing-analyst_london",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:51:57+00:00"
+  },
+  {
+   "id": "c57c3c183ad5",
+   "company": "Welcome to the Jungle",
+   "title": "Data Scientist - Projets Pricing & Segmentation | Practice IA",
+   "url": "https://www.welcometothejungle.com/fr/companies/margo/jobs/data-scientist-projets-pricing-segmentation-practice-ia-margo_paris",
+   "reason": "expérience demandée ≥ 3 ans (lu par l'IA) « Expérience en projets industriels à grande échelle, idéalement avec des équipes pluridisciplinaires »",
+   "at": "2026-12-18T22:51:55+00:00"
+  },
+  {
+   "id": "a1bc37724433",
+   "company": "Welcome to the Jungle",
+   "title": "Staff Data Scientist (Pricing)",
+   "url": "https://www.welcometothejungle.com/fr/companies/sofi/jobs/staff-data-scientist-pricing_us_qfbknc23",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:51:55+00:00"
+  },
+  {
+   "id": "af1c59a2e4cb",
+   "company": "Welcome to the Jungle",
+   "title": "Contrôleur/ Contrôleuse de Gestion Matières Premières & Pricing",
+   "url": "https://www.welcometothejungle.com/fr/companies/lesieur/jobs/controleur-de-gestion-matieres-premieres_paris",
+   "reason": "expérience demandée ≥ 3 ans (lu par l'IA) « Une expérience de 3 à 5 ans environ en contrôle de gestion, idéalement dans un environnement industriel ou agr »",
+   "at": "2026-12-18T22:51:53+00:00"
+  },
+  {
+   "id": "34e71d29c1e4",
+   "company": "Welcome to the Jungle",
+   "title": "Test and DevOps Automation Engineer (Fixed Income Pricing and Analytics)",
+   "url": "https://www.welcometothejungle.com/fr/companies/deutsche-bank/jobs/test-and-devops-automation-engineer-fixed-income-pricing-and-analytics_field_krui5dny",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:51:51+00:00"
+  },
+  {
+   "id": "c3198b610659",
+   "company": "Welcome to the Jungle",
+   "title": "Revenue Strategy & Operations (AI Natives, AI Strategics, Labs)",
+   "url": "https://www.welcometothejungle.com/fr/companies/baseten/jobs/revenue-strategy-operations-ai-natives-ai-strategics-labs_us_pglwjj5m",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:51:50+00:00"
+  },
+  {
+   "id": "da1e0671ddee",
+   "company": "Welcome to the Jungle",
+   "title": "Revenue Operations Analyst",
+   "url": "https://www.welcometothejungle.com/fr/companies/navan/jobs/revenue-operations-analyst_austin_hq3uxagu",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:51:48+00:00"
+  },
+  {
+   "id": "dd2a385fb1c1",
+   "company": "Welcome to the Jungle",
+   "title": "Revenue Operations Analyst",
+   "url": "https://www.welcometothejungle.com/fr/companies/navan/jobs/revenue-operations-analyst_new-york_yta5vfkv",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:51:47+00:00"
+  },
+  {
+   "id": "dbd3456cacda",
+   "company": "Welcome to the Jungle",
+   "title": "Revenue Operations Analyst",
+   "url": "https://www.welcometothejungle.com/fr/companies/transfr/jobs/revenue-operations-analyst_us_ga67t36k",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:51:45+00:00"
+  },
+  {
+   "id": "6b96a52d03da",
+   "company": "Welcome to the Jungle",
+   "title": "Responsable Revenue Management Stratégie Commerciale, CDI, H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/pepsico/jobs/responsable-revenue-management-strategie-commerciale-cdi-h-f_colombes",
+   "reason": "expérience demandée ≥ 7 ans « colombes ile-de-france france · cdi · experience minimum 7.0 ans colombes · cdi horizons 1-2 : strategie op »",
+   "at": "2026-12-18T22:51:44+00:00"
+  },
+  {
+   "id": "0164abf91eb6",
+   "company": "Welcome to the Jungle",
+   "title": "Commercial/Enterprise Account Executive (Partner Cloud, PRM, & Channel Revenue Management)",
+   "url": "https://www.welcometothejungle.com/fr/companies/salesforce-1/jobs/commercial-enterprise-account-executive-partner-cloud-prm-channel-revenue-management_san-francisco_oul7eiap",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:51:42+00:00"
+  },
+  {
+   "id": "41a654f4e9c5",
+   "company": "Welcome to the Jungle",
+   "title": "Product Engineer (AI Agents)",
+   "url": "https://www.welcometothejungle.com/fr/companies/ampersand/jobs/product-engineer-ai-agents_us_maomlrck",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:51:41+00:00"
+  },
+  {
+   "id": "9ef94b50c6cb",
+   "company": "Welcome to the Jungle",
+   "title": "Product & IA Builder (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/sqwad/jobs/product-ia-builder-h-f_paris_jdiuftf2",
+   "reason": "expérience non précisée (ni sur la fiche, ni par l'IA)",
+   "at": "2026-12-18T22:51:40+00:00"
+  },
+  {
+   "id": "bca82974564a",
+   "company": "Welcome to the Jungle",
+   "title": "Product Builder H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/nexton-consulting/jobs/product-builder-h-f_paris",
+   "reason": "expérience demandée ≥ 4 ans « paris ile-de-france france · cdi · experience minimum 4.0 ans paris · cdi nexton recrute un product buil »",
+   "at": "2026-12-18T22:51:37+00:00"
+  },
+  {
+   "id": "62f25d58cc2e",
+   "company": "Welcome to the Jungle",
+   "title": "Product Builder",
+   "url": "https://www.welcometothejungle.com/fr/companies/wigroup/jobs/ai-product-builder-automation-mvp-tech_paris",
+   "reason": "expérience demandée ≥ 5 ans « paris ile-de-france france · cdi · experience minimum 5.0 ans paris · cdi “everyone ships, no one just a »",
+   "at": "2026-12-18T22:51:36+00:00"
+  },
+  {
+   "id": "38e237fe825f",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste - Performance Commerciale & Marketing Stratégique M/F H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/credit-agricole-cib/jobs/analyste-performance-commerciale-marketing-strategique-m-f-h-f_montrouge_CAC_eqQWoXV",
+   "reason": "contrat hors CDI/CDD (stage, alternance…)",
+   "at": "2026-12-18T22:51:35+00:00"
+  },
+  {
+   "id": "e9480ed0d5da",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste Conformité - H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/banque-populaire-rives-de-paris/jobs/analyste-conformite-h-f_paris-13e-arrondissement",
+   "reason": "expérience demandée ≥ 3 ans (lu par l'IA) « Vous êtes diplomé(e) d'un Bac+5 ... avec une expérience professionnelle de 3 ans minimum dans une fonction sim »",
+   "at": "2026-12-18T22:51:33+00:00"
+  },
+  {
+   "id": "ff18f99b32e9",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste développeur (F/H) - Confirmé(e) Interfaces Echanges Entreprises",
+   "url": "https://www.welcometothejungle.com/fr/companies/credit-mutuel-alliance-federale/jobs/analyste-developpeur-f-h-confirme-interfaces-echanges-entreprises_fontenay-sous-bois",
+   "reason": "titre exclu (confirme)",
+   "at": "2026-12-18T22:51:33+00:00"
+  },
+  {
+   "id": "0156e6d4e438",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste Sécurité Financière HF",
+   "url": "https://www.welcometothejungle.com/fr/companies/hipay/jobs/analyste-securite-financiere-hf_levallois-perret",
+   "reason": "expérience demandée ≥ 4 ans « evallois-perret ile-de-france france · cdi · experience minimum 4.0 ans levallois-perret · cdi avec hipay, exp »",
+   "at": "2026-12-18T22:51:31+00:00"
+  },
+  {
+   "id": "9ea267ae5c4a",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste Governance, Compliance & Regulatory CDD (F/H)",
+   "url": "https://www.welcometothejungle.com/fr/companies/deloitte/jobs/analyste-governance-compliance-regulatory-cdd-f-h_monaco_DELOI_yW5ldmb",
+   "reason": "expérience demandée ≥ 5 ans « paris ile-de-france france · cdd · experience minimum 5.0 ans paris · cdd quel sera votre role dans la # »",
+   "at": "2026-12-18T22:51:30+00:00"
+  },
+  {
+   "id": "01b88200a5d2",
+   "company": "Welcome to the Jungle",
+   "title": "Analyste SOC - Detection Cybersécurité - Toulouse",
+   "url": "https://www.welcometothejungle.com/fr/companies/sopra-steria/jobs/analyste-soc-detection-cybersecurite-toulouse_colomiers_SS_GZwYwKd",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:51:29+00:00"
+  },
+  {
+   "id": "c76e3a2674bc",
+   "company": "Welcome to the Jungle",
+   "title": "Stage - Analyste Recherche et Data H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/praemia-reim/jobs/stage-analyste-recherche-et-data-h-f_clichy",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-18T22:51:29+00:00"
+  },
+  {
+   "id": "5bd61098fd0a",
+   "company": "Welcome to the Jungle",
+   "title": "Business Analyst H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/diot-siaci/jobs/business-analyst-h-f_paris",
+   "reason": "expérience non précisée (ni sur la fiche, ni par l'IA)",
+   "at": "2026-12-18T22:51:26+00:00"
+  },
+  {
+   "id": "de2727a2167d",
+   "company": "Welcome to the Jungle",
+   "title": "Stagiaire Analyste en Investissement & Gestion de Portefeuille H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/cnp-assurances/jobs/stagiaire-analyste-en-investissement-gestion-de-portefeuille-h-f_issy-les-moulineaux",
+   "reason": "titre exclu (stagiaire)",
+   "at": "2026-12-18T22:51:26+00:00"
+  },
+  {
+   "id": "9744380cfaa3",
+   "company": "Welcome to the Jungle",
+   "title": "BUSINESS ANALYST CONFIRME IA H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/cnp-assurances/jobs/business-analyst-confirme-ia-h-f_angers",
+   "reason": "titre exclu (confirme)",
+   "at": "2026-12-18T22:51:26+00:00"
+  },
+  {
+   "id": "f7786bc71793",
+   "company": "Welcome to the Jungle",
+   "title": "BUSINESS ANALYST CONFIRME IA H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/cnp-assurances/jobs/business-analyst-confirme-ia-h-f_issy-les-moulineaux_CA_gRrqK53",
+   "reason": "titre exclu (confirme)",
+   "at": "2026-12-18T22:51:26+00:00"
+  },
+  {
+   "id": "486486085105",
+   "company": "Welcome to the Jungle",
+   "title": "Business Analyst - Transport - Nantes",
+   "url": "https://www.welcometothejungle.com/fr/companies/sopra-steria/jobs/business-analyst-transport-nantes_nantes_SS_J5Jrwm6",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:51:24+00:00"
+  },
+  {
+   "id": "e3ea98602ed5",
+   "company": "Welcome to the Jungle",
+   "title": "Stage - Digital Analyst (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/coface/jobs/stage-digital-analyst-h-f_bois-colombes_COFAC_xwXG9dw",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-18T22:51:24+00:00"
+  },
+  {
+   "id": "fa4857f75943",
+   "company": "Welcome to the Jungle",
+   "title": "Business Analyst - Energie & Telecom - Nantes",
+   "url": "https://www.welcometothejungle.com/fr/companies/sopra-steria/jobs/business-analyst-energie-telecom-nantes_saint-herblain_SS_JZXKl6Q",
+   "reason": "lieu inconnu ou hors zones",
+   "at": "2026-12-18T22:51:22+00:00"
+  },
+  {
+   "id": "10fff9397a7b",
+   "company": "Welcome to the Jungle",
+   "title": "Business Analyst - Défense & Sécurité - Brest",
+   "url": "https://www.welcometothejungle.com/fr/companies/sopra-steria/jobs/business-analyst-defense-securite-brest_guipavas_SS_rZojR",
+   "reason": "lieu inconnu ou hors zones",
+   "at": "2026-12-18T22:51:21+00:00"
+  },
+  {
+   "id": "975d1abbe5c8",
+   "company": "Welcome to the Jungle",
+   "title": "Chef de Projet Etudes et Data F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/keolis-/jobs/chef-de-projet-etudes-et-data-f-h_lille_KEOLI_JMGDgk7",
+   "reason": "lieu hors zones",
+   "at": "2026-12-18T22:51:19+00:00"
+  },
+  {
+   "id": "622331fa82bb",
+   "company": "Welcome to the Jungle",
+   "title": "HAVAS PLAY - STAGE - ANALYST - SPORT & ENTERTAINMENT SPONSORSHIP (F/H/X)",
+   "url": "https://www.welcometothejungle.com/fr/companies/havas-sa/jobs/havas-play-stage-analyst-sport-entertainment-sponsorship-f-h-x_puteaux_HF_MqG2RqD",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-18T22:51:19+00:00"
+  },
+  {
+   "id": "094fb31e9a8e",
+   "company": "Welcome to the Jungle",
+   "title": "Ingénieur Data et Digitalisation F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/vinci-construction-fr/jobs/ingenieur-data-et-digitalisation-f-h_chevilly-larue",
+   "reason": "contrat hors CDI/CDD (stage, alternance…)",
+   "at": "2026-12-18T22:51:18+00:00"
+  },
+  {
+   "id": "b66a1d06f6da",
+   "company": "Welcome to the Jungle",
+   "title": "Ingénieur Data (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/ingenieur-data-h-f_velizy-villacoublay_THALE_2KrqQoP",
+   "reason": "expérience demandée ≥ 3 ans « ifi • git • bash • gcp • java votre profil : experience significative en developpement data da »",
+   "at": "2026-12-18T22:51:17+00:00"
+  },
+  {
+   "id": "8ebce0b870f9",
+   "company": "Welcome to the Jungle",
+   "title": "Tech Lead Data - Aéroline - Aix en Provence",
+   "url": "https://www.welcometothejungle.com/fr/companies/sopra-steria/jobs/tech-lead-data-aeroline-aix-en-provence_aix-en-provence_SS_0WwR72y",
+   "reason": "titre exclu (lead)",
+   "at": "2026-12-18T22:51:17+00:00"
+  },
+  {
+   "id": "1c489c0934b9",
+   "company": "Welcome to the Jungle",
+   "title": "Consultant Senior / Manager IA et DATA H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/ailancy/jobs/consultant-senior-manager-ia-et-data-h-f_paris_AA_Dk8Ql6G",
+   "reason": "titre exclu (senior)",
+   "at": "2026-12-18T22:51:17+00:00"
+  },
+  {
+   "id": "b2ed45ff64d1",
+   "company": "Welcome to the Jungle",
+   "title": "Data analyst Power BI et Anaplan F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/bouygues-telecom/jobs/data-analyst-power-bi-et-anaplan-f-h_meudon_BT_gy6e8AK",
+   "reason": "expérience demandée ≥ 4 ans « meudon ile-de-france france · cdd · experience minimum 4.0 ans meudon · cdd si pour vous voyager c'est da »",
+   "at": "2026-12-18T22:51:15+00:00"
+  },
+  {
+   "id": "e6c3355462b2",
+   "company": "Welcome to the Jungle",
+   "title": "Stage – Ingénieur Analyste Data IVVQ – (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/stage-ingenieur-analyste-data-ivvq-h-f_cannes",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-18T22:51:15+00:00"
+  },
+  {
+   "id": "d5f9c477deb7",
+   "company": "Welcome to the Jungle",
+   "title": "Stage – Ingénieur Data & Intelligence Artificielle – (H/F)",
+   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/stage-ingenieur-data-intelligence-artificielle-h-f_sophia-antipolis",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-18T22:51:15+00:00"
+  },
+  {
+   "id": "da8a435cda6b",
+   "company": "Welcome to the Jungle",
+   "title": "STAGE – Cellule Data, KPIs & Reporting – H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/stage-cellule-data-kpis-reporting-h-f_velizy-villacoublay",
+   "reason": "titre exclu (stage)",
+   "at": "2026-12-18T22:51:15+00:00"
+  },
   {
    "id": "3c416af1ebfc",
    "company": "jobup.ch",
@@ -11480,526 +12000,6 @@
    "url": "https://www.hellowork.com/fr-fr/emplois/83903196.html",
    "reason": "expérience demandée ≥ 3 ans « 5 en informatique, ia ou data et disposez de 3 a 6 ans d'experience en intellig »",
    "at": "2026-12-15T22:25:46+00:00"
-  },
-  {
-   "id": "028278adada6",
-   "company": "HelloWork",
-   "title": "Product Builder IA H/F Niji",
-   "url": "https://www.hellowork.com/fr-fr/emplois/81815715.html",
-   "reason": "expérience demandée ≥ 4 ans « ingenieur ou universite · vous avez au moins 4 ans d'experience sur des rol »",
-   "at": "2026-12-15T22:25:44+00:00"
-  },
-  {
-   "id": "ddf9d4a427c3",
-   "company": "HelloWork",
-   "title": "Product Builder - CDI H/F",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86536649.html",
-   "reason": "expérience demandée ≥ 3 ans « e produit : - profil product : vous avez une experience averee en product management ou »",
-   "at": "2026-12-15T22:25:43+00:00"
-  },
-  {
-   "id": "c2d6f04850e4",
-   "company": "HelloWork",
-   "title": "Product Owner - Product Builder - Logiciels de Santé Mandatory H/F Hunteo",
-   "url": "https://www.hellowork.com/fr-fr/emplois/84805522.html",
-   "reason": "expérience demandée ≥ 3 ans « 6e). le profil recherche vous disposez d'une experience confirmee en qualite de product ow »",
-   "at": "2026-12-15T22:25:41+00:00"
-  },
-  {
-   "id": "9d3db9d4412b",
-   "company": "HelloWork",
-   "title": "Analyste Développeur COBOL H/F Groupe Créative",
-   "url": "https://www.hellowork.com/fr-fr/emplois/67620036.html",
-   "reason": "expérience demandée ≥ 3 ans « la mise en exploitation le profil recherche 3 ans d'experience minimumexpe »",
-   "at": "2026-12-15T22:25:40+00:00"
-  },
-  {
-   "id": "804065cc4546",
-   "company": "HelloWork",
-   "title": "Analyste Normes Comptables H/F RTE",
-   "url": "https://www.hellowork.com/fr-fr/emplois/82310199.html",
-   "reason": "expérience demandée ≥ 6 ans « master cca ou ecole de commerce)- minimum de 6 annees d'experience en consolid »",
-   "at": "2026-12-15T22:25:39+00:00"
-  },
-  {
-   "id": "7a30e705fcc3",
-   "company": "HelloWork",
-   "title": "Prévisionniste - Analyste Mro Moteurs Civils H/F Safran",
-   "url": "https://www.hellowork.com/fr-fr/emplois/82743473.html",
-   "reason": "expérience demandée ≥ 3 ans « gestion industrielle. vous avez une premiere experience significative en prevision, demand pla »",
-   "at": "2026-12-15T22:25:37+00:00"
-  },
-  {
-   "id": "d12096ba4df2",
-   "company": "HelloWork",
-   "title": "Analyste Cert H/F Almond",
-   "url": "https://www.hellowork.com/fr-fr/emplois/84530132.html",
-   "reason": "expérience demandée ≥ 5 ans « du modele osi notamment sur la pile tcp/ip - 5 ans d'experience minimum - c »",
-   "at": "2026-12-15T22:25:36+00:00"
-  },
-  {
-   "id": "392929a8a49a",
-   "company": "HelloWork",
-   "title": "Analyste IT Pos - CDI H/F Lagardère Travel Retail",
-   "url": "https://www.hellowork.com/fr-fr/emplois/82880901.html",
-   "reason": "expérience demandée ≥ 3 ans « n bac +2 ou superieure - vous disposez d'une solide experience en environnement retail, »",
-   "at": "2026-12-15T22:25:34+00:00"
-  },
-  {
-   "id": "6809e5b336f6",
-   "company": "HelloWork",
-   "title": "Analyste Cti Expérimenté - Cybersécurité- Ile-De-France H/F Sopra Steria",
-   "url": "https://www.hellowork.com/fr-fr/emplois/83203675.html",
-   "reason": "titre exclu (experimente)",
-   "at": "2026-12-15T22:25:34+00:00"
-  },
-  {
-   "id": "9498fc14c83d",
-   "company": "HelloWork",
-   "title": "Analyste Menace Quantique H/F Ministère des armées - Civils de la Défense",
-   "url": "https://www.hellowork.com/fr-fr/emplois/82940653.html",
-   "reason": "expérience non précisée (ni sur la fiche, ni par l'IA)",
-   "at": "2026-12-15T22:25:33+00:00"
-  },
-  {
-   "id": "cee0a7fc6d17",
-   "company": "HelloWork",
-   "title": "Sales Business Analyst H/F Hager",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85357672.html",
-   "reason": "expérience demandée ≥ 5 ans « ing degree or a master's degree. - you bring 5-10 years of experience in busines »",
-   "at": "2026-12-15T22:25:31+00:00"
-  },
-  {
-   "id": "eda49ba16fc9",
-   "company": "HelloWork",
-   "title": "Data Analyst H/F JEMS",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85370351.html",
-   "reason": "expérience demandée ≥ 5 ans « taire technique. vous justifiez d'au minimum 5 ans d'experience professionn »",
-   "at": "2026-12-15T22:25:29+00:00"
-  },
-  {
-   "id": "f559fc2dffc5",
-   "company": "HelloWork",
-   "title": "Business Analyst Confirmé H/F Atos",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86527984.html",
-   "reason": "titre exclu (confirme)",
-   "at": "2026-12-15T22:25:29+00:00"
-  },
-  {
-   "id": "34c6dd1b5e21",
-   "company": "HelloWork",
-   "title": "Analyst Soc - Secteur Défense H/F ALTEN",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85883598.html",
-   "reason": "expérience demandée ≥ 3 ans « 5) en cybersecurite, informatique ou reseaux.experience confirmee en soc, threat hunting o »",
-   "at": "2026-12-15T22:25:27+00:00"
-  },
-  {
-   "id": "30c9fb9e564b",
-   "company": "HelloWork",
-   "title": "Data Engineer Spark - Scala - Plateforme Big Data H/F Externatic",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86406437.html",
-   "reason": "expérience demandée ≥ 15 ans « ence\": 12} les missions du poste cree il y a 15 ans, externatic est l'un des »",
-   "at": "2026-12-15T22:25:25+00:00"
-  },
-  {
-   "id": "6264c272474a",
-   "company": "HelloWork",
-   "title": "Data Scientist et Analyst Confirmé H/F CSTB",
-   "url": "https://www.hellowork.com/fr-fr/emplois/83193658.html",
-   "reason": "titre exclu (confirme)",
-   "at": "2026-12-15T22:25:25+00:00"
-  },
-  {
-   "id": "337da4024fad",
-   "company": "HelloWork",
-   "title": "Head Of Data & IA H/F Externatic",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86526201.html",
-   "reason": "titre exclu (head)",
-   "at": "2026-12-15T22:25:24+00:00"
-  },
-  {
-   "id": "dfc53e526eb5",
-   "company": "HelloWork",
-   "title": "Electricien Data H/F Lynx RH",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86537162.html",
-   "reason": "expérience demandée ≥ 3 ans (lu par l'IA) « Vous avez une expérience en électricité, courant faible ou câblage informatique. »",
-   "at": "2026-12-15T22:25:20+00:00"
-  },
-  {
-   "id": "72eae908a306",
-   "company": "HelloWork",
-   "title": "Tech Lead Data - Data Architect H/F Externatic",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86407717.html",
-   "reason": "titre exclu (lead)",
-   "at": "2026-12-15T22:25:20+00:00"
-  },
-  {
-   "id": "08f92caaafa0",
-   "company": "HelloWork",
-   "title": "Tech Lead Data H/F Ingeniance",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86532377.html",
-   "reason": "titre exclu (lead)",
-   "at": "2026-12-15T22:25:20+00:00"
-  },
-  {
-   "id": "39e49a50a110",
-   "company": "HelloWork",
-   "title": "Google Data Specialist H/F Accenture France",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85382649.html",
-   "reason": "expérience demandée ≥ 3 ans « profil recherche votre profil :vous avez une experience confirmee en data engineering et e »",
-   "at": "2026-12-15T22:25:20+00:00"
-  },
-  {
-   "id": "cff8d05b5911",
-   "company": "HelloWork",
-   "title": "Head Of Data H/F Team.is",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86407708.html",
-   "reason": "titre exclu (head)",
-   "at": "2026-12-15T22:25:20+00:00"
-  },
-  {
-   "id": "09c4bfad2780",
-   "company": "Welcome to the Jungle",
-   "title": "ANALYSTE RISQUES ENGAGEMENTS - MARCHE AGRICOLE (F/H)",
-   "url": "https://www.welcometothejungle.com/fr/companies/credit-mutuel-alliance-federale/jobs/analyste-risques-engagements-marche-agricole-f-h_laval",
-   "reason": "lieu inconnu ou hors zones",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "324929ae01c7",
-   "company": "Welcome to the Jungle",
-   "title": "Stage - Analyste Investissement et Asset Management H/F",
-   "url": "https://www.welcometothejungle.com/fr/companies/praemia-reim/jobs/stage-analyste-investissement-et-asset-management-h-f_clichy",
-   "reason": "titre exclu (stage)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "f52d93fb11ca",
-   "company": "Welcome to the Jungle",
-   "title": "Stage - Analyste data Achats H/F",
-   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-analyste-data-achats-h-f_montrouge",
-   "reason": "titre exclu (stage)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "eb0528b9747b",
-   "company": "Welcome to the Jungle",
-   "title": "Stage - Analyste crédit H/F",
-   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-analyste-credit-h-f_montrouge_CA_5M5P4eL",
-   "reason": "titre exclu (stage)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "df61f69b74f4",
-   "company": "Welcome to the Jungle",
-   "title": "Stage - Analyste Financement Middle Office PERES H/F",
-   "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-analyste-financement-middle-office-peres-h-f_montrouge_CA_OyRQzdP",
-   "reason": "titre exclu (stage)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "a871a786e4c8",
-   "company": "Welcome to the Jungle",
-   "title": "STAGE – Analyste Géopolitique et Sûreté de Défense – F/H",
-   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/stage-analyste-geopolitique-et-surete-de-defense-f-h_bordeaux",
-   "reason": "titre exclu (stage)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "f7ee56f65877",
-   "company": "Welcome to the Jungle",
-   "title": "Analyste développeur (F/H) - expérimenté spécialisé en Bases de données - Mainframe DBA / DB2 / DL1",
-   "url": "https://www.welcometothejungle.com/fr/companies/credit-mutuel-alliance-federale/jobs/analyste-developpeur-experimente-specialise-en-bases-de-donnees-mainframe-dba-db2-dl1-h-f_montpellier",
-   "reason": "titre exclu (experimente)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "83955ff86291",
-   "company": "Welcome to the Jungle",
-   "title": "[SFR] Stage - Analyste Financier B2B (h/f)",
-   "url": "https://www.welcometothejungle.com/fr/companies/altice-france/jobs/sfr-stage-analyste-financier-b2b-h-f_paris",
-   "reason": "titre exclu (stage)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "5a37761af2cc",
-   "company": "Welcome to the Jungle",
-   "title": "Staff Product Manager (AI, AI Builder)",
-   "url": "https://www.welcometothejungle.com/fr/companies/babylist/jobs/staff-product-manager-addie-ai-builder_us_ziu232fp",
-   "reason": "titre exclu (manager)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "9d157d6beb04",
-   "company": "Welcome to the Jungle",
-   "title": "Staff Product Manager (AI, AI Builder)",
-   "url": "https://www.welcometothejungle.com/fr/companies/babylist/jobs/staff-product-manager-addie-ai-builder_ottawa_ko2h7v6p",
-   "reason": "titre exclu (manager)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "b8f2922cb792",
-   "company": "Welcome to the Jungle",
-   "title": "Senior AI Software Engineer (Product)",
-   "url": "https://www.welcometothejungle.com/fr/companies/brightwheel/jobs/senior-ai-software-engineer-product_us_wlewzc3p",
-   "reason": "titre exclu (senior)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "eb9f3c94002c",
-   "company": "Welcome to the Jungle",
-   "title": "Senior AI Engineer",
-   "url": "https://www.welcometothejungle.com/fr/companies/xelix/jobs/senior-ai-engineer_london_rlyji2up",
-   "reason": "titre exclu (senior)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "aa72f178662f",
-   "company": "Welcome to the Jungle",
-   "title": "AI Revenue Operations Manager - Paris - F/H/N",
-   "url": "https://www.welcometothejungle.com/fr/companies/combo/jobs/revenue-operations-manager-paris-f-h-n_paris",
-   "reason": "titre exclu (manager)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "0fe29b936e52",
-   "company": "Welcome to the Jungle",
-   "title": "Senior AI Engineer",
-   "url": "https://www.welcometothejungle.com/fr/companies/mirakl/jobs/ai-agent-builder_bordeaux",
-   "reason": "titre exclu (senior)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "ec6b38248cb8",
-   "company": "Welcome to the Jungle",
-   "title": "Senior AI Engineer",
-   "url": "https://www.welcometothejungle.com/fr/companies/mirakl/jobs/ai-agent-builder_paris",
-   "reason": "titre exclu (senior)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "a31051cb57b1",
-   "company": "Welcome to the Jungle",
-   "title": "(Senior) AI Tech Consultant - ERP/SAP — Paris | BCG Platinion",
-   "url": "https://www.welcometothejungle.com/fr/companies/boston-consulting-group/jobs/senior-ai-tech-consultant-paris-bcg-platinion_paris",
-   "reason": "titre exclu (senior)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "d1795ad4bb8e",
-   "company": "Welcome to the Jungle",
-   "title": "Stage - Développeur Fullstack - CRM & AI Solutions H/F/N",
-   "url": "https://www.welcometothejungle.com/fr/companies/ovh/jobs/stage-developpeur-fullstack-crm-ai-solutions-h-f-n_roubaix",
-   "reason": "titre exclu (stage)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "ab1d378a75ad",
-   "company": "Welcome to the Jungle",
-   "title": "Senior Fullstack AI Engineer",
-   "url": "https://www.welcometothejungle.com/fr/companies/dashlane/jobs/senior-fullstack-ai-engineer_paris_xadhvw36",
-   "reason": "titre exclu (senior)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "e66185315125",
-   "company": "Welcome to the Jungle",
-   "title": "AI Engagement Lead",
-   "url": "https://www.welcometothejungle.com/fr/companies/ntt-ltd/jobs/ai-engagement-lead_london",
-   "reason": "titre exclu (lead)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "c63adbdbc5d9",
-   "company": "Welcome to the Jungle",
-   "title": "STAGE - Ingénieur Développement d'Agents IA – F/H",
-   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/stage-ingenieur-developpement-d-agents-ia-f-h_cholet-2",
-   "reason": "titre exclu (stage)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "79a0210ef8d1",
-   "company": "Welcome to the Jungle",
-   "title": "IA Manager - Lyon (H/F)",
-   "url": "https://www.welcometothejungle.com/fr/companies/ceetadel/jobs/ia-manager-lyon-h-f_lyon",
-   "reason": "titre exclu (manager)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "398fbab0f3ec",
-   "company": "Welcome to the Jungle",
-   "title": "CDI - Architecte concepteur IA F/H",
-   "url": "https://www.welcometothejungle.com/fr/companies/sfil/jobs/cdi-architecte-concepteur-ia-f-h_paris",
-   "reason": "titre exclu (architecte)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "11e744ec8936",
-   "company": "Welcome to the Jungle",
-   "title": "Stage Modernisation d’un robot Summit-XL Steel sous ROS 2, avec perception embarquée par IA, pour la navigation autonome en extérieur DRINEA H/F",
-   "url": "https://www.welcometothejungle.com/fr/companies/cesi/jobs/stage-modernisation-d-un-robot-summit-xl-steel-sous-ros-2-avec-perception-embarquee-par-ia-pour-la-navigation-autonome-en-exterieur-drinea-h-f_saint-etienne-du-rouvray",
-   "reason": "titre exclu (stage)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "3118200b7eb0",
-   "company": "Welcome to the Jungle",
-   "title": "STAGE – Ingénieur traitement d’images médicales & IA – F/H",
-   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/stage-ingenieur-traitement-d-images-medicales-ia-f-h_moirans",
-   "reason": "titre exclu (stage)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "ed11980c5d56",
-   "company": "Welcome to the Jungle",
-   "title": "STAGE - Optimisation d'un agent IA (F/H)",
-   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/stage-optimisation-d-un-agent-ia_lille",
-   "reason": "titre exclu (stage)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "94f56eb396f5",
-   "company": "Welcome to the Jungle",
-   "title": "Solution Manager IA métier (H/F)",
-   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/solution-manager-ia-metier-h-f_velizy-villacoublay",
-   "reason": "titre exclu (manager)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "48d0222b8bc4",
-   "company": "Welcome to the Jungle",
-   "title": "STAGE - Ingénieur Développement de code par IA - F/H",
-   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/stage-ingenieur-developpement-de-code-par-ia-f-h_toulouse",
-   "reason": "titre exclu (stage)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "3f0791a506e0",
-   "company": "Welcome to the Jungle",
-   "title": "Stage - IA OPS - Dev web full stack H/F/N",
-   "url": "https://www.welcometothejungle.com/fr/companies/ovh/jobs/stage-ia-ops-dev-web-full-stack-h-f-n_nantes",
-   "reason": "titre exclu (stage)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "786dd69f982f",
-   "company": "Welcome to the Jungle",
-   "title": "STAGE - Détection et filtrage des menaces côté client : WAF, analyse de logs et IA H/F/N",
-   "url": "https://www.welcometothejungle.com/fr/companies/ovh/jobs/stage-detection-et-filtrage-des-menaces-cote-client-waf-analyse-de-logs-et-ia-h-f-n_paris",
-   "reason": "titre exclu (stage)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "cee56df4d982",
-   "company": "Welcome to the Jungle",
-   "title": "Ingénieur IA Senior — Agents & Production- (H/F)",
-   "url": "https://www.welcometothejungle.com/fr/companies/the-one-studio/jobs/ingenieur-ia-senior-agents-production-h-f_paris",
-   "reason": "titre exclu (senior)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "5dea10dde9ee",
-   "company": "Welcome to the Jungle",
-   "title": "Ingénieur(e) IA confirmé(e) - Industrie - Le Plessis Robinson",
-   "url": "https://www.welcometothejungle.com/fr/companies/cs-group/jobs/ingenieur-ia-confirme-industrie-le-plessis-robinson_le-plessis-robinson_CS_lwNJoZa",
-   "reason": "titre exclu (confirme)",
-   "at": "2026-12-15T22:24:54+00:00"
-  },
-  {
-   "id": "58b3994ed1ce",
-   "company": "Welcome to the Jungle",
-   "title": "Analyste de flux SEPA et Monétique",
-   "url": "https://www.welcometothejungle.com/fr/companies/xpollens/jobs/analyste-flux-back-office_paris",
-   "reason": "expérience demandée ≥ 4 ans « paris ile-de-france france · cdi · experience minimum 4.0 ans paris · cdi missions de notre analyste bac »",
-   "at": "2026-12-15T22:24:53+00:00"
-  },
-  {
-   "id": "ed601adfc977",
-   "company": "Welcome to the Jungle",
-   "title": "Analyste SOC N2 - Administrateur SIEM (F/H)",
-   "url": "https://www.welcometothejungle.com/fr/companies/sii/jobs/analyste-soc-n2-administrateur-siem-f-h_rennes",
-   "reason": "lieu hors zones",
-   "at": "2026-12-15T22:24:51+00:00"
-  },
-  {
-   "id": "7f3b0caf3a7e",
-   "company": "Welcome to the Jungle",
-   "title": "Analyste Data Risques Environnementaux et Sociaux H/F",
-   "url": "https://www.welcometothejungle.com/fr/companies/credit-agricole-cib/jobs/analyste-data-risques-environnementaux-et-sociaux-h-f_montrouge_CAC_MP9pD9R",
-   "reason": "contrat hors CDI/CDD (stage, alternance…)",
-   "at": "2026-12-15T22:24:50+00:00"
-  },
-  {
-   "id": "2eb210b32666",
-   "company": "Welcome to the Jungle",
-   "title": "Analyste SOC N3 - Expert Threat Hunting & Incident Response (F/H)",
-   "url": "https://www.welcometothejungle.com/fr/companies/sii/jobs/analyste-soc-n3-expert-threat-hunting-incident-response-f-h_rennes",
-   "reason": "titre exclu (expert)",
-   "at": "2026-12-15T22:24:50+00:00"
-  },
-  {
-   "id": "c71c0f502ab3",
-   "company": "Welcome to the Jungle",
-   "title": "Analyste, Gestion Programmes d'Ingénierie/Analyst, Eng. Pro. Management Avionics",
-   "url": "https://www.welcometothejungle.com/fr/companies/groupe-sogeclair/jobs/analyste-gestion-programmes-d-ingenierie-analyst-eng-pro-management-avionics_montreal",
-   "reason": "lieu hors zones",
-   "at": "2026-12-15T22:24:48+00:00"
-  },
-  {
-   "id": "cfa54a84190a",
-   "company": "Welcome to the Jungle",
-   "title": "Analyste électrique électronique (H/F)",
-   "url": "https://www.welcometothejungle.com/fr/companies/alten-1/jobs/analyste-electrique-electronique-h-f_douai_y74pygfv",
-   "reason": "lieu inconnu ou hors zones",
-   "at": "2026-12-15T22:24:47+00:00"
-  },
-  {
-   "id": "60d451972d55",
-   "company": "Welcome to the Jungle",
-   "title": "Stage Analyste - division étude stabilité financière et risques H/F",
-   "url": "https://www.welcometothejungle.com/fr/companies/amf/jobs/stage-analyste-division-etude-stabilite-financiere-et-risques-h-f_paris",
-   "reason": "titre exclu (stage)",
-   "at": "2026-12-15T22:24:47+00:00"
-  },
-  {
-   "id": "cf71fceb9962",
-   "company": "Welcome to the Jungle",
-   "title": "Stage - Analyste Coverage Ligne Grands Clients H/F",
-   "url": "https://www.welcometothejungle.com/fr/companies/bnp-paribas/jobs/stage-analyste-coverage-ligne-grands-clients-h-f_paris_BP_N44wpoo",
-   "reason": "titre exclu (stage)",
-   "at": "2026-12-15T22:24:47+00:00"
-  },
-  {
-   "id": "d4c6ca8589fc",
-   "company": "Welcome to the Jungle",
-   "title": "Analyste SOC Detection Expérimenté(e) - Cybersécurité - Rennes",
-   "url": "https://www.welcometothejungle.com/fr/companies/sopra-steria/jobs/analyste-soc-detection-experimente-cybersecurite-rennes_rennes",
-   "reason": "titre exclu (experimente)",
-   "at": "2026-12-15T22:24:47+00:00"
-  },
-  {
-   "id": "59d3533befb1",
-   "company": "Welcome to the Jungle",
-   "title": "Stagiaire école (F/H) - Analyste développeur",
-   "url": "https://www.welcometothejungle.com/fr/companies/credit-mutuel-alliance-federale/jobs/stagiaire-ecole-f-h-analyste-developpeur_strasbourg",
-   "reason": "titre exclu (stagiaire)",
-   "at": "2026-12-15T22:24:47+00:00"
-  },
-  {
-   "id": "076a323b60f0",
-   "company": "Welcome to the Jungle",
-   "title": "Stagiaire école (F/H) - Analyste développeur",
-   "url": "https://www.welcometothejungle.com/fr/companies/credit-mutuel-alliance-federale/jobs/stagiaire-ecole-f-h-analyste-developpeur_nancy",
-   "reason": "titre exclu (stagiaire)",
-   "at": "2026-12-15T22:24:47+00:00"
-  },
-  {
-   "id": "4b2f621ff256",
-   "company": "Welcome to the Jungle",
-   "title": "Analyste Risk Management - Activités Non Linéaires de Taux H/F",
-   "url": "https://www.welcometothejungle.com/fr/companies/credit-agricole-cib/jobs/analyste-risk-management-activites-non-lineaires-de-taux-h-f_montrouge",
-   "reason": "expérience non précisée (ni sur la fiche, ni par l'IA)",
-   "at": "2026-12-15T22:24:46+00:00"
   }
  ]
 }
