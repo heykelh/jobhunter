@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-19T01:07:24+00:00",
+ "updated": "2026-12-19T10:42:29+00:00",
  "jobs": [
+  {
+   "id": "7390942ecbf2",
+   "company": "Orange",
+   "title": "Security Analyst",
+   "url": "https://orange.jobs/fr/fr/job/TMT-8910596/Security-Analyst",
+   "via": null,
+   "zone": "Suisse",
+   "country": "Suisse",
+   "contract": "?",
+   "experience": "junior / débutant",
+   "junior": true,
+   "published": "2026-12-19T10:02:06+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 100,
+    "have": [
+     "python",
+     "intelligence artificielle",
+     "reporting"
+    ],
+    "missing": []
+   },
+   "salary": null,
+   "ghost_text": [
+    "pool:e profils inscrits dans notre talent community . aucune decision finale n'es"
+   ],
+   "first_seen": "2026-12-19T10:04:48+00:00",
+   "last_seen": "2026-12-19T10:04:48+00:00",
+   "ghost": {
+    "score": 2,
+    "reasons": [
+     "annonce de vivier « e profils inscrits dans notre talent community . aucune decision finale n'es »"
+    ],
+    "reposts": 0,
+    "since": "2026-12-19"
+   }
+  },
   {
    "id": "195e2bab80e4",
    "company": "ALTEN",
@@ -38,7 +76,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-19T00:31:22+00:00",
-   "last_seen": "2026-12-19T00:31:22+00:00"
+   "last_seen": "2026-12-19T10:12:49+00:00"
   },
   {
    "id": "cd5606aff220",
@@ -79,7 +117,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-19T00:29:32+00:00",
-   "last_seen": "2026-12-19T00:29:32+00:00"
+   "last_seen": "2026-12-19T10:11:52+00:00"
   },
   {
    "id": "e767fc0aa035",
@@ -112,7 +150,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-16T23:01:47+00:00",
-   "last_seen": "2026-12-17T11:09:04+00:00"
+   "last_seen": "2026-12-19T10:03:20+00:00"
   },
   {
    "id": "72e582ab0685",
@@ -143,7 +181,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-16T22:53:30+00:00",
-   "last_seen": "2026-12-19T00:33:25+00:00"
+   "last_seen": "2026-12-19T10:14:47+00:00"
   },
   {
    "id": "bbe5806c410f",
@@ -292,7 +330,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-10T21:25:51+00:00",
-   "last_seen": "2026-12-19T00:31:37+00:00"
+   "last_seen": "2026-12-19T10:12:49+00:00"
   },
   {
    "id": "aeb1c5b446d4",
@@ -331,7 +369,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T17:57:53+00:00",
-   "last_seen": "2026-12-19T00:31:37+00:00"
+   "last_seen": "2026-12-19T10:12:49+00:00"
   },
   {
    "id": "5302241d3a7d",
@@ -463,7 +501,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T01:56:38+00:00",
-   "last_seen": "2026-12-19T00:30:16+00:00"
+   "last_seen": "2026-12-19T10:12:20+00:00"
   },
   {
    "id": "01a14fbeb4c1",
@@ -537,7 +575,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-07T16:47:33+00:00",
-   "last_seen": "2026-12-19T00:37:19+00:00"
+   "last_seen": "2026-12-19T10:17:54+00:00"
   },
   {
    "id": "90de972876a6",
@@ -657,7 +695,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-23T14:44:21+00:00",
-   "last_seen": "2026-12-17T11:09:27+00:00"
+   "last_seen": "2026-12-19T10:03:43+00:00"
   },
   {
    "id": "f6657b237620",
@@ -1128,7 +1166,7 @@
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 133 jours (depuis le 07/08/2026)"
+     "en ligne depuis 134 jours (depuis le 07/08/2026)"
     ],
     "reposts": 0,
     "since": "2026-08-07"
@@ -1355,7 +1393,7 @@
    "published": "2026-10-12",
    "seed": false,
    "first_seen": "2026-10-23T14:25:55+00:00",
-   "last_seen": "2026-12-17T11:09:04+00:00",
+   "last_seen": "2026-12-19T10:03:20+00:00",
    "country": "France",
    "rv": 9,
    "match": {
