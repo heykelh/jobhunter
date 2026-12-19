@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-17T11:12:59+00:00",
+ "updated": "2026-12-19T01:07:24+00:00",
  "jobs": [
+  {
+   "id": "195e2bab80e4",
+   "company": "ALTEN",
+   "title": "Développeur Python/Angular IA",
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000167897889",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "?",
+   "experience": "2 ans min.",
+   "junior": false,
+   "published": "2026-12-18T14:24:13+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 50,
+    "have": [
+     "python",
+     "sql",
+     "aws",
+     "docker",
+     "postgresql",
+     "fastapi",
+     "typescript"
+    ],
+    "missing": [
+     "azure",
+     "gcp",
+     "kubernetes",
+     "git",
+     "agile",
+     "scrum",
+     "mongodb"
+    ]
+   },
+   "salary": null,
+   "first_seen": "2026-12-19T00:31:22+00:00",
+   "last_seen": "2026-12-19T00:31:22+00:00"
+  },
+  {
+   "id": "cd5606aff220",
+   "company": "Egis",
+   "title": "Ingénieur Data et IA - Nucléaire H/F",
+   "url": "https://jobs.smartrecruiters.com/EgisGroup/744000167673021",
+   "via": null,
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "?",
+   "experience": "1 an min. · junior",
+   "junior": true,
+   "published": "2026-12-17T13:24:01+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 56,
+    "have": [
+     "python",
+     "sql",
+     "aws",
+     "docker",
+     "machine learning",
+     "intelligence artificielle",
+     "llm",
+     "rag",
+     "scikit-learn"
+    ],
+    "missing": [
+     "azure",
+     "gcp",
+     "git",
+     "dataiku",
+     "tensorflow",
+     "pytorch",
+     "nlp"
+    ]
+   },
+   "salary": null,
+   "first_seen": "2026-12-19T00:29:32+00:00",
+   "last_seen": "2026-12-19T00:29:32+00:00"
+  },
   {
    "id": "e767fc0aa035",
    "company": "TotalEnergies",
@@ -63,7 +143,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-16T22:53:30+00:00",
-   "last_seen": "2026-12-17T11:01:31+00:00"
+   "last_seen": "2026-12-19T00:33:25+00:00"
   },
   {
    "id": "bbe5806c410f",
@@ -212,7 +292,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-10T21:25:51+00:00",
-   "last_seen": "2026-12-17T10:59:47+00:00"
+   "last_seen": "2026-12-19T00:31:37+00:00"
   },
   {
    "id": "aeb1c5b446d4",
@@ -251,7 +331,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T17:57:53+00:00",
-   "last_seen": "2026-12-17T10:59:47+00:00"
+   "last_seen": "2026-12-19T00:31:37+00:00"
   },
   {
    "id": "5302241d3a7d",
@@ -383,7 +463,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T01:56:38+00:00",
-   "last_seen": "2026-12-17T10:59:18+00:00"
+   "last_seen": "2026-12-19T00:30:16+00:00"
   },
   {
    "id": "01a14fbeb4c1",
@@ -457,7 +537,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-07T16:47:33+00:00",
-   "last_seen": "2026-12-16T22:56:49+00:00"
+   "last_seen": "2026-12-19T00:37:19+00:00"
   },
   {
    "id": "90de972876a6",
@@ -1048,7 +1128,7 @@
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 132 jours (depuis le 07/08/2026)"
+     "en ligne depuis 133 jours (depuis le 07/08/2026)"
     ],
     "reposts": 0,
     "since": "2026-08-07"
@@ -1257,7 +1337,7 @@
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 140 jours (depuis le 30/07/2026)"
+     "en ligne depuis 142 jours (depuis le 30/07/2026)"
     ],
     "reposts": 0,
     "since": "2026-07-30"
@@ -1335,7 +1415,7 @@
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 182 jours (depuis le 18/06/2026)"
+     "en ligne depuis 184 jours (depuis le 18/06/2026)"
     ],
     "reposts": 0,
     "since": "2026-06-18"
@@ -1358,7 +1438,7 @@
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 163 jours (depuis le 07/07/2026)"
+     "en ligne depuis 165 jours (depuis le 07/07/2026)"
     ],
     "reposts": 0,
     "since": "2026-07-07"
