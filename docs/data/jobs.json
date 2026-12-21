@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:42:31+00:00",
+ "updated": "2026-12-21T00:11:47+00:00",
  "jobs": [
   {
    "id": "7390942ecbf2",
@@ -29,7 +29,7 @@
     "pool:e profils inscrits dans notre talent community . aucune decision finale n'es"
    ],
    "first_seen": "2026-12-19T10:04:48+00:00",
-   "last_seen": "2026-12-20T20:04:41+00:00",
+   "last_seen": "2026-12-20T23:30:37+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
@@ -117,7 +117,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-19T00:29:32+00:00",
-   "last_seen": "2026-12-20T20:12:12+00:00"
+   "last_seen": "2026-12-20T23:49:42+00:00"
   },
   {
    "id": "e767fc0aa035",
@@ -150,7 +150,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-16T23:01:47+00:00",
-   "last_seen": "2026-12-20T20:03:16+00:00"
+   "last_seen": "2026-12-20T23:29:13+00:00"
   },
   {
    "id": "72e582ab0685",
@@ -181,7 +181,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-16T22:53:30+00:00",
-   "last_seen": "2026-12-20T20:15:00+00:00"
+   "last_seen": "2026-12-21T00:00:31+00:00"
   },
   {
    "id": "bbe5806c410f",
@@ -501,7 +501,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-09T01:56:38+00:00",
-   "last_seen": "2026-12-20T20:12:40+00:00"
+   "last_seen": "2026-12-20T23:50:11+00:00"
   },
   {
    "id": "01a14fbeb4c1",
@@ -575,7 +575,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-07T16:47:33+00:00",
-   "last_seen": "2026-12-20T20:18:19+00:00"
+   "last_seen": "2026-12-21T00:03:44+00:00"
   },
   {
    "id": "90de972876a6",
@@ -695,7 +695,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-11-23T14:44:21+00:00",
-   "last_seen": "2026-12-20T20:03:39+00:00"
+   "last_seen": "2026-12-20T23:29:35+00:00"
   },
   {
    "id": "f6657b237620",
@@ -1375,7 +1375,7 @@
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 143 jours (depuis le 30/07/2026)"
+     "en ligne depuis 144 jours (depuis le 30/07/2026)"
     ],
     "reposts": 0,
     "since": "2026-07-30"
@@ -1393,7 +1393,7 @@
    "published": "2026-10-12",
    "seed": false,
    "first_seen": "2026-10-23T14:25:55+00:00",
-   "last_seen": "2026-12-20T20:03:16+00:00",
+   "last_seen": "2026-12-20T23:29:13+00:00",
    "country": "France",
    "rv": 9,
    "match": {
@@ -1439,7 +1439,7 @@
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 185 jours (depuis le 18/06/2026)"
+     "en ligne depuis 186 jours (depuis le 18/06/2026)"
     ],
     "reposts": 0,
     "since": "2026-06-18"
@@ -1462,39 +1462,11 @@
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 166 jours (depuis le 07/07/2026)"
+     "en ligne depuis 167 jours (depuis le 07/07/2026)"
     ],
     "reposts": 0,
     "since": "2026-07-07"
    }
-  },
-  {
-   "id": "90c1eefcf644",
-   "company": "SNCF",
-   "title": "Analyste revenue management (F ou H)",
-   "url": "https://emploi.sncf.com/nos-offres/2239",
-   "zone": "Île-de-France",
-   "contract": "CDI",
-   "experience": "débutant accepté",
-   "junior": true,
-   "published": null,
-   "seed": false,
-   "first_seen": "2026-10-20T14:00:40+00:00",
-   "last_seen": "2026-10-21T22:45:31+00:00"
-  },
-  {
-   "id": "3619499ec7fb",
-   "company": "SNCF",
-   "title": "SI & Data",
-   "url": "https://emploi.sncf.com/nos-offres/2428",
-   "zone": "Île-de-France",
-   "contract": "CDI",
-   "experience": "débutant accepté",
-   "junior": true,
-   "published": null,
-   "seed": false,
-   "first_seen": "2026-10-20T14:00:39+00:00",
-   "last_seen": "2026-10-21T22:45:31+00:00"
   },
   {
    "id": "544cc6c58005",
@@ -1526,7 +1498,15 @@
     ]
    },
    "country": "France",
-   "rv": 7
+   "rv": 7,
+   "ghost": {
+    "score": 2,
+    "reasons": [
+     "en ligne depuis 90 jours (depuis le 22/09/2026)"
+    ],
+    "reposts": 0,
+    "since": "2026-09-22"
+   }
   },
   {
    "id": "ff9740f1b7eb",
