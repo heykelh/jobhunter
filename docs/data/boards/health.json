@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T10:19:52+00:00",
+ "updated": "2026-12-22T12:49:04+00:00",
  "companies": {
   "HelloWork": {
-   "checked_at": "2026-12-22T10:17:31+00:00",
+   "checked_at": "2026-12-22T12:46:49+00:00",
    "error": "RuntimeError: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=data&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1 → HTTPError: 403 Client Error: Forbidden for url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=data&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1",
    "warnings": [
     "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=data&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1 → HTTPError: 403 Client Error: Forbidden for url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=data&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1",
@@ -16,32 +16,32 @@
    "kept_this_run": 0,
    "status": "erreur",
    "last_ok": "2026-12-19T15:58:38+00:00",
-   "failures": 12
+   "failures": 13
   },
   "jobs.ch": {
-   "checked_at": "2026-12-22T10:18:33+00:00",
+   "checked_at": "2026-12-22T12:47:51+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 266,
-   "keyword_matches": 122,
+   "links_found": 268,
+   "keyword_matches": 123,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-22T10:19:06+00:00",
+   "last_ok": "2026-12-22T12:48:21+00:00",
    "failures": 0
   },
   "jobup.ch": {
-   "checked_at": "2026-12-22T10:19:06+00:00",
+   "checked_at": "2026-12-22T12:48:21+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 262,
+   "links_found": 263,
    "keyword_matches": 112,
-   "kept_this_run": 1,
+   "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-22T10:19:52+00:00",
+   "last_ok": "2026-12-22T12:49:04+00:00",
    "failures": 0
   },
   "HelloWork (Transavia, RATP, ADP)": {
-   "checked_at": "2026-12-22T10:18:18+00:00",
+   "checked_at": "2026-12-22T12:47:36+00:00",
    "error": "RuntimeError: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Transavia&c=CDI&c=CDD&p=1 → HTTPError: 403 Client Error: Forbidden for url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Transavia&c=CDI&c=CDD&p=1",
    "warnings": [
     "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Transavia&c=CDI&c=CDD&p=1 → HTTPError: 403 Client Error: Forbidden for url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Transavia&c=CDI&c=CDD&p=1",
@@ -55,21 +55,21 @@
    "kept_this_run": 0,
    "status": "erreur",
    "last_ok": "2026-12-18T22:53:16+00:00",
-   "failures": 15
+   "failures": 16
   },
   "Welcome to the Jungle": {
-   "checked_at": "2026-12-22T10:16:09+00:00",
+   "checked_at": "2026-12-22T12:45:28+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 880,
-   "keyword_matches": 880,
+   "links_found": 878,
+   "keyword_matches": 878,
    "status": "ok",
    "failures": 0,
-   "kept_this_run": 0,
-   "last_ok": "2026-12-22T10:17:30+00:00"
+   "kept_this_run": 1,
+   "last_ok": "2026-12-22T12:46:49+00:00"
   },
   "HelloWork (ferroviaire et ingénierie)": {
-   "checked_at": "2026-12-22T10:17:54+00:00",
+   "checked_at": "2026-12-22T12:47:12+00:00",
    "error": "RuntimeError: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Keolis&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1 → HTTPError: 403 Client Error: Forbidden for url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Keolis&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1",
    "warnings": [
     "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Keolis&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1 → HTTPError: 403 Client Error: Forbidden for url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Keolis&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1",
@@ -83,7 +83,7 @@
    "kept_this_run": 0,
    "status": "erreur",
    "last_ok": "2026-12-19T15:59:03+00:00",
-   "failures": 12
+   "failures": 13
   }
  }
 }
