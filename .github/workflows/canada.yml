@@ -1,9 +1,9 @@
-name: JobHunter entreprises US
+name: JobHunter Canada
 
 on:
   schedule:
-    # Toutes les 6 h, décalé par rapport aux autres robots
-    - cron: "37 3-21/6 * * *"
+    # Toutes les 6 h
+    - cron: "13 2-20/6 * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -24,7 +24,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: jobhunter-us
+  group: jobhunter-canada
   cancel-in-progress: false
 
 jobs:
@@ -67,7 +67,7 @@ jobs:
           set --
           if [ "$MODE" = "diagnose" ]; then set -- --diagnose; fi
           if [ -n "$ONLY" ]; then set -- "$@" --only "$ONLY"; fi
-          python -m jobhunter --config config_us.yaml --data us "$@"
+          python -m jobhunter --config config_canada.yaml --data canada "$@"
 
       - name: Enregistrer les offres
         run: |

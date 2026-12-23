@@ -641,3 +641,85 @@ def test_workday_place_from_url():
     assert detect_zone(workday_place("https://h.wd1.myworkdayjobs.com/h/job/Vlizy-Villacoublay-le-de-France-France/X_R0")) == "Île-de-France"
     assert detect_zone(workday_place("https://n.wd1.myworkdayjobs.com/n/job/Manila-Philippines/A_1")) is None
     assert detect_zone("maintains quality") is None
+
+
+JB_LIST = """<html><body><main><h1>Job Bank</h1>
+<article id="article-3700216"><a href="/jobsearch/jobposting/50974234;jsessionid=ABC.jobsearch74?source=searchresults" class="resultJobItem">
+<h3 class="title"><span class="flag">New</span> <span class="noctitle">data analyst - informatics and systems</span></h3>
+<ul><li class="date">October 21, 2026</li><li class="business">Community Council</li>
+<li class="location"><span class="wb-inv">Location</span> Ajax (ON)</li><li class="salary">Salary $44.62 hourly</li></ul></a></article>
+<article><a href="/jobsearch/jobposting/2"><h3>On site Direct Apply LMIA requested Job Bank database analyst</h3></a>
+<ul><li>August 28, 2026</li><li>AIM TECH</li><li>Location</li><li>Edmonton (AB)</li></ul></article>
+<article><a href="/jobsearch/jobposting/3"><h3><span class="noctitle">cook</span></h3></a></article></main></body></html>"""
+
+
+def _jb_page(exp, who, terms="Permanent employment Full time"):
+    return f"""<html><body><main><p>If you are not legally authorized to work in Canada, you can't apply for every job on Job Bank.
+    Most Canadian employers will not hire you if you do not have a valid visa or work permit.</p>
+    <h1>data analyst</h1><p>Posted on October 21, 2026 by Employer details Acme</p><ul><li>Location Ajax, ON</li>
+    <li>Salary 44.62 HOUR hourly / 35 hours per week</li><li>Terms of employment {terms}</li></ul>
+    <p>Tasks: analyze data, SQL, Python. {'Prepare reports. ' * 20}</p><h3>Experience</h3><p>{exp}</p>
+    <h2>Who can apply for this job?</h2><p>{who}</p><h2>Similar job postings</h2><p>with or without a valid Canadian work permit</p></main></body></html>"""
+
+
+OPEN_JB = "The employer accepts applications from: Canadian citizens and permanent or temporary residents of Canada. Other candidates, with or without a valid Canadian work permit."
+CLOSED_JB = "Only apply to this job if: You are a Canadian citizen, a permanent or a temporary resident of Canada. You have a valid Canadian work permit. If you are not authorized to work in Canada, do not apply."
+
+
+def _canada():
+    from pathlib import Path
+    from jobhunter.__main__ import load_config
+    return Criteria.from_config(load_config(Path(__file__).parents[1] / "config_canada.yaml"))
+
+
+def _judge_jb(html, title="Data analyst"):
+    from jobhunter.__main__ import judge
+    from jobhunter.sources import fetch_jobbank_detail
+    ai = type("AI", (), {"check": lambda *a: None, "enabled": False, "calls": 0, "budget": 0, "failed": False, "broken": False})()
+    d = fetch_jobbank_detail(None, "https://www.jobbank.gc.ca/jobsearch/jobposting/1", html)
+    return judge(_canada(), ai, {"name": "Guichet-Emplois", "source": "jobbank"}, title, "Ajax, Ontario, Canada", d, ""), d
+
+
+def test_jobbank_list():
+    from jobhunter.sources import collect
+    seen = []
+    def get(url, timeout=0, **k):
+        seen.append(url)
+        r = _R(text=JB_LIST); r.encoding = "utf-8"
+        return r
+    ls, errs = collect({"name": "G", "source": "jobbank", "search_terms": ["data analyst"], "pages": 1}, _fetcher(get=get), [],
+                       lambda t: "analyst" in t.lower())
+    assert not errs and "fglo=1" in seen[0]
+    assert [(l.url[-9:], l.title, l.employer, l.context, l.published) for l in ls] == [
+        ("/50974234", "Data analyst - informatics and systems", "Community Council", "Ajax, Ontario, Canada", "2026-10-21"),
+        (ls[1].url[-9:], "Database analyst", "AIM TECH", "Edmonton, Alberta, Canada", "2026-08-28")]
+
+
+def test_canada_only_open_offers():
+    (ok, why, v), d = _judge_jb(_jb_page("1 year to less than 2 years", OPEN_JB))
+    assert ok and v.zone == "Canada" and v.contract == "CDI" and v.experience == "1 an min." and "with or without" in v.visa_proof, why
+    assert d.extra["place"] == "Ajax, Ontario" and d.extra["salary"] == "44,62 $ CA / h" and d.published == "2026-10-21"
+    assert _judge_jb(_jb_page("7 months to less than 1 year", OPEN_JB))[0][0]
+    assert _judge_jb(_jb_page("Will train", OPEN_JB, "Temporary employment"))[0][2].contract == "CDD"
+    r = _judge_jb(_jb_page("1 year to less than 2 years", CLOSED_JB))[0]
+    assert not r[0] and "permis de travail" in r[1]
+    r = _judge_jb(_jb_page("3 years to less than 5 years", OPEN_JB))[0]
+    assert not r[0] and "3 ans" in r[1]
+    r = _judge_jb(_jb_page("5 years or more", OPEN_JB))[0]
+    assert not r[0]
+
+
+def test_open_to_foreigners_and_route():
+    from jobhunter.filters import canada_route, detect_contracts, open_to_foreigners
+    yes = ["Visa sponsorship: we do sponsor visas!", "Poste admissible au programme Mobilité francophone.", "LMIA requested",
+           "Nous accompagnons nos recrues : aide aux démarches d'immigration.", "International candidates are welcome."]
+    no = ["We are not able to sponsor visas.", "You must be legally authorized to work in Canada.", "This role is not eligible for visa sponsorship.",
+          "Vous devez détenir un permis de travail valide.", "Canadian citizens and permanent residents only.",
+          "Nous n'acceptons pas les candidats internationaux.", "We sponsor local sports teams.", "Data analyst in Toronto.",
+          "Without sponsorship. Candidates must hold a valid work permit."]
+    assert [t for t in yes if not open_to_foreigners(t)[0]] == []
+    assert [t for t in no if open_to_foreigners(t)[0]] == []
+    assert canada_route("Montréal, Québec") == "qc" and canada_route("Ajax, Ontario") == "hors_qc" and canada_route("Canada") == "inconnue"
+    assert not detect_contracts("Canadian citizens and permanent or temporary residents of Canada")
+    assert _canada().evaluate("Data Analyst", "Waterloo, Ontario · CDI", "").zone == "Canada"
+    assert not _canada().evaluate("Data Analyst", "Paris, France · CDI", "").ok

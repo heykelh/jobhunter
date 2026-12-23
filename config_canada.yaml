@@ -1,0 +1,111 @@
+# ═══════════════════════════════════════════════════════════════════
+#  JobHunter — Canada, uniquement les offres ouvertes à un candidat SANS permis de travail canadien
+#  Mêmes critères que config.yaml (mots-clés, contrats, expérience…), zone Canada.
+#  Page du site : onglet « Canada » · workflow GitHub : JobHunter Canada (toutes les 6 h)
+#
+#  Règle require_open_to_foreigners : une offre n'est gardée que si elle contient une preuve écrite :
+#    - Guichet-Emplois : « other candidates, with or without a valid Canadian work permit »
+#    - EIMT (LMIA) demandée ou approuvée, Mobilité francophone, parrainage de visa…
+#  Sans preuve, elle est écartée (visible dans l'onglet « Écartées » du site).
+# ═══════════════════════════════════════════════════════════════════
+extends: config.yaml
+
+zones: [canada]
+
+country_rules:
+  Canada:
+    require_open_to_foreigners: true
+
+max_details_per_company: 40
+experience_ai_per_run: 40
+
+companies:
+
+  # ─── Site officiel du gouvernement canadien ─────────────────────
+  - name: Guichet-Emplois
+    source: jobbank             # filtre « Canadians and international candidates » (fglo=1)
+    aggregator: true            # l'entreprise affichée est le vrai employeur
+    search_terms: [data analyst, database analyst, data scientist, business intelligence analyst, business data analyst,
+                   business analyst, data quality analyst, data, analyst, pricing analyst, artificial intelligence]
+    pages: 2
+    max_details: 60
+
+  # ─── Site français avec des offres au Canada ────────────────────
+  - name: Welcome to the Jungle (Canada)
+    source: wttj
+    aggregator: true
+    search_terms: [data canada, data montréal, analyste montréal, data toronto, ia montréal]
+    places: canada|montreal|quebec|toronto|ottawa|vancouver
+    pages: 1
+
+  # ─── Groupes français présents au Canada (SmartRecruiters) ──────
+  - name: Sopra Steria Canada
+    source: smartrecruiters
+    company_id: SopraSteria1
+    countries: [ca]
+
+  - name: ALTEN Canada
+    source: smartrecruiters
+    company_id: ALTEN
+    countries: [ca]
+
+  - name: Egis Canada
+    source: smartrecruiters
+    company_id: EgisGroup
+    countries: [ca]
+
+  - name: Accor Canada
+    source: smartrecruiters
+    company_id: AccorCorpo
+    countries: [ca]
+
+  # ─── Entreprises tech avec bureaux au Canada ────────────────────
+  - name: Databricks
+    source: greenhouse
+    board: databricks
+    places: &ca canada|toronto|montreal|vancouver|ottawa|calgary|quebec
+
+  - name: Stripe
+    source: greenhouse
+    board: stripe
+    places: *ca
+
+  - name: Datadog
+    source: greenhouse
+    board: datadog
+    places: *ca
+
+  - name: MongoDB
+    source: greenhouse
+    board: mongodb
+    places: *ca
+
+  - name: Cloudflare
+    source: greenhouse
+    board: cloudflare
+    places: *ca
+
+  - name: Okta
+    source: greenhouse
+    board: okta
+    places: *ca
+
+  - name: Elastic
+    source: greenhouse
+    board: elastic
+    places: *ca
+
+  - name: Pinterest
+    source: greenhouse
+    board: pinterest
+    places: *ca
+
+  - name: Anthropic
+    source: greenhouse
+    board: anthropic
+    places: *ca
+
+  - name: Notion
+    source: ashby
+    board: notion
+    places: *ca

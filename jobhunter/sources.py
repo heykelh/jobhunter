@@ -932,6 +932,8 @@ def collect_wttj(comp: dict, fetcher: Fetcher, keywords: list[str], keyword_hit=
                 offices = h.get("offices") or []
                 where = "; ".join(squash(" ".join(filter(None, [o.get("city"), o.get("state"), o.get("country")])))
                                   for o in offices if isinstance(o, dict))
+                if comp.get("places") and not _place_ok(comp, where):
+                    continue                                   # hors du pays suivi par cette page
                 ct = str(h.get("contract_type") or "")
                 ctx = squash(" · ".join(filter(None, [where, WTTJ_CONTRACTS.get(ct, ct.replace("_", " ")),
                                                       f"expérience minimum {h['experience_level_minimum']} ans"
@@ -1213,6 +1215,111 @@ def fetch_smartrecruiters_detail(fetcher: Fetcher, url: str) -> Detail:
 REED_API = "https://www.reed.co.uk/api/1.0"
 
 
+# ---------------------------------------------------------------- Guichet-Emplois / Job Bank (Canada)
+JOBBANK = "https://www.jobbank.gc.ca"
+PROVINCES = {"ON": "Ontario", "QC": "Québec", "BC": "Colombie-Britannique", "AB": "Alberta", "MB": "Manitoba",
+             "SK": "Saskatchewan", "NB": "Nouveau-Brunswick", "NS": "Nouvelle-Écosse", "PE": "Île-du-Prince-Édouard",
+             "NL": "Terre-Neuve-et-Labrador", "YT": "Yukon", "NT": "Territoires du Nord-Ouest", "NU": "Nunavut"}
+_EN_DATE = re.compile(r"(january|february|march|april|may|june|july|august|september|october|november|december)\s+(\d{1,2}),?\s+(20\d\d)", re.I)
+_JB_BANNER = re.compile(r"it looks like you are visiting job bank from outside canada\.?|if you are not (?:currently |legally )*authorized to work in canada, you "
+                        r"(?:can.t|should)[^.]*\.|most canadian employers will not hire you[^.]*\.|visit job bank.s page for foreign candidates[^.]*\.", re.I)
+
+
+def _en_date(text: str) -> str | None:
+    m = _EN_DATE.search(text or "")
+    return f"{m.group(3)}-{MONTHS[m.group(1).lower()]:02d}-{int(m.group(2)):02d}" if m else None
+
+
+def _jb_place(text: str) -> str:
+    """« Ajax (ON) » ou « St. Thomas, ON » → « Ajax, Ontario, Canada »."""
+    m = re.search(r"([^\d|·:]{2,50}?)\s*(?:\(|,\s*)(" + "|".join(PROVINCES) + r")\b\)?", text or "")
+    if not m:
+        return ""
+    city = re.split(r"\b(?:various locations?|locations?|lieu)\b\s*", squash(m.group(1)), flags=re.I)[-1]
+    city = " ".join(city.strip(" ,-").split()[-4:])
+    return f"{city}, {PROVINCES[m.group(2)]}, Canada"
+
+
+def collect_jobbank(comp: dict, fetcher: Fetcher, keywords: list[str], keyword_hit=None) -> tuple[list[Listing], list[str]]:
+    """Guichet-Emplois, site officiel du gouvernement canadien, filtre « Canadians and international candidates » (fglo=1)."""
+    from urllib.parse import urlencode
+    out, errors, read_ok = {}, [], False
+    for q in comp.get("search_terms") or keywords:
+        for page in range(1, int(comp.get("pages", 2)) + 1):
+            url = f"{JOBBANK}/jobsearch/jobsearch?" + urlencode({"searchstring": q, "fglo": 1, "sort": "D", "page": page})
+            try:
+                html = fetcher.get(url, render=comp.get("render", False))
+            except Exception as e:
+                errors.append(f"{url} → {type(e).__name__}: {str(e)[:120]}")
+                break
+            soup = BeautifulSoup(html, "lxml")
+            links = [a for a in soup.select('a[href*="/jobposting/"]') if re.search(r"/jobposting/\d+", a["href"])]
+            if not links:
+                if re.search(r"job bank|jobs? found|no results|0 results", soup.get_text(" "), re.I):
+                    read_ok = True
+                elif fetcher.dump_dir:
+                    _dump(fetcher, comp["name"], url, html)
+                break
+            read_ok = True
+            for a in links:
+                jid = re.search(r"/jobposting/(\d+)", a["href"]).group(1)
+                t = a.select_one(".noctitle") or a.select_one("h3") or a
+                title = clean_title(t.get_text(" "))
+                title = re.sub(r"^(?:(?:new|on site|hybrid|remote|telework|direct apply|verified|lmia requested|job bank)\s+)+", "", title, flags=re.I)
+                if not title or (keyword_hit and not keyword_hit(title)):
+                    continue
+                box = a.find_parent("article") or a
+                lines = [squash(x) for x in box.get_text("\n").split("\n") if squash(x)]
+                biz = a.select_one(".business")
+                employer = squash(biz.get_text(" ")) if biz else next(
+                    (lines[i + 1] for i, x in enumerate(lines[:-1]) if _EN_DATE.search(x)), None)
+                loc = a.select_one(".location")
+                where = _jb_place(squash(loc.get_text(" ")) if loc else " | ".join(lines))
+                link = f"{JOBBANK}/jobsearch/jobposting/{jid}"
+                out.setdefault(link, Listing(url=link, title=title[:1].upper() + title[1:], context=where or "Canada",
+                                             published=_en_date(" ".join(lines)), employer=employer))
+    fetcher.diag.append(f"[jobbank] {len(out)} offres avec mots-clés, ouvertes aux candidats internationaux")
+    if not out and read_ok:
+        fetcher.empty_ok = True
+    elif not out and not errors:
+        errors.append("Guichet-Emplois : page reçue sans aucune offre reconnaissable (site changé ou robot refusé)")
+    return list(out.values()), (errors if not out else [])
+
+
+def fetch_jobbank_detail(fetcher: Fetcher, url: str, html: str | None = None) -> Detail:
+    soup = BeautifulSoup(html if html is not None else fetcher.get(url), "lxml")
+    page = _page_text(soup)
+    text = _JB_BANNER.sub(" ", page)
+    for end in ("Similar job postings", "Job market information", "Report a problem"):
+        i = text.find(end)
+        if i > 300:
+            text = text[:i]
+    terms = []
+    if re.search(r"permanent employment", text, re.I):
+        terms.append("Permanent employment")
+    elif re.search(r"(?:temporary|seasonal|casual|term or contract)[^.]{0,20}employment|term or contract", text, re.I):
+        terms.append("Fixed term")
+    # « 1 year to less than 2 years », « 7 months to less than 1 year », « Will train », « 5 years or more »
+    exp = ""
+    m = re.search(r"experience\s*:?\s*(will train|no experience|experience an asset|(\d+)\s*(?:(months?|years?)\s*)?(?:to less than \d+ (months?|years?)|or more))", text, re.I)
+    if m:
+        unit = (m.group(3) or m.group(4) or "").lower()
+        exp = f"Experience level: {m.group(2)} years" if m.group(2) and unit.startswith("year") else "Experience level: entry"
+    lmia = "LMIA requested" if re.search(r"lmia[^.]{0,60}(?:requested|under review)", text, re.I) else \
+           "LMIA approved" if re.search(r"approved lmia|lmia[^.]{0,30}approved", text, re.I) else ""
+    where = _jb_place(text[:3000])
+    d = Detail(text=squash(text)[:20000], structured=" · ".join(filter(None, [where or "Canada", *terms, lmia, exp])),
+               published=_en_date(text))
+    if where:
+        d.extra["place"] = where.replace(", Canada", "")
+    m = re.search(r"\$?\s?(\d[\d,]*(?:\.\d\d)?)(?: to \$?\s?(\d[\d,]*(?:\.\d\d)?))?\s*(hour(?:ly)?|annual(?:ly)?|year(?:ly)?|month(?:ly)?|week(?:ly)?)", text, re.I)
+    if m and float(m.group(1).replace(",", "")) >= 10:
+        per = {"h": "h", "a": "an", "y": "an", "m": "mois", "w": "semaine"}[m.group(3)[0].lower()]
+        num = lambda x: x.replace(",", " ").replace(".00", "").replace(".", ",")
+        d.extra["salary"] = " à ".join(num(x) for x in m.group(1, 2) if x) + f" $ CA / {per}"
+    return d
+
+
 def _reed_auth():
     import os
     key = os.getenv("REED_API_KEY", "").strip()
@@ -1302,6 +1409,8 @@ def detail_for(comp: dict, fetcher: Fetcher, url: str) -> Detail:
         return fetch_smartrecruiters_detail(fetcher, url)
     if comp.get("source") == "wttj":
         return fetch_wttj_detail(fetcher, url)
+    if comp.get("source") == "jobbank":
+        return fetch_jobbank_detail(fetcher, url)
     return fetch_detail(fetcher, url, render=comp.get("render_detail", comp.get("render", False)))
 
 
@@ -1440,7 +1549,7 @@ def collect(comp: dict, fetcher: Fetcher, keywords: list[str], keyword_hit,
             state: dict | None = None) -> tuple[list[Listing], list[str]]:
     """Renvoie (offres trouvées, erreurs par URL)."""
     src = comp.get("source", "html")
-    if src in ("workday", "sequence", "reed", "smartrecruiters", "francetravail", "seek", "wttj",
+    if src in ("workday", "sequence", "reed", "smartrecruiters", "francetravail", "seek", "wttj", "jobbank",
                "greenhouse", "lever", "ashby", "amazon", "workable"):
         fetcher.diag = []
         if src == "smartrecruiters":
@@ -1453,6 +1562,8 @@ def collect(comp: dict, fetcher: Fetcher, keywords: list[str], keyword_hit,
             return ls, []
         if src == "wttj":
             return collect_wttj(comp, fetcher, keywords, keyword_hit)
+        if src == "jobbank":
+            return collect_jobbank(comp, fetcher, keywords, keyword_hit)
         if src == "seek":
             return collect_seek(comp, fetcher, keywords, keyword_hit)
         if src == "francetravail":

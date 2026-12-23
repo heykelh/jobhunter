@@ -50,17 +50,15 @@ Un passage s'arrête de lui-même après 38 minutes (`time_budget_minutes`). Le 
 
 ---
 
-### Cinq listes : sites carrière, sites d'emploi, Workday · SmartRecruiters, Nouvelle-Zélande, entreprises US
+### Trois listes : sites carrière, sites d'emploi, Canada
 
 | Liste | Sources | Réglages | Robot (GitHub Actions) | Données |
 |---|---|---|---|---|
 | Sites carrière (page d'accueil) | une cinquantaine d'entreprises : groupe SNCF et filiales (Connect & Tech, Keolis, Geodis, Hexafret), RATP, Eurostar, constructeurs (Alstom, Siemens Mobility, Hitachi Rail, Wabtec), ingénieries (Systra, Egis, Setec), SGP, IDFM, Transdev, Getlink, ESN (Sopra Steria, Capgemini, Akkodis, ALTEN, Expleo, Segula), banques… | `config.yaml` | **JobHunter**, toutes les 30 min | `docs/data/` |
 | Sites d'emploi (`?p=boards`) | Welcome to the Jungle, HelloWork, jobs.ch, jobup.ch, Moovijob, France Travail (si clés ajoutées) ; APEC désactivé : anti-robot | `config_boards.yaml` (reprend les critères de `config.yaml`) | **JobHunter sites d'emploi**, toutes les 2 h | `docs/data/boards/` |
-| Workday · SmartRecruiters (`?p=ats`) | API publiques Workday et SmartRecruiters d'une quarantaine d'employeurs (Banque de France, Sanofi, Chanel, Renault, Publicis, Free, Talan…) | `config_ats.yaml` (reprend les critères de `config.yaml`) | **JobHunter Workday SmartRecruiters**, toutes les 4 h | `docs/data/ats/` |
-| Nouvelle-Zélande (`?p=nz`) | SEEK (n°1 en NZ) + employeurs sur place (Accor Pacific, Pernod Ricard Winemakers, Deloitte NZ, PwC, Contact Energy…) ; offres réservées aux personnes ayant déjà le droit de travailler en NZ écartées | `config_nz.yaml` (reprend les critères de `config.yaml`, zone NZ) | **JobHunter Nouvelle-Zelande**, toutes les 6 h | `docs/data/nz/` |
-| Entreprises US (`?p=us`) | API publiques Greenhouse, Lever, Ashby, Amazon et Workday de 22 entreprises américaines (Datadog, Databricks, Stripe, Airbnb, OpenAI, Anthropic, Palantir, Amazon, Salesforce, NVIDIA…) ; seuls leurs postes en France / Suisse / Luxembourg sont gardés | `config_us.yaml` (reprend les critères de `config.yaml`) | **JobHunter entreprises US**, toutes les 6 h | `docs/data/us/` |
+| Canada (`?p=canada`) | Guichet-Emplois (site officiel, filtre candidats internationaux), Welcome to the Jungle Canada et 14 employeurs ; seules les offres qui acceptent par écrit un candidat sans permis de travail sont gardées | `config_canada.yaml` (reprend les critères de `config.yaml`, zone Canada) | **JobHunter Canada**, toutes les 6 h | `docs/data/canada/` |
 
-On passe de l'une à l'autre avec le sélecteur en haut du site. Chaque page a son bouton « Lancer une recherche ». Une offre déjà présente dans une liste n'est pas ajoutée aux autres. Le suivi des candidatures et les CV sont communs aux cinq listes.
+On passe de l'une à l'autre avec le sélecteur en haut du site. Chaque page a son bouton « Lancer une recherche ». Une offre déjà présente dans une liste n'est pas ajoutée aux autres. Le suivi des candidatures et les CV sont communs aux trois listes.
 
 ## 2. Le tri des offres
 
@@ -70,10 +68,11 @@ Une offre est retenue seulement si elle passe **toutes** les étapes. Sinon, ell
 |---|---|---|
 | Titre | contient un mot-clé (`keywords`) | « Mécanicien avion » |
 | Titre | ne contient aucun mot exclu (`exclude_title`) | « Senior Data Analyst », « Stage… », « Team Leader… », « …Datacenter » |
-| Lieu | Île-de-France, Suisse ou Luxembourg | « Data Analyst, Lyon » |
+| Lieu | Île-de-France, Suisse ou Luxembourg (page Canada : Canada) | « Data Analyst, Lyon » |
+| Permis de travail (page Canada) | l'offre dit qu'elle accepte un candidat sans permis canadien (Guichet-Emplois « with or without a valid Canadian work permit », EIMT demandée, Mobilité francophone, visa pris en charge) ; aucune mention = écartée | « You must be authorized to work in Canada » |
 | Stage déguisé | « Type de contrat : Stage », « stage de 6 mois », « gratification »… même si « CDD » figure aussi | « Data Visualization Analyst, stage 6 mois » |
 | Allemand (tous pays) | l'offre exige l'allemand, est rédigée en allemand ou porte (m/w/d) ; « l'allemand est un atout » reste accepté | « Data Analyst (m/w/d) » |
-| Contrat | CDI ou CDD, écrit sur la fiche (contrat non précisé = écartée) | « Alternance », « VIE » |
+| Contrat | CDI ou CDD ; contrat non précisé = gardée avec la mention « Contrat non précisé » | « Alternance », « VIE » |
 | Expérience | 2 ans maximum (`max_experience_years`), trouvée sur la fiche ou par l'IA (non précisée = écartée) | « Niveau d'expérience : 3 - 5 ans » |
 | IA | relit l'expérience sur la fiche | « vous justifiez d'une expérience réussie de plusieurs années… » |
 
@@ -206,7 +205,7 @@ L'API officielle de France Travail donne ses offres et celles de ses sites parte
 2. Dans GitHub → Settings → Secrets and variables → Actions, ajoute `FT_CLIENT_ID` et `FT_CLIENT_SECRET`.
 3. Dans `config_boards.yaml`, passe `enabled: false` à `true` dans le bloc France Travail.
 
-Les plateformes Workday et SmartRecruiters n'ont pas de recherche commune à toutes les entreprises : pour suivre un nouvel employeur, ajoute-le à `config_ats.yaml` (la marche à suivre est en tête du fichier).
+Pour suivre un employeur sur Workday, SmartRecruiters, Greenhouse…, copie un bloc existant du même type dans `config.yaml` ou `config_canada.yaml`.
 
 ## 6. Vérifier que tout tourne
 
@@ -273,15 +272,11 @@ git push
 jobhunter/                     ← racine du dépôt
 ├─ config.yaml                 critères + liste des entreprises
 ├─ config_boards.yaml          sites d'emploi FR/CH/LU (mêmes critères)
-├─ config_ats.yaml             employeurs sur Workday et SmartRecruiters (mêmes critères)
-├─ config_nz.yaml              Nouvelle-Zélande : SEEK et employeurs sur place
-├─ config_us.yaml              entreprises américaines qui recrutent en France
+├─ config_canada.yaml          Canada : offres ouvertes sans permis de travail
 ├─ requirements.txt
 ├─ .github/workflows/jobhunter.yml   robot des sites carrière
 ├─ .github/workflows/boards.yml      robot des sites d'emploi
-├─ .github/workflows/ats.yml         robot Workday et SmartRecruiters
-├─ .github/workflows/nz.yml          robot Nouvelle-Zélande
-├─ .github/workflows/us.yml          robot entreprises US
+├─ .github/workflows/canada.yml      robot Canada
 ├─ .github/workflows/cv.yml          CV d'une offre, à la demande
 ├─ jobhunter/                  le robot (Python)
 │  ├─ __main__.py              déroulé d'un passage (tri, revérification, notifs)

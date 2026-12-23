@@ -161,6 +161,17 @@
 
   /* ======================= Contenu (partie claire) ======================= */
   main.wrap { padding-top: 30px; padding-bottom: 72px; }
+  .guide { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; margin-bottom: 16px; }
+  .guide > summary { cursor: pointer; padding: 14px 18px; font-weight: 500; font-size: 16px; }
+  .guide-body { padding: 0 18px 18px; max-width: 78ch; font-size: 15px; line-height: 1.55; }
+  .guide h3 { font-size: 16px; font-weight: 500; margin: 20px 0 8px; }
+  .guide dt { font-weight: 500; margin-top: 10px; } .guide dd { margin: 2px 0 0; }
+  .guide ul { margin: 0; padding-left: 20px; } .guide li { margin: 6px 0; }
+  .guide a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  .g-date { color: var(--muted); font-size: 13.5px; margin: 0; }
+  .g-copy { border: 1px dashed var(--rule); border-radius: 8px; padding: 12px 14px; margin: 0 0 10px; }
+  .g-warn { margin: 18px 0 0; }
+  .countries[hidden] { display: none; }
   .countries { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
   .countries button { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 8px; font-size: 14.5px;
                       background: var(--surface); color: var(--ink); border: 1px solid var(--rule); cursor: pointer; }
@@ -302,9 +313,7 @@
       <nav class="lists" aria-label="Listes d'offres">
         <a href="./" data-list="main">Sites carrière</a>
         <a href="./?p=boards" data-list="boards">Sites d'emploi</a>
-        <a href="./?p=ats" data-list="ats" title="Offres lues directement sur les plateformes Workday et SmartRecruiters">Workday · <span class="sr-long">SmartRecruiters</span><span class="sr-short">SR</span></a>
-        <a href="./?p=nz" data-list="nz" title="Offres en Nouvelle-Zélande (SEEK et employeurs qui parrainent)"><span class="sr-long">Nouvelle-Zélande</span><span class="sr-short">NZ</span></a>
-        <a href="./?p=us" data-list="us" title="Entreprises américaines qui recrutent en France"><span class="sr-long">Entreprises US</span><span class="sr-short">US</span></a>
+        <a href="./?p=canada" data-list="canada" title="Offres au Canada ouvertes aux candidats sans permis de travail">Canada</a>
       </nav>
       <div class="right">
         <button class="btn-board" id="install" hidden>Installer l'appli</button>
@@ -317,7 +326,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
         <span id="go-label">Lancer une recherche maintenant</span>
       </button>
-      <p class="what" id="run-what" data-us="Le robot va interroger les plateformes de recrutement d'<strong>entreprises américaines qui recrutent en France</strong> (Datadog, Databricks, Stripe, Airbnb, OpenAI, Anthropic, Palantir, Amazon, Salesforce, NVIDIA, Adobe, Mastercard, PayPal, Morgan Stanley…) et ne garder que leurs postes data en France, en Suisse et au Luxembourg. Compte <strong>5 à 20 minutes</strong>. Tu peux fermer la page, il continue sans toi." data-nz="Le robot va lire <strong>SEEK</strong>, le premier site d'emploi néo-zélandais, et les recrutements d'employeurs sur place (Accor Pacific, Pernod Ricard Winemakers, Deloitte NZ, PwC, Contact Energy…) avec tes mots-clés en anglais. Il écarte les offres réservées aux personnes qui ont déjà le droit de travailler en Nouvelle-Zélande. Compte <strong>10 à 20 minutes</strong>. Tu peux fermer la page, il continue sans toi." data-ats="Le robot va interroger <strong>Workday et SmartRecruiters</strong>, les plateformes de recrutement d'une quarantaine d'employeurs (Banque de France, Sanofi, Chanel, Renault, Publicis, Free, Talan…), avec tes mots-clés. Il garde les offres qui collent à tes critères et t'envoie une notif par nouvelle offre. Une offre déjà vue dans une autre liste n'est pas ajoutée deux fois. Compte <strong>10 à 20 minutes</strong>. Tu peux fermer la page, il continue sans toi." data-boards="Le robot va lire <strong>les grands sites d'emploi</strong> (Welcome to the Jungle, HelloWork, jobs.ch, jobup.ch, Moovijob) avec tes mots-clés. Il ouvre chaque fiche, garde celles qui collent à tes critères et t'envoie une notif par nouvelle offre. Une offre déjà vue sur un site carrière n'est pas ajoutée deux fois. Compte <strong>10 à 25 minutes</strong>. Tu peux fermer la page, il continue sans toi.">Le robot va visiter <strong>tous les sites carrière que tu suis</strong>, un par un. Il garde les offres qui collent à tes critères et t'envoie une notif par nouvelle offre. Le CV adapté se fait ensuite à la demande, depuis chaque offre. Compte <strong>10 à 25 minutes</strong>. Tu peux fermer la page, il continue sans toi.</p>
+      <p class="what" id="run-what" data-canada="Le robot va lire le <strong>Guichet-Emplois</strong>, le site officiel du gouvernement canadien, filtré sur les offres ouvertes aux candidats internationaux, puis les offres au Canada de Welcome to the Jungle et de 14 employeurs. Il ne garde que les offres où il est <strong>écrit noir sur blanc</strong> que l'employeur accepte un candidat sans permis de travail. Compte <strong>10 à 20 minutes</strong>. Tu peux fermer la page, il continue sans toi." data-boards="Le robot va lire <strong>les grands sites d'emploi</strong> (Welcome to the Jungle, HelloWork, jobs.ch, jobup.ch, Moovijob) avec tes mots-clés. Il ouvre chaque fiche, garde celles qui collent à tes critères et t'envoie une notif par nouvelle offre. Une offre déjà vue sur un site carrière n'est pas ajoutée deux fois. Compte <strong>10 à 25 minutes</strong>. Tu peux fermer la page, il continue sans toi.">Le robot va visiter <strong>tous les sites carrière que tu suis</strong>, un par un. Il garde les offres qui collent à tes critères et t'envoie une notif par nouvelle offre. Le CV adapté se fait ensuite à la demande, depuis chaque offre. Compte <strong>10 à 25 minutes</strong>. Tu peux fermer la page, il continue sans toi.</p>
       <p class="last" id="run-last"></p>
       <div class="run-live" id="run-live" hidden></div>
     </section>
@@ -352,6 +361,45 @@
 
 <main class="wrap">
   <section id="tab-jobs">
+    <details class="guide" id="guide-canada" hidden>
+      <summary>Partir au Canada depuis la France : permis, sites où postuler, texte à coller</summary>
+      <div class="guide-body">
+        <p class="g-date">Vérifié le 23 décembre 2026. Les règles changent souvent : confirme sur canada.ca avant toute démarche.</p>
+
+        <h3>Les permis possibles</h3>
+        <dl>
+          <dt>Mobilité francophone : la voie à viser en premier</dt>
+          <dd>Pour un poste <strong>hors Québec</strong>. L'employeur t'embauche sans étude du marché du travail (EIMT), sous le code C16, et paie 230 $ CA. Il te faut une offre d'emploi et une preuve de français oral (niveau NCLC 5) : test TEF Canada ou TCF Canada, ou preuve d'études suivies en français.</dd>
+          <dt>Entrée express, catégorie français</dt>
+          <dd>Résidence permanente <strong>sans offre d'emploi</strong>, hors Québec. Il faut le niveau NCLC 7 dans les quatre épreuves de français et assez de points. Dernier tirage : 16 décembre 2026, 3 000 invitations, 424 points. <a href="https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express.html" target="_blank" rel="noopener">Page officielle</a></dd>
+          <dt>Permis avec EIMT</dt>
+          <dd>La voie habituelle au Québec. L'employeur doit prouver qu'il ne trouve personne sur place et paie 1 000 $ CA : plus lourd, donc plus rare. Vise les offres marquées « EIMT demandée » ou « approuvée ».</dd>
+          <dt>PVT et Jeunes professionnels</dt>
+          <dd>Réservés aux 18-35 ans. Saison 2027 ouverte depuis le 14 décembre 2026.</dd>
+        </dl>
+
+        <h3>Où postuler</h3>
+        <ul>
+          <li><a href="https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=data+analyst&fglo=1&sort=D" target="_blank" rel="noopener">Guichet-Emplois, candidats internationaux</a> : site officiel, lu par le robot.</li>
+          <li><a href="https://www.guichetemplois.gc.ca/travailleurs-etrangers-temporaires" target="_blank" rel="noopener">Guichet-Emplois, travailleurs étrangers</a> : employeurs qui ont demandé ou obtenu une EIMT.</li>
+          <li><a href="https://talentmontreal.com/fr/emplois" target="_blank" rel="noopener">Talent Montréal</a> : réservé aux travailleurs internationaux. Nouvelles offres annoncées pour 2027.</li>
+          <li><a href="https://www.quebecentete.com/" target="_blank" rel="noopener">Québec en tête</a> : recrutements de la ville de Québec ouverts à l'international. Prochain cycle du 14 janvier au 15 février 2027.</li>
+          <li><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/hire-temporary-foreign/french-speaking-bilingual-workers-outside-quebec/destination-canada.html" target="_blank" rel="noopener">Destination Canada Forum Mobilité</a> : salon gratuit avec des employeurs hors Québec. L'édition 2026 est passée, guette la suivante.</li>
+        </ul>
+
+        <h3>Aides gratuites</h3>
+        <ul>
+          <li><strong>France Travail, équipe Mobilité internationale</strong> : accompagne les demandeurs d'emploi qui ont un projet au Canada. Demande-la à ton conseiller.</li>
+          <li><a href="https://www.connexionsfrancophones.ca/fr" target="_blank" rel="noopener">Connexions Francophones</a> : aide à l'emploi et à l'installation hors Québec, une fois ton dossier accepté par le Canada.</li>
+        </ul>
+
+        <h3>À coller dans tes candidatures hors Québec</h3>
+        <p class="g-copy" id="g-text" lang="en">I am a French citizen and a native French speaker. For positions outside Quebec, you can hire me without an LMIA through the Francophone Mobility program (LMIA exemption code C16). On your side, it takes an offer of employment submitted in the IRCC Employer Portal and a CA$230 compliance fee. I take care of the work permit application.</p>
+        <button class="btn" type="button" id="g-copy">Copier le texte</button>
+
+        <p class="g-warn"><strong>Ne paie jamais pour obtenir une offre ou une EIMT.</strong> C'est l'employeur qui paie ces frais. Quelqu'un qui te demande de l'argent est un escroc.</p>
+      </div>
+    </details>
     <div class="countries" id="countries" role="group" aria-label="Filtrer par pays"></div>
     <div class="filters">
       <input type="search" id="q" placeholder="Rechercher un intitulé" aria-label="Rechercher un intitulé">
@@ -392,10 +440,8 @@
 
 <script>
 const $ = s => document.querySelector(s);
-// Deux listes sur la même page : sites carrière (data/) et sites d'emploi (data/boards/)
-// Cinq listes sur la même page : sites carrière (data/), sites d'emploi (data/boards/), entreprises US (data/us/),
-// Workday · SmartRecruiters (data/ats/), Nouvelle-Zélande (data/nz/)
-const LISTS = { main: "Sites carrière", boards: "Sites d'emploi", ats: "Workday · SmartRecruiters", nz: "Nouvelle-Zélande", us: "Entreprises US" };
+// Trois listes sur la même page : sites carrière (data/), sites d'emploi (data/boards/), Canada (data/canada/)
+const LISTS = { main: "Sites carrière", boards: "Sites d'emploi", canada: "Canada" };
 const LIST = (p => LISTS[p] && p !== "main" ? p : "main")(new URLSearchParams(location.search).get("p"));
 const DATA_DIR = LIST === "main" ? "data" : "data/" + LIST;
 const API_RUN = LIST === "main" ? "api/run" : "api/run?w=" + LIST;
@@ -475,12 +521,12 @@ const sortKey = j => { const d = pubDate(j.published); return d && !isNaN(d) ? d
 const scoreOf = j => (j.match && typeof j.match.score === "number") ? j.match.score : -1;
 
 // ---------------------------------------------------------------- drapeaux (images intégrées : les emojis drapeaux ne s'affichent pas sous Windows)
-const FLAG_SVG = {"France": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGlkPSJmbGFnLWljb25zLWZyIiB2aWV3Qm94PSIwIDAgNjQwIDQ4MCI+PHBhdGggZmlsbD0iIzAwMDA5MSIgZD0iTTAgMGgyMTMuM3Y0ODBIMHoiLz48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMjEzLjMgMGgyMTMuNHY0ODBIMjEzLjN6Ii8+PHBhdGggZmlsbD0iI2UxMDAwZiIgZD0iTTQyNi43IDBINjQwdjQ4MEg0MjYuN3oiLz48L3N2Zz4=",
+const FLAG_SVG = {"Canada": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGlkPSJmbGFnLWljb25zLWNhIiB2aWV3Qm94PSIwIDAgNjQwIDQ4MCI+CiAgPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTE1MC4yIDBoMzM5Ljd2NDgwSDE1MC4yeiIvPgogIDxwYXRoIGZpbGw9IiNkNTJiMWUiIGQ9Ik0wIDBoMTUwLjJ2NDgwSDB6bTQ4OS45IDBINjQwdjQ4MEg0ODkuOXpNMzI2LjIgMzc0bC0zLTU5LjdhNi42IDYuNiAwIDAgMSA3LjYtNi44bDU5LjUgMTAuNC04LTIyLjFhNSA1IDAgMCAxIDEuMy01bDY1LjItNTIuOC0xNC44LTdhNC41IDQuNSAwIDAgMS0yLjQtNS41bDEzLTM5LjYtMzcuNiA4YTQuNSA0LjUgMCAwIDEtNS0yLjZsLTcuMy0xNy4xLTI5LjMgMzEuNGE0LjUgNC41IDAgMCAxLTcuNy00bDE0LjEtNzIuOC0yMi42IDEzLjFhNC41IDQuNSAwIDAgMS02LjMtMS45TDMyMCA5NWwtMjMgNDUuMWE0LjUgNC41IDAgMCAxLTYuMyAybC0yMi42LTEzLjIgMTQuMSA3Mi45YTQuNSA0LjUgMCAwIDEtNy43IDMuOWwtMjkuMy0zMS40LTcuMiAxN2E0LjUgNC41IDAgMCAxLTUgMi43bC0zNy42LTggMTIuOSAzOS42YTQuNSA0LjUgMCAwIDEtMi40IDUuNWwtMTQuNyA2LjkgNjUuMiA1Mi43YTUgNSAwIDAgMSAxLjQgNWwtOCAyMi4yIDU5LjQtMTAuNGE2LjYgNi42IDAgMCAxIDcuNyA2LjhsLTMuMSA1OS43eiIvPgo8L3N2Zz4K", "France": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGlkPSJmbGFnLWljb25zLWZyIiB2aWV3Qm94PSIwIDAgNjQwIDQ4MCI+PHBhdGggZmlsbD0iIzAwMDA5MSIgZD0iTTAgMGgyMTMuM3Y0ODBIMHoiLz48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMjEzLjMgMGgyMTMuNHY0ODBIMjEzLjN6Ii8+PHBhdGggZmlsbD0iI2UxMDAwZiIgZD0iTTQyNi43IDBINjQwdjQ4MEg0MjYuN3oiLz48L3N2Zz4=",
   "Suisse": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGlkPSJmbGFnLWljb25zLWNoIiB2aWV3Qm94PSIwIDAgNjQwIDQ4MCI+PGcgZmlsbC1ydWxlPSJldmVub2RkIiBzdHJva2Utd2lkdGg9IjFwdCI+PHBhdGggZmlsbD0icmVkIiBkPSJNMCAwaDY0MHY0ODBIMHoiLz48ZyBmaWxsPSIjZmZmIj48cGF0aCBkPSJNMTcwIDE5NWgzMDB2OTBIMTcweiIvPjxwYXRoIGQ9Ik0yNzUgOTBoOTB2MzAwaC05MHoiLz48L2c+PC9nPjwvc3ZnPg==",
   "Luxembourg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGlkPSJmbGFnLWljb25zLWx1IiB2aWV3Qm94PSIwIDAgNjQwIDQ4MCI+PHBhdGggZmlsbD0iI2VkMjkzOSIgZD0iTTAgMGg2NDB2MTYwSDB6Ii8+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMTYwaDY0MHYxNjBIMHoiLz48cGF0aCBmaWxsPSIjMDBhMWRlIiBkPSJNMCAzMjBoNjQwdjE2MEgweiIvPjwvc3ZnPg==",
   "Nouvelle-Zélande": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBpZD0iZmxhZy1pY29ucy1ueiIgdmlld0JveD0iMCAwIDY0MCA0ODAiPgogIDxkZWZzPgogICAgPGcgaWQ9Im56LWIiPgogICAgICA8ZyBpZD0ibnotYSI+CiAgICAgICAgPHBhdGggZD0iTTAtLjN2LjVsMS0uNXoiLz4KICAgICAgICA8cGF0aCBkPSJNLjIuMyAwLS4xbDEtLjJ6Ii8+CiAgICAgIDwvZz4KICAgICAgPHVzZSB4bGluazpocmVmPSIjbnotYSIgdHJhbnNmb3JtPSJzY2FsZSgtMSAxKSIvPgogICAgICA8dXNlIHhsaW5rOmhyZWY9IiNuei1hIiB0cmFuc2Zvcm09InJvdGF0ZSg3MiAwIDApIi8+CiAgICAgIDx1c2UgeGxpbms6aHJlZj0iI256LWEiIHRyYW5zZm9ybT0icm90YXRlKC03MiAwIDApIi8+CiAgICAgIDx1c2UgeGxpbms6aHJlZj0iI256LWEiIHRyYW5zZm9ybT0ic2NhbGUoLTEgMSlyb3RhdGUoNzIpIi8+CiAgICA8L2c+CiAgPC9kZWZzPgogIDxwYXRoIGZpbGw9IiMwMDI0N2QiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMGg2NDB2NDgwSDB6Ii8+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTExMSAzNi4xKXNjYWxlKC42NjgyNSkiPgogICAgPHVzZSB4bGluazpocmVmPSIjbnotYiIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoOTAwIDEyMClzY2FsZSg0NS40KSIvPgogICAgPHVzZSB4bGluazpocmVmPSIjbnotYiIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2NjMTQyYiIgdHJhbnNmb3JtPSJtYXRyaXgoMzAgMCAwIDMwIDkwMCAxMjApIi8+CiAgPC9nPgogIDxnIHRyYW5zZm9ybT0icm90YXRlKDgyIDUyNS4yIDExNC42KXNjYWxlKC42NjgyNSkiPgogICAgPHVzZSB4bGluazpocmVmPSIjbnotYiIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIgdHJhbnNmb3JtPSJyb3RhdGUoLTgyIDUxOSAtNDU3Ljcpc2NhbGUoNDAuNCkiLz4KICAgIDx1c2UgeGxpbms6aHJlZj0iI256LWIiIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNjYzE0MmIiIHRyYW5zZm9ybT0icm90YXRlKC04MiA1MTkgLTQ1Ny43KXNjYWxlKDI1KSIvPgogIDwvZz4KICA8ZyB0cmFuc2Zvcm09InJvdGF0ZSg4MiA1MjUuMiAxMTQuNilzY2FsZSguNjY4MjUpIj4KICAgIDx1c2UgeGxpbms6aHJlZj0iI256LWIiIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmYiIHRyYW5zZm9ybT0icm90YXRlKC04MiA2NjguNiAtMzI3Ljcpc2NhbGUoNDUuNCkiLz4KICAgIDx1c2UgeGxpbms6aHJlZj0iI256LWIiIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNjYzE0MmIiIHRyYW5zZm9ybT0icm90YXRlKC04MiA2NjguNiAtMzI3Ljcpc2NhbGUoMzApIi8+CiAgPC9nPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0xMTEgMzYuMSlzY2FsZSguNjY4MjUpIj4KICAgIDx1c2UgeGxpbms6aHJlZj0iI256LWIiIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmYiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDkwMCA0ODApc2NhbGUoNTAuNCkiLz4KICAgIDx1c2UgeGxpbms6aHJlZj0iI256LWIiIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNjYzE0MmIiIHRyYW5zZm9ybT0ibWF0cml4KDM1IDAgMCAzNSA5MDAgNDgwKSIvPgogIDwvZz4KICA8cGF0aCBmaWxsPSIjMDEyMTY5IiBkPSJNMCAwaDMyMHYyNDBIMHoiLz4KICA8cGF0aCBmaWxsPSIjZmZmIiBkPSJtMzcuNSAwIDEyMiA5MC41TDI4MSAwaDM5djMxbC0xMjAgODkuNSAxMjAgODlWMjQwaC00MGwtMTIwLTg5LjVMNDAuNSAyNDBIMHYtMzBsMTE5LjUtODlMMCAzMlYweiIvPgogIDxwYXRoIGZpbGw9IiNjODEwMmUiIGQ9Ik0yMTIgMTQwLjUgMzIwIDIyMHYyMGwtMTM1LjUtOTkuNXptLTkyIDEwIDMgMTcuNS05NiA3Mkgwek0zMjAgMHYxLjVsLTEyNC41IDk0IDEtMjJMMjk1IDB6TTAgMGwxMTkuNSA4OGgtMzBMMCAyMXoiLz4KICA8cGF0aCBmaWxsPSIjZmZmIiBkPSJNMTIwLjUgMHYyNDBoODBWMHpNMCA4MHY4MGgzMjBWODB6Ii8+CiAgPHBhdGggZmlsbD0iI2M4MTAyZSIgZD0iTTAgOTYuNXY0OGgzMjB2LTQ4ek0xMzYuNSAwdjI0MGg0OFYweiIvPgo8L3N2Zz4K"};
-const ZONE_COUNTRY = { "Île-de-France": "France", "Luxembourg": "Luxembourg", "Suisse": "Suisse", "Nouvelle-Zélande": "Nouvelle-Zélande" };
-const COUNTRY_ORDER = ["France", "Suisse", "Luxembourg", "Nouvelle-Zélande"];
+const ZONE_COUNTRY = { "Île-de-France": "France", "Luxembourg": "Luxembourg", "Suisse": "Suisse", "Canada": "Canada" };
+const COUNTRY_ORDER = ["France", "Suisse", "Luxembourg"];
 const countryOf = j => j.country || ZONE_COUNTRY[j.zone] || j.zone || "?";
 const I = d => `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICON = {
@@ -495,12 +541,13 @@ const ICON = {
   ext: I('<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>'),
 };
 const flag = c => FLAG_SVG[c] ? `<img class="flag" src="${FLAG_SVG[c]}" alt="${esc(c)}" title="${esc(c)}">` : ICON.globe;
+const VISA_ROUTE = { hors_qc: "Hors Québec : Mobilité francophone possible", qc: "Québec : EIMT en général nécessaire", inconnue: "Province à vérifier" };
 const SPONSOR = {
   skilled: ["good", ICON.shield, "Sponsor de visa", "Employeur inscrit au registre britannique des sponsors (Skilled Worker)"],
   other: ["warn", ICON.alert, "Sponsor d'un autre visa", "Licence de sponsor, mais pas pour le visa Skilled Worker"],
   false: ["bad", ICON.ban, "Pas sponsor de visa", "Employeur absent du registre britannique des sponsors"],
 };
-let country = store.get("jh-country", "");
+let country = LIST === "canada" ? "" : store.get("jh-country", "");      // le filtre par pays ne sert pas sur la page Canada
 $("#sort").value = store.get("jh-sort", "date");
 
 async function load(name, fallback) {
@@ -521,7 +568,7 @@ async function init() {
   $("#updated").textContent = jobs.updated ? `Mis à jour ${ago(jobs.updated)}` : "Pas encore de données";
   if (meta.keywords) {
     const zones = (meta.zones || []).join(", ");
-    $("#criteria").innerHTML = `Tu suis <strong>${esc(meta.keywords.join(", "))}</strong> en ${esc(meta.contracts.join(" ou "))}, jusqu'à ${meta.max_experience_years} ans d'expérience, sur ${esc(zones)}, ${LIST === "boards" ? `sur ${esc(meta.companies.join(" et "))}` : LIST === "nz" ? `avec ${meta.companies.length} sources` : LIST === "us" ? `chez ${meta.companies.length} entreprises américaines` : LIST === "ats" ? `chez ${meta.companies.length} employeurs sur Workday et SmartRecruiters` : `dans ${meta.companies.length} entreprises et sites d'annonces`}.`;
+    $("#criteria").innerHTML = `Tu suis <strong>${esc(meta.keywords.join(", "))}</strong> en ${esc(meta.contracts.join(" ou "))}, jusqu'à ${meta.max_experience_years} ans d'expérience, sur ${esc(zones)}, ${LIST === "boards" ? `sur ${esc(meta.companies.join(" et "))}` : LIST === "canada" ? `ouvertes à un candidat sans permis de travail canadien, dans ${meta.companies.length} sources` : `dans ${meta.companies.length} entreprises et sites d'annonces`}.`;
   }
   const companies = [...new Set(DATA.jobs.map(j => j.company))].sort((a, b) => a.localeCompare(b, "fr"));
   $("#company").innerHTML += companies.map(c => `<option>${esc(c)}</option>`).join("");
@@ -628,10 +675,12 @@ function renderJobs() {
         <div class="line1"><span class="who">${flag(countryOf(j))}<span class="co">${esc(j.company)}</span>${j.via ? `<span class="via">via ${esc(j.via)}</span>` : ""}</span>${gauge(j)}</div>
         <a class="jt" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
         <div class="facts">
-          <span>${ICON.pin}${esc(j.zone)}</span>
+          <span>${ICON.pin}${esc(j.place || j.zone)}</span>
           <span>${ICON.doc}${esc(j.contract === "?" ? "Contrat non précisé" : j.contract)}</span>
           <span class="${j.junior ? "good" : ""}">${ICON.cap}${esc(j.experience === "non précisée" ? "Expérience non précisée" : j.experience)}</span>
           ${j.salary ? `<span>${ICON.cash}${esc(j.salary)}</span>` : ""}
+          ${j.visa ? `<span class="good" title="${esc("Écrit dans l'offre : « " + j.visa.proof + " »")}">${ICON.shield}Ouverte sans permis de travail</span>
+          <span title="Voie la plus probable selon la province, à confirmer avec l'employeur">${ICON.globe}${VISA_ROUTE[j.visa.route] || VISA_ROUTE.inconnue}</span>` : ""}
           ${sp ? `<span class="${sp[0]}" title="${esc(sp[3])}">${sp[1]}${sp[2]}</span>` : ""}
         </div>
         ${pills ? `<div class="flags">${pills}</div>` : ""}
@@ -873,6 +922,14 @@ pollRun();
 document.querySelectorAll(".lists a").forEach(a => { if (a.dataset.list === LIST) a.setAttribute("aria-current", "page"); });
 if (LIST !== "main") {
   document.title = "JobHunter · " + LISTS[LIST];
+  if (LIST === "canada") {
+    $("#guide-canada").hidden = false; $("#countries").hidden = true;
+    $("#g-copy").addEventListener("click", async e => {
+      try { await navigator.clipboard.writeText($("#g-text").textContent); e.target.textContent = "Copié"; }
+      catch { e.target.textContent = "Sélectionne le texte et copie-le"; }
+      setTimeout(() => e.target.textContent = "Copier le texte", 2500);
+    });
+  }
   $("#run-what").innerHTML = $("#run-what").dataset[LIST];
 }
 

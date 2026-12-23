@@ -77,14 +77,20 @@ ZONES: dict[str, re.Pattern] = {
         r"|ostende|oostende|(?<![a-z])arlon(?![a-z])|tournai|mouscron|la louviere|seraing|verviers|ixelles|etterbeek|(?<![a-z])uccle"
         r"|schaerbeek|anderlecht|woluwe|(?<![a-z])evere(?![a-z])|auderghem"
     ),
+    "Canada": re.compile(
+        r"(?<![a-z])canada(?![a-z])|(?<![a-z])quebec(?![a-z])|montreal|toronto|(?<![a-z])ottawa|vancouver|calgary|edmonton|winnipeg|halifax"
+        r"|moncton|fredericton|gatineau|mississauga|brampton|markham|(?<![a-z])ontario(?![a-z])|(?<![a-z])alberta(?![a-z])"
+        r"|british columbia|colombie[\s\-]britannique|manitoba|saskatchewan|saskatoon|new brunswick|nouveau[\s\-]brunswick"
+        r"|nova scotia|nouvelle[\s\-]ecosse|prince edward island|ile[\s\-]du[\s\-]prince|newfoundland|terre[\s\-]neuve"
+    ),
 }
 ZONE_KEYS = {"ile-de-france": "Île-de-France", "idf": "Île-de-France",
              "luxembourg": "Luxembourg", "suisse": "Suisse", "switzerland": "Suisse",
              "belgique": "Belgique", "belgium": "Belgique",
-             "nouvelle-zelande": "Nouvelle-Zélande", "new-zealand": "Nouvelle-Zélande", "nz": "Nouvelle-Zélande"}
+             "nouvelle-zelande": "Nouvelle-Zélande", "new-zealand": "Nouvelle-Zélande", "nz": "Nouvelle-Zélande", "canada": "Canada"}
 # Catégorie (pays) affichée sur le site pour chaque zone
 COUNTRY = {"Île-de-France": "France", "Luxembourg": "Luxembourg", "Suisse": "Suisse",
-           "Belgique": "Belgique", "Nouvelle-Zélande": "Nouvelle-Zélande"}
+           "Belgique": "Belgique", "Nouvelle-Zélande": "Nouvelle-Zélande", "Canada": "Canada"}
 
 # Lieux clairement hors zones : sert à écarter une offre dont la fiche
 # dit "Lisbonne" même si le pied de page mentionne "Paris".
@@ -99,9 +105,11 @@ ELSEWHERE = re.compile(
 )
 
 
-def detect_zone(text: str) -> str | None:
+def detect_zone(text: str, first=()) -> str | None:
+    """Zone citée dans le texte. `first` : zones à tester avant les autres (celles que la page suit) ;
+    sans cela « Waterloo, Ontario » serait lu comme Waterloo en Belgique."""
     t = norm(text)
-    for label, rx in ZONES.items():
+    for label, rx in sorted(ZONES.items(), key=lambda z: z[0] not in first):
         if rx.search(t):
             return label
     return None
@@ -109,7 +117,7 @@ def detect_zone(text: str) -> str | None:
 
 # ------------------------------------------------------------------------ contrats
 CONTRACT_RE = {
-    "CDI": re.compile(r"(?<![a-z])cdi(?![a-z])|duree indeterminee|(?<![a-z])permanent|regular position"
+    "CDI": re.compile(r"(?<![a-z])cdi(?![a-z])|duree indeterminee|(?<![a-z])(?<!resident )(?<!residents )permanent(?!s?(?: or temporary)? residen)|regular position"
                       r"|unbefristet|festanstellung|feste anstellung|indefinite|unlimited (?:employment|contract)"
                       r"|duree illimitee|(?:contrat|poste|emploi|engagement) (?:fixe|illimite)(?![a-z])|open[\s\-]ended"),
     "CDD": re.compile(r"(?<![a-z])cdd(?![a-z])|duree determinee|fixed[\s\-]term|(?<![a-z])befristet"
@@ -193,6 +201,63 @@ WORK_RIGHTS_RE = re.compile(
     r"|without (?:the need for )?(?:visa )?sponsorship|sponsorship (?:is )?not (?:available|offered|provided)"
     r"|valid (?:nz|new zealand) (?:work )?visa (?:is )?(?:required|essential)"
 )
+
+
+WORK_RIGHTS_CA_RE = re.compile(
+    # "Are you authorized to work in Canada?" est une simple question de tri : elle ne compte pas
+    r"(?:must|need to|required to|should)[^.?]{0,40}(?:authori[sz]ed|eligible|entitled|able|permitted) to work in canada"
+    r"|if you are not (?:currently |legally )?authori[sz]ed to work in canada,? (?:please )?do not apply"
+    r"|only apply to this job if"
+    r"|(?:must|need to|required to|should) (?:already )?(?:have|hold|possess)[^.?]{0,40}(?:work permit|(?:right|authori[sz]ation|eligibility) to work in canada)"
+    r"|(?:canadian citizens?|citizens? of canada)(?:,? (?:and|or|/) (?:permanent residents?|pr))? only"
+    r"|(?:etre|soyez) (?:legalement |deja )*(?:autorise|admissible|eligible)[^.?]{0,12} (?:a|pour) travailler au canada"
+    r"|(?:detenir|posseder|avoir|titulaire d'un) [^.?]{0,25}permis de travail (?:canadien )?(?:valide|valable)"
+    r"|(?:ne|n')[^.?]{0,25}(?:accept|consider|parrain|recrut)[^.?]{0,40}(?:internationaux|etrangers|visa|hors du canada)"
+    r"|aucun (?:parrainage|soutien a l'immigration)"
+    r"|(?:not|unable|cannot|can't|won't|no)(?: [a-z]+){0,4} sponsor"
+)
+# Preuve écrite que l'employeur accepte quelqu'un qui n'a pas encore de permis de travail
+OPEN_STRICT_RE = re.compile(      # formule officielle du Guichet-Emplois : passe avant tout le reste
+    r"with or without a valid canadian work permit|avec ou sans permis de travail (?:canadien )?valide"
+)
+OPEN_RE = re.compile(
+    r"(?:lmia|eimt)[^.]{0,60}(?:requested|approved|under review|demandee|approuvee|en cours d'examen)|approved lmia"
+    r"|francophone mobility|mobilite francophone"
+    r"|(?:visa|immigration|work permit)(?: and relocation)? (?:sponsorship|support|assistance)(?: is)? (?:available|provided|offered)"
+    r"|(?:visa|work permit|immigration)[^.]{0,30}sponsor|sponsor[^.]{0,30}(?:visa|work permit|immigration)"
+    r"|(?:can|will|able to) (?:help|support|assist)[^.]{0,30}(?:visa|work permit|immigration)"
+    r"|international (?:candidates|applicants) (?:are )?(?:welcome|encouraged|accepted)"
+    r"|(?:ouvert|accept|bienvenue|encourag)[^.]{0,50}(?:candidat\w* |talents )(?:internationa|etrang|de l'etranger)"
+    r"|(?:parrainage|accompagnement|soutien|aide)[^.]{0,30}(?:visa|permis de travail|immigration)"
+)
+CANADA_QC_RE = re.compile(r"quebec|(?<![a-z])qc(?![a-z])|montreal|(?<![a-z])laval(?![a-z])|gatineau|longueuil|sherbrooke|(?<![a-z])levis(?![a-z])"
+                          r"|trois[\s\-]rivieres|brossard|saguenay|drummondville|terrebonne")
+CANADA_ROC_RE = re.compile(r"ontario|toronto|ottawa|mississauga|brampton|markham|(?<![a-z])(?:on|bc|ab|mb|sk|nb|ns|pe|nl|yt|nt|nu)\)|vancouver"
+                           r"|british columbia|colombie|alberta|calgary|edmonton|manitoba|winnipeg|saskatchewan|saskatoon|brunswick|moncton"
+                           r"|fredericton|nova scotia|ecosse|halifax|prince edward|prince[\s\-]edouard|newfoundland|terre[\s\-]neuve|yukon")
+
+
+def open_to_foreigners(text: str) -> tuple[bool, str]:
+    """(ouverte aux candidats sans permis canadien ?, extrait qui le prouve ou qui l'exclut)."""
+    t = norm(text or "")[:30000]
+
+    def cut(m):
+        return t[max(0, m.start() - 25): m.end() + 30].strip()
+    m = OPEN_STRICT_RE.search(t)
+    if m:
+        return True, cut(m)
+    m = WORK_RIGHTS_CA_RE.search(t) or WORK_RIGHTS_RE.search(t)
+    if m:
+        return False, cut(m)
+    m = OPEN_RE.search(t)
+    return (True, cut(m)) if m else (False, "")
+
+
+def canada_route(place: str) -> str:
+    """Voie de permis la plus probable selon la province : qc, hors_qc ou inconnue."""
+    t = norm(place or "")
+    qc, roc = bool(CANADA_QC_RE.search(t)), bool(CANADA_ROC_RE.search(t))
+    return "qc" if qc and not roc else "hors_qc" if roc else "inconnue"
 
 
 def needs_existing_work_rights(text: str) -> str | None:
@@ -322,6 +387,7 @@ class Verdict:
     zone: str = "?"
     junior: bool = False
     country: str = "?"
+    visa_proof: str = ""         # Canada : phrase qui prouve que l'offre est ouverte sans permis de travail
 
 
 @dataclass
@@ -377,11 +443,11 @@ class Criteria:
         # 1) Lieu (il décide du pays, donc des règles à appliquer)
         zone = None
         if structured:
-            zone = detect_zone(structured)
+            zone = detect_zone(structured, self.zone_labels)
             if not zone and ELSEWHERE.search(norm(structured)):
                 return Verdict(False, "lieu hors zones")
         if not zone:
-            zone = detect_zone(title) or detect_zone(text[:4000])
+            zone = detect_zone(title, self.zone_labels) or detect_zone(text[:4000], self.zone_labels)
         if not zone and default_zone:
             zone = ZONE_KEYS.get(norm(default_zone), default_zone)
         if zone:

@@ -22,7 +22,8 @@ from . import cv as cvgen
 from . import ghost, match
 from .sponsors import SponsorRegister
 from .ai_check import ExperienceAI
-from .filters import Criteria, german_required, internship_evidence, needs_existing_work_rights, norm
+from .filters import (Criteria, canada_route, german_required, internship_evidence, needs_existing_work_rights, norm,
+                      open_to_foreigners)
 from .notify import Notifier, Progress
 from .sources import Fetcher, Postponed, collect, detail_for, fetch_detail
 from .store import ROOT, SITE_DATA, Store, job_id, now, _save
@@ -32,8 +33,8 @@ log = logging.getLogger("jobwatch")
 # À augmenter quand les règles de tri changent : les offres déjà affichées sont alors
 # revérifiées (fiche rouverte) et retirées si elles ne passent plus.
 RULES_VERSION = 9   # v9 : offres sans contrat indiqué gardées avec « Contrat non précisé » (09/12/2026) ; v8 : lieu Workday lu dans l'adresse de l'offre (07/12/2026) ; v7 : contrat lu dans l'intitulé, communes d'Île-de-France ajoutées, fiches Workday non lues (21/11/2026)
-LISTS = ["main", "boards", "ats", "nz", "us"]   # sites carrière · sites d'emploi · Workday / SmartRecruiters · Nouvelle-Zélande
-CONFIGS = {"main": "config.yaml", "boards": "config_boards.yaml", "ats": "config_ats.yaml", "nz": "config_nz.yaml", "us": "config_us.yaml"}
+LISTS = ["main", "boards", "canada"]   # sites carrière · sites d'emploi · Canada
+CONFIGS = {"main": "config.yaml", "boards": "config_boards.yaml", "canada": "config_canada.yaml"}
 LATER = "__later__"  # pas de verdict possible ce passage (budget IA épuisé ou IA en panne) : on réessaiera
 
 
@@ -64,6 +65,12 @@ def judge(crit: Criteria, ai: ExperienceAI, comp: dict, title: str, context: str
         quote = needs_existing_work_rights(structured + " " + text)
         if quote:
             return False, f"réservée aux personnes ayant déjà le droit de travailler sur place (pas de visa) « {quote[:110]} »", v
+    if rules.get("require_open_to_foreigners"):      # Canada : il faut une preuve écrite, pas seulement l'absence de refus
+        is_open, quote = open_to_foreigners(structured + " \n " + text)
+        if not is_open:
+            return False, (f"réservée aux personnes ayant déjà un permis de travail « {quote[:110]} »" if quote else
+                           "rien n'indique que l'employeur accepte un candidat sans permis de travail"), v
+        v.visa_proof = quote[:160]
     sal_max = (d.extra.get("salary_max") if d else None)
     if rules.get("min_salary") and sal_max and sal_max < int(rules["min_salary"]):
         return False, (f"salaire max {d.extra.get('salary') or sal_max} sous le minimum visa "
@@ -105,7 +112,7 @@ def run(argv=None) -> int:
     ap.add_argument("--diagnose", action="store_true")
     ap.add_argument("--only", default="")
     ap.add_argument("--config", default=str(ROOT / "config.yaml"))
-    ap.add_argument("--data", default="main", help="main = sites carrière, boards = sites d'emploi, ats = Workday et SmartRecruiters")
+    ap.add_argument("--data", default="main", help="main = sites carrière, boards = sites d'emploi, canada = Canada")
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(message)s", stream=sys.stdout)
 
@@ -392,6 +399,12 @@ def run(argv=None) -> int:
                            "seed": first_time, "rv": RULES_VERSION,
                            "match": match.compute(title, text or l.context),
                            "salary": (d.extra.get("salary") if d else None) or None}
+                    if v.country == "Canada":
+                        where = l.context.split(" · ")[0].removesuffix(", Canada")
+                        if canada_route(where) == "inconnue":       # lieu absent de la liste : celui de la fiche
+                            where = (d.extra.get("place") if d else None) or where
+                        job["place"] = where[:80]
+                        job["visa"] = {"route": canada_route(where), "proof": v.visa_proof}
                     if v.country == "Royaume-Uni":
                         job["sponsor"] = sponsors.status(employer or name)
                         if crit.country_rules.get("Royaume-Uni", {}).get("require_sponsor") and job["sponsor"] is False:
