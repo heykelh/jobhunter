@@ -1,0 +1,47 @@
+{
+ "updated": "2026-12-23T23:18:26+00:00",
+ "keywords": [
+  "data",
+  "analyst",
+  "analyste",
+  "product builder",
+  "revenue management",
+  "pricing",
+  "ai",
+  "ia"
+ ],
+ "contracts": [
+  "CDI",
+  "CDD"
+ ],
+ "zones": [
+  "Canada"
+ ],
+ "max_experience_years": 2,
+ "companies": [
+  "Guichet-Emplois",
+  "Welcome to the Jungle (Canada)",
+  "Sopra Steria Canada",
+  "ALTEN Canada",
+  "Egis Canada",
+  "Accor Canada",
+  "Databricks",
+  "Stripe",
+  "Datadog",
+  "MongoDB",
+  "Cloudflare",
+  "Okta",
+  "Elastic",
+  "Pinterest",
+  "Anthropic",
+  "Notion"
+ ],
+ "ai": {
+  "ok": 13,
+  "errors": 0,
+  "last_error": "",
+  "model": "openai/gpt-oss-20b",
+  "waits": 2,
+  "at": "2026-12-23T23:18:26+00:00"
+ }
+}
