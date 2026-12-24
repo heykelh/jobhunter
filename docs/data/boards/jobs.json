@@ -1,6 +1,157 @@
 {
- "updated": "2026-12-24T12:35:29+00:00",
+ "updated": "2026-12-24T19:36:13+00:00",
  "jobs": [
+  {
+   "id": "56241974bd81",
+   "company": "Academic Work Switzerland SA",
+   "title": "Business Analyst - Digitalisation Bancaire (H/F) - 100% - Mission d'une année renouvelable",
+   "url": "https://www.jobup.ch/fr/emplois/detail/0d4405a5-8b8e-477b-9181-5f669b1e0273/",
+   "via": "jobup.ch",
+   "zone": "Suisse",
+   "country": "Suisse",
+   "contract": "CDI",
+   "experience": "junior / débutant",
+   "junior": true,
+   "published": "2026-12-24T15:07:07+01:00",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 40,
+    "have": [
+     "spécifications",
+     "business analyst"
+    ],
+    "missing": [
+     "data warehouse",
+     "scrum",
+     "sap"
+    ]
+   },
+   "salary": null,
+   "first_seen": "2026-12-24T19:36:06+00:00",
+   "last_seen": "2026-12-24T19:36:06+00:00"
+  },
+  {
+   "id": "f7786bc71793",
+   "company": "CNP Assurances",
+   "title": "RESPONSABLE DE PROGRAMME AUTOMATION/IA H/F",
+   "url": "https://www.welcometothejungle.com/fr/companies/cnp-assurances/jobs/business-analyst-confirme-ia-h-f_issy-les-moulineaux_CA_gRrqK53",
+   "via": "Welcome to the Jungle",
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "2 ans min.",
+   "junior": false,
+   "published": "2026-12-23T22:03:59+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 80,
+    "have": [
+     "gouvernance",
+     "conformité",
+     "tableaux de bord",
+     "pilotage"
+    ],
+    "missing": [
+     "catalogue"
+    ]
+   },
+   "salary": null,
+   "first_seen": "2026-12-24T19:34:06+00:00",
+   "last_seen": "2026-12-24T19:34:06+00:00"
+  },
+  {
+   "id": "9c5cbba01d07",
+   "company": "Converteo",
+   "title": "Consultant Strategy & AI F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/converteo/jobs/consultant-strategy-ai-f-h_paris",
+   "via": "Welcome to the Jungle",
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "1 an min.",
+   "junior": false,
+   "published": "2026-12-23T21:22:53+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 100,
+    "have": [
+     "intelligence artificielle",
+     "gouvernance",
+     "anglais"
+    ],
+    "missing": []
+   },
+   "salary": null,
+   "first_seen": "2026-12-24T19:33:57+00:00",
+   "last_seen": "2026-12-24T19:33:57+00:00"
+  },
+  {
+   "id": "aaa8329f70db",
+   "company": "Hubvisory",
+   "title": "AI Engineer - HF",
+   "url": "https://www.welcometothejungle.com/fr/companies/hubvisory/jobs/ai-engineer-hf_paris",
+   "via": "Welcome to the Jungle",
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "2 ans min.",
+   "junior": false,
+   "published": "2026-12-24T00:03:15+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 70,
+    "have": [
+     "python",
+     "sql",
+     "docker",
+     "intelligence artificielle",
+     "llm",
+     "rag",
+     "anglais"
+    ],
+    "missing": [
+     "tensorflow",
+     "pytorch",
+     "nlp"
+    ]
+   },
+   "salary": null,
+   "first_seen": "2026-12-24T19:33:53+00:00",
+   "last_seen": "2026-12-24T19:33:53+00:00"
+  },
+  {
+   "id": "4a147ecc1198",
+   "company": "Abeille Assurances (Aéma Groupe)",
+   "title": "Actuaire Pricing Pro - Agricole (F/H) - CDI",
+   "url": "https://www.welcometothejungle.com/fr/companies/abeille-assurances-aema-groupe/jobs/actuaire-pricing-pro-agricole-f-h-cdi_bois-colombes",
+   "via": "Welcome to the Jungle",
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "junior / débutant",
+   "junior": true,
+   "published": "2026-12-24T00:22:29+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 50,
+    "have": [
+     "python",
+     "pricing"
+    ],
+    "missing": [
+     "sas",
+     "modélisation"
+    ]
+   },
+   "salary": null,
+   "first_seen": "2026-12-24T19:33:36+00:00",
+   "last_seen": "2026-12-24T19:33:36+00:00"
+  },
   {
    "id": "54e6597ffa83",
    "company": "Deloitte",
@@ -18,7 +169,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-24T01:31:42+00:00",
-   "last_seen": "2026-12-24T12:32:57+00:00"
+   "last_seen": "2026-12-24T19:33:27+00:00"
   },
   {
    "id": "5e58385e0991",
@@ -59,7 +210,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-24T01:31:10+00:00",
-   "last_seen": "2026-12-24T12:32:32+00:00"
+   "last_seen": "2026-12-24T19:33:20+00:00"
   },
   {
    "id": "e1330630dbe2",
@@ -93,7 +244,7 @@
     "agency:propos du client : notre client, leader dans son domaine, recherche u"
    ],
    "first_seen": "2026-12-23T19:44:51+00:00",
-   "last_seen": "2026-12-24T12:34:52+00:00"
+   "last_seen": "2026-12-24T19:35:35+00:00"
   },
   {
    "id": "cfdc28d60489",
@@ -121,7 +272,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-23T12:24:08+00:00",
-   "last_seen": "2026-12-24T12:33:26+00:00"
+   "last_seen": "2026-12-24T19:34:09+00:00"
   },
   {
    "id": "e26b66105ff5",
@@ -148,7 +299,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-23T12:23:35+00:00",
-   "last_seen": "2026-12-24T12:32:32+00:00"
+   "last_seen": "2026-12-24T19:33:20+00:00"
   },
   {
    "id": "f2e6e80f98af",
@@ -176,7 +327,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-23T12:23:30+00:00",
-   "last_seen": "2026-12-24T12:32:27+00:00"
+   "last_seen": "2026-12-24T19:33:20+00:00"
   },
   {
    "id": "42e0391abf40",
@@ -209,7 +360,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-23T12:23:28+00:00",
-   "last_seen": "2026-12-24T12:32:27+00:00"
+   "last_seen": "2026-12-24T19:33:20+00:00"
   },
   {
    "id": "e1558c3f21fd",
@@ -241,7 +392,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-22T23:59:05+00:00",
-   "last_seen": "2026-12-24T12:32:27+00:00"
+   "last_seen": "2026-12-24T19:33:20+00:00"
   },
   {
    "id": "973431f93ad6",
@@ -277,7 +428,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-22T19:59:45+00:00",
-   "last_seen": "2026-12-24T12:35:17+00:00"
+   "last_seen": "2026-12-24T19:36:04+00:00"
   },
   {
    "id": "e0455bed3b73",
@@ -314,7 +465,7 @@
     "agency:cription de l'offre pour le compte de notre client, un specialiste des investiss"
    ],
    "first_seen": "2026-12-22T19:59:09+00:00",
-   "last_seen": "2026-12-24T12:34:52+00:00"
+   "last_seen": "2026-12-24T19:35:35+00:00"
   },
   {
    "id": "ad1e4423b2a6",
@@ -343,7 +494,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-22T19:57:34+00:00",
-   "last_seen": "2026-12-24T12:33:26+00:00"
+   "last_seen": "2026-12-24T19:34:03+00:00"
   },
   {
    "id": "d14ec5f20958",
@@ -381,7 +532,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-22T19:57:25+00:00",
-   "last_seen": "2026-12-24T12:33:26+00:00"
+   "last_seen": "2026-12-24T19:33:57+00:00"
   },
   {
    "id": "386f22714ec8",
@@ -400,7 +551,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-22T19:57:16+00:00",
-   "last_seen": "2026-12-24T12:33:26+00:00"
+   "last_seen": "2026-12-24T19:33:57+00:00"
   },
   {
    "id": "08886181324b",
@@ -427,7 +578,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-22T19:56:32+00:00",
-   "last_seen": "2026-12-24T12:32:32+00:00"
+   "last_seen": "2026-12-24T19:33:20+00:00"
   },
   {
    "id": "b2232cfff506",
@@ -446,7 +597,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-22T12:46:27+00:00",
-   "last_seen": "2026-12-24T12:32:57+00:00"
+   "last_seen": "2026-12-24T19:33:27+00:00"
   },
   {
    "id": "21d2d1623607",
@@ -486,7 +637,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-22T10:19:50+00:00",
-   "last_seen": "2026-12-24T12:35:24+00:00"
+   "last_seen": "2026-12-24T19:36:09+00:00"
   },
   {
    "id": "4f680714216d",
@@ -513,7 +664,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-21T21:42:32+00:00",
-   "last_seen": "2026-12-24T12:33:26+00:00"
+   "last_seen": "2026-12-24T19:34:10+00:00"
   },
   {
    "id": "a4b062ef7ff3",
@@ -543,7 +694,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-21T21:42:14+00:00",
-   "last_seen": "2026-12-24T12:32:33+00:00"
+   "last_seen": "2026-12-24T19:33:20+00:00"
   },
   {
    "id": "6ab215d7ea06",
@@ -582,7 +733,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-21T21:42:11+00:00",
-   "last_seen": "2026-12-24T12:32:33+00:00"
+   "last_seen": "2026-12-24T19:33:20+00:00"
   },
   {
    "id": "1932daf541a6",
@@ -699,7 +850,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-21T00:26:47+00:00",
-   "last_seen": "2026-12-24T12:33:26+00:00"
+   "last_seen": "2026-12-24T19:33:55+00:00"
   },
   {
    "id": "0c7fa80e48bc",
@@ -804,7 +955,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-19T15:57:14+00:00",
-   "last_seen": "2026-12-24T12:33:26+00:00"
+   "last_seen": "2026-12-24T19:34:10+00:00"
   },
   {
    "id": "8f814fed5529",
@@ -908,7 +1059,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-18T22:51:28+00:00",
-   "last_seen": "2026-12-24T12:32:57+00:00"
+   "last_seen": "2026-12-24T19:33:28+00:00"
   },
   {
    "id": "05ffdbb9d181",
@@ -1070,7 +1221,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-17T18:29:21+00:00",
-   "last_seen": "2026-12-24T12:32:57+00:00"
+   "last_seen": "2026-12-24T19:33:28+00:00"
   },
   {
    "id": "5fac56582c97",
@@ -1214,7 +1365,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-17T11:45:10+00:00",
-   "last_seen": "2026-12-24T12:32:32+00:00"
+   "last_seen": "2026-12-24T19:33:20+00:00"
   },
   {
    "id": "b1af1120cd16",
@@ -1246,7 +1397,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-16T23:29:19+00:00",
-   "last_seen": "2026-12-24T12:34:52+00:00"
+   "last_seen": "2026-12-24T19:35:40+00:00"
   },
   {
    "id": "a2ae347c4dfd",
@@ -1502,7 +1653,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-15T13:01:39+00:00",
-   "last_seen": "2026-12-24T12:32:57+00:00"
+   "last_seen": "2026-12-24T19:33:28+00:00"
   },
   {
    "id": "861a493445d9",
@@ -1530,7 +1681,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-15T13:01:35+00:00",
-   "last_seen": "2026-12-24T12:32:57+00:00"
+   "last_seen": "2026-12-24T19:33:28+00:00"
   },
   {
    "id": "d102229940cc",
@@ -1687,7 +1838,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-14T12:53:57+00:00",
-   "last_seen": "2026-12-24T12:32:57+00:00"
+   "last_seen": "2026-12-24T19:33:28+00:00"
   },
   {
    "id": "d378052c4976",
@@ -1706,7 +1857,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-14T12:53:46+00:00",
-   "last_seen": "2026-12-24T12:32:57+00:00"
+   "last_seen": "2026-12-24T19:33:28+00:00"
   },
   {
    "id": "5c88cd7658a2",
@@ -2042,7 +2193,7 @@
     "agency:! a propos du role notre client, une banque privee renommee a gen"
    ],
    "first_seen": "2026-12-10T21:02:04+00:00",
-   "last_seen": "2026-12-24T12:35:19+00:00"
+   "last_seen": "2026-12-24T19:36:09+00:00"
   },
   {
    "id": "012e80ea40d9",
@@ -2586,7 +2737,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-09T12:47:59+00:00",
-   "last_seen": "2026-12-24T12:32:57+00:00"
+   "last_seen": "2026-12-24T19:33:28+00:00"
   },
   {
    "id": "6aaac51f1f7a",
@@ -2777,7 +2928,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-08T19:46:18+00:00",
-   "last_seen": "2026-12-24T12:32:57+00:00"
+   "last_seen": "2026-12-24T19:33:28+00:00"
   },
   {
    "id": "be1bb9017b30",
@@ -3238,7 +3389,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-07T09:36:02+00:00",
-   "last_seen": "2026-12-24T12:33:26+00:00"
+   "last_seen": "2026-12-24T19:33:57+00:00"
   },
   {
    "id": "cee0b103e46b",
@@ -3308,7 +3459,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-07T09:36:00+00:00",
-   "last_seen": "2026-12-24T12:33:26+00:00"
+   "last_seen": "2026-12-24T19:33:55+00:00"
   },
   {
    "id": "34f52eb53faf",
@@ -3327,7 +3478,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-07T09:35:29+00:00",
-   "last_seen": "2026-12-24T12:32:32+00:00"
+   "last_seen": "2026-12-24T19:33:20+00:00"
   },
   {
    "id": "e7d9ad0bc7b3",
@@ -3560,7 +3711,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-05T22:21:24+00:00",
-   "last_seen": "2026-12-24T12:33:26+00:00"
+   "last_seen": "2026-12-24T19:33:42+00:00"
   },
   {
    "id": "d9f26f66a822",
@@ -3608,7 +3759,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-05T14:26:31+00:00",
-   "last_seen": "2026-12-24T12:33:09+00:00"
+   "last_seen": "2026-12-24T19:33:30+00:00"
   },
   {
    "id": "77f1ff6b10b1",
@@ -3724,7 +3875,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-04T23:57:44+00:00",
-   "last_seen": "2026-12-24T12:32:57+00:00"
+   "last_seen": "2026-12-24T19:33:28+00:00"
   },
   {
    "id": "91cc8598b280",
@@ -3752,7 +3903,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-04T23:57:42+00:00",
-   "last_seen": "2026-12-24T12:32:57+00:00"
+   "last_seen": "2026-12-24T19:33:28+00:00"
   },
   {
    "id": "24eefd0200f5",
@@ -3977,7 +4128,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-04T16:00:53+00:00",
-   "last_seen": "2026-12-24T12:32:57+00:00"
+   "last_seen": "2026-12-24T19:33:28+00:00"
   },
   {
    "id": "5a8347ea5509",
@@ -4037,7 +4188,7 @@
     "pool:es missions 1. construire ton vivier de talents identifier et expl"
    ],
    "first_seen": "2026-12-04T16:00:42+00:00",
-   "last_seen": "2026-12-24T12:32:32+00:00",
+   "last_seen": "2026-12-24T19:33:20+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
@@ -4269,7 +4420,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T18:08:21+00:00",
-   "last_seen": "2026-12-24T12:32:57+00:00"
+   "last_seen": "2026-12-24T19:33:28+00:00"
   },
   {
    "id": "9c86e4a76b37",
@@ -4298,7 +4449,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T18:08:19+00:00",
-   "last_seen": "2026-12-24T12:32:57+00:00"
+   "last_seen": "2026-12-24T19:33:28+00:00"
   },
   {
    "id": "cbf046973b0b",
@@ -4325,7 +4476,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T12:06:41+00:00",
-   "last_seen": "2026-12-24T12:32:57+00:00"
+   "last_seen": "2026-12-24T19:33:28+00:00"
   },
   {
    "id": "4ecaab024cb3",
@@ -4400,7 +4551,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T12:06:29+00:00",
-   "last_seen": "2026-12-24T12:32:57+00:00"
+   "last_seen": "2026-12-24T19:33:28+00:00"
   },
   {
    "id": "2df90c8004d3",
@@ -4428,7 +4579,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T12:06:26+00:00",
-   "last_seen": "2026-12-24T12:33:03+00:00"
+   "last_seen": "2026-12-24T19:33:28+00:00"
   },
   {
    "id": "b8f157e94c6f",
@@ -4461,7 +4612,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T12:06:04+00:00",
-   "last_seen": "2026-12-24T12:32:28+00:00"
+   "last_seen": "2026-12-24T19:33:20+00:00"
   },
   {
    "id": "358ebeda2510",
@@ -4538,7 +4689,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-03T09:08:14+00:00",
-   "last_seen": "2026-12-24T12:33:26+00:00"
+   "last_seen": "2026-12-24T19:34:10+00:00"
   },
   {
    "id": "faba6b9796f1",
@@ -4788,7 +4939,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-03T08:17:06+00:00",
-   "last_seen": "2026-12-24T12:32:57+00:00"
+   "last_seen": "2026-12-24T19:33:28+00:00"
   },
   {
    "id": "030d75da7062",
@@ -5081,7 +5232,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-01T07:47:07+00:00",
-   "last_seen": "2026-12-24T12:34:52+00:00"
+   "last_seen": "2026-12-24T19:35:35+00:00"
   },
   {
    "id": "9bbac215c65d",
@@ -6433,7 +6584,7 @@
    "ghost": {
     "score": 2,
     "reasons": [
-     "en ligne depuis 64 jours (depuis le 20/10/2026)",
+     "en ligne depuis 65 jours (depuis le 20/10/2026)",
      "cabinet qui cache son client « e offre. c'est note cabinet de recrutement@titlemarkup> cette offre est »"
     ],
     "reposts": 0,
