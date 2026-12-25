@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-24T23:31:15+00:00",
+ "updated": "2026-12-25T12:11:51+00:00",
  "companies": {
   "Air France": {
-   "checked_at": "2026-12-24T22:56:48+00:00",
+   "checked_at": "2026-12-25T11:36:17+00:00",
    "error": "",
    "warnings": [],
    "links_found": 21,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T22:56:50+00:00",
+   "last_ok": "2026-12-25T11:36:18+00:00",
    "failures": 0
   },
   "TotalEnergies": {
-   "checked_at": "2026-12-24T22:52:35+00:00",
+   "checked_at": "2026-12-25T11:32:12+00:00",
    "error": "",
    "warnings": [],
    "links_found": 200,
-   "keyword_matches": 26,
+   "keyword_matches": 25,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T22:52:59+00:00",
+   "last_ok": "2026-12-25T11:32:35+00:00",
    "failures": 0
   },
   "Société Générale": {
-   "checked_at": "2026-12-24T23:02:58+00:00",
+   "checked_at": "2026-12-25T11:42:00+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 55,
-   "keyword_matches": 21,
+   "links_found": 57,
+   "keyword_matches": 22,
    "kept_this_run": 0,
    "status": "ok",
    "failures": 0,
-   "last_ok": "2026-12-24T23:04:49+00:00"
+   "last_ok": "2026-12-25T11:43:44+00:00"
   },
   "Crédit Agricole": {
-   "checked_at": "2026-12-24T23:04:49+00:00",
+   "checked_at": "2026-12-25T11:43:44+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
@@ -43,76 +43,76 @@
    "kept_this_run": 0,
    "status": "vide",
    "last_ok": "2026-12-17T11:02:24+00:00",
-   "failures": 26
+   "failures": 27
   },
   "BPCE": {
-   "checked_at": "2026-12-24T23:05:52+00:00",
+   "checked_at": "2026-12-25T11:44:40+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 1520,
+   "links_found": 1513,
    "keyword_matches": 123,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T23:08:00+00:00",
+   "last_ok": "2026-12-25T11:46:46+00:00",
    "failures": 0
   },
   "AXA": {
-   "checked_at": "2026-12-24T23:31:14+00:00",
+   "checked_at": "2026-12-25T12:11:51+00:00",
    "error": "le site ne répond plus assez vite : lecture arrêtée pour ne pas bloquer le passage",
    "warnings": [],
    "links_found": 110,
    "keyword_matches": 34,
    "kept_this_run": 0,
    "status": "erreur",
-   "failures": 26,
+   "failures": 27,
    "last_ok": "2026-12-17T11:06:05+00:00"
   },
   "SNCF": {
-   "checked_at": "2026-12-24T22:56:50+00:00",
+   "checked_at": "2026-12-25T11:36:18+00:00",
    "error": "",
    "warnings": [],
    "links_found": 195,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T22:56:50+00:00",
+   "last_ok": "2026-12-25T11:36:19+00:00",
    "failures": 0
   },
   "CFL": {
-   "checked_at": "2026-12-24T23:00:43+00:00",
+   "checked_at": "2026-12-25T11:40:12+00:00",
    "error": "",
    "warnings": [],
    "links_found": 25,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T23:00:56+00:00",
+   "last_ok": "2026-12-25T11:40:25+00:00",
    "failures": 0
   },
   "RATP Dev": {
-   "checked_at": "2026-12-24T22:59:50+00:00",
+   "checked_at": "2026-12-25T11:39:19+00:00",
    "error": "",
    "warnings": [],
    "links_found": 20,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T23:00:02+00:00",
+   "last_ok": "2026-12-25T11:39:30+00:00",
    "failures": 0
   },
   "Alstom": {
-   "checked_at": "2026-12-24T23:00:21+00:00",
+   "checked_at": "2026-12-25T11:39:49+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 229,
-   "keyword_matches": 54,
+   "links_found": 238,
+   "keyword_matches": 55,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T23:00:43+00:00",
+   "last_ok": "2026-12-25T11:40:12+00:00",
    "failures": 0
   },
   "EDF / Enedis": {
-   "checked_at": "2026-12-24T22:49:12+00:00",
+   "checked_at": "2026-12-25T11:28:48+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
@@ -120,10 +120,10 @@
    "kept_this_run": 0,
    "status": "vide",
    "last_ok": "2026-12-24T17:57:36+00:00",
-   "failures": 1
+   "failures": 2
   },
   "VINCI (dont ETF)": {
-   "checked_at": "2026-12-24T22:52:59+00:00",
+   "checked_at": "2026-12-25T11:32:35+00:00",
    "error": "",
    "warnings": [],
    "links_found": 396,
@@ -131,10 +131,10 @@
    "kept_this_run": 0,
    "status": "ok",
    "failures": 0,
-   "last_ok": "2026-12-24T22:53:21+00:00"
+   "last_ok": "2026-12-25T11:32:58+00:00"
   },
   "Eiffage": {
-   "checked_at": "2026-12-24T22:48:18+00:00",
+   "checked_at": "2026-12-25T11:28:19+00:00",
    "error": "Workday a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 20,
@@ -145,18 +145,18 @@
    "failures": 0
   },
   "Orange": {
-   "checked_at": "2026-12-24T22:53:21+00:00",
+   "checked_at": "2026-12-25T11:32:58+00:00",
    "error": "",
    "warnings": [],
    "links_found": 85,
    "keyword_matches": 40,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T22:54:26+00:00",
+   "last_ok": "2026-12-25T11:33:59+00:00",
    "failures": 0
   },
   "L'Oréal": {
-   "checked_at": "2026-12-24T22:54:26+00:00",
+   "checked_at": "2026-12-25T11:33:59+00:00",
    "error": "",
    "warnings": [],
    "links_found": 88,
@@ -164,76 +164,76 @@
    "kept_this_run": 0,
    "status": "ok",
    "failures": 0,
-   "last_ok": "2026-12-24T22:54:37+00:00"
+   "last_ok": "2026-12-25T11:34:10+00:00"
   },
   "UBS": {
-   "checked_at": "2026-12-24T22:54:37+00:00",
+   "checked_at": "2026-12-25T11:34:10+00:00",
    "error": "",
    "warnings": [],
    "links_found": 10,
    "keyword_matches": 2,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T22:55:46+00:00",
+   "last_ok": "2026-12-25T11:35:15+00:00",
    "failures": 0
   },
   "SIX Group": {
-   "checked_at": "2026-12-24T22:55:46+00:00",
+   "checked_at": "2026-12-25T11:35:15+00:00",
    "error": "",
    "warnings": [],
    "links_found": 71,
    "keyword_matches": 17,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T22:55:57+00:00",
+   "last_ok": "2026-12-25T11:35:26+00:00",
    "failures": 0
   },
   "Advanzia Bank": {
-   "checked_at": "2026-12-24T22:55:57+00:00",
+   "checked_at": "2026-12-25T11:35:26+00:00",
    "error": "",
    "warnings": [],
    "links_found": 3,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T22:56:04+00:00",
+   "last_ok": "2026-12-25T11:35:34+00:00",
    "failures": 0
   },
   "ING": {
-   "checked_at": "2026-12-24T22:56:04+00:00",
+   "checked_at": "2026-12-25T11:35:34+00:00",
    "error": "",
    "warnings": [],
    "links_found": 86,
-   "keyword_matches": 51,
+   "keyword_matches": 52,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T22:56:48+00:00",
+   "last_ok": "2026-12-25T11:36:17+00:00",
    "failures": 0
   },
   "Groupe ADP": {
-   "checked_at": "2026-12-24T23:00:02+00:00",
+   "checked_at": "2026-12-25T11:39:30+00:00",
    "error": "",
    "warnings": [],
    "links_found": 73,
    "keyword_matches": 2,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T23:00:10+00:00",
+   "last_ok": "2026-12-25T11:39:38+00:00",
    "failures": 0
   },
   "Disneyland Paris": {
-   "checked_at": "2026-12-24T23:00:10+00:00",
+   "checked_at": "2026-12-25T11:39:38+00:00",
    "error": "",
    "warnings": [],
    "links_found": 21,
    "keyword_matches": 2,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T23:00:21+00:00",
+   "last_ok": "2026-12-25T11:39:49+00:00",
    "failures": 0
   },
   "Accor": {
-   "checked_at": "2026-12-24T23:00:56+00:00",
+   "checked_at": "2026-12-25T11:40:25+00:00",
    "error": "",
    "warnings": [],
    "links_found": 18,
@@ -241,240 +241,262 @@
    "kept_this_run": 0,
    "status": "ok",
    "failures": 0,
-   "last_ok": "2026-12-24T23:00:59+00:00"
+   "last_ok": "2026-12-25T11:40:28+00:00"
   },
   "SNCF Connect & Tech": {
-   "checked_at": "2026-12-24T23:00:59+00:00",
-   "error": "",
-   "warnings": [],
+   "checked_at": "2026-12-25T11:40:28+00:00",
+   "error": "RuntimeError: Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)",
+   "warnings": [
+    "Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)"
+   ],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
-   "status": "ok",
+   "status": "erreur",
    "last_ok": "2026-12-24T23:01:00+00:00",
-   "failures": 0
+   "failures": 1
   },
   "RATP Smart Systems": {
-   "checked_at": "2026-12-24T23:01:00+00:00",
-   "error": "",
-   "warnings": [],
+   "checked_at": "2026-12-25T11:40:28+00:00",
+   "error": "RuntimeError: Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)",
+   "warnings": [
+    "Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)"
+   ],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
-   "status": "ok",
+   "status": "erreur",
    "last_ok": "2026-12-24T23:01:01+00:00",
-   "failures": 0
+   "failures": 1
   },
   "Keolis": {
-   "checked_at": "2026-12-24T23:01:01+00:00",
-   "error": "",
-   "warnings": [],
-   "links_found": 2,
-   "keyword_matches": 2,
+   "checked_at": "2026-12-25T11:40:28+00:00",
+   "error": "RuntimeError: Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)",
+   "warnings": [
+    "Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)"
+   ],
+   "links_found": 0,
+   "keyword_matches": 0,
    "kept_this_run": 0,
-   "status": "ok",
+   "status": "erreur",
    "last_ok": "2026-12-24T23:01:04+00:00",
-   "failures": 0
+   "failures": 1
   },
   "Geodis": {
-   "checked_at": "2026-12-24T23:01:04+00:00",
+   "checked_at": "2026-12-25T11:40:28+00:00",
    "error": "",
    "warnings": [],
    "links_found": 80,
-   "keyword_matches": 4,
+   "keyword_matches": 3,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T23:01:15+00:00",
+   "last_ok": "2026-12-25T11:40:39+00:00",
    "failures": 0
   },
   "Eurostar": {
-   "checked_at": "2026-12-24T23:01:15+00:00",
+   "checked_at": "2026-12-25T11:40:39+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T23:01:15+00:00",
+   "last_ok": "2026-12-25T11:40:39+00:00",
    "failures": 0
   },
   "Siemens Mobility": {
-   "checked_at": "2026-12-24T23:01:15+00:00",
+   "checked_at": "2026-12-25T11:40:39+00:00",
    "error": "",
    "warnings": [],
    "links_found": 4,
    "keyword_matches": 3,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T23:01:54+00:00",
+   "last_ok": "2026-12-25T11:41:15+00:00",
    "failures": 0
   },
   "Hitachi Rail": {
-   "checked_at": "2026-12-24T22:48:47+00:00",
-   "error": "",
+   "checked_at": "2026-12-25T11:28:48+00:00",
+   "error": "Workday (wd1) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 50,
    "keyword_matches": 4,
    "kept_this_run": 0,
-   "status": "ok",
+   "status": "en attente",
    "last_ok": "2026-12-24T22:49:12+00:00",
    "failures": 0
   },
   "Wabtec / Faiveley": {
-   "checked_at": "2026-12-24T22:47:14+00:00",
-   "error": "",
+   "checked_at": "2026-12-25T11:27:51+00:00",
+   "error": "Workday a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
-   "status": "vide",
+   "status": "en attente",
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "failures": 15
   },
   "Systra": {
-   "checked_at": "2026-12-24T23:01:54+00:00",
-   "error": "",
-   "warnings": [],
+   "checked_at": "2026-12-25T11:41:15+00:00",
+   "error": "RuntimeError: Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)",
+   "warnings": [
+    "Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)"
+   ],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
-   "status": "ok",
+   "status": "erreur",
    "last_ok": "2026-12-24T23:01:54+00:00",
-   "failures": 0
+   "failures": 1
   },
   "Egis": {
-   "checked_at": "2026-12-24T23:01:54+00:00",
+   "checked_at": "2026-12-25T11:41:15+00:00",
    "error": "",
    "warnings": [],
    "links_found": 11,
    "keyword_matches": 11,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T23:01:59+00:00",
+   "last_ok": "2026-12-25T11:41:20+00:00",
    "failures": 0
   },
   "Setec": {
-   "checked_at": "2026-12-24T23:01:59+00:00",
-   "error": "",
-   "warnings": [],
-   "links_found": 2,
-   "keyword_matches": 2,
+   "checked_at": "2026-12-25T11:41:20+00:00",
+   "error": "RuntimeError: Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)",
+   "warnings": [
+    "Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)"
+   ],
+   "links_found": 0,
+   "keyword_matches": 0,
    "kept_this_run": 0,
-   "status": "ok",
+   "status": "erreur",
    "last_ok": "2026-12-24T23:01:59+00:00",
-   "failures": 0
+   "failures": 1
   },
   "Société des grands projets": {
-   "checked_at": "2026-12-24T23:01:59+00:00",
-   "error": "",
-   "warnings": [],
+   "checked_at": "2026-12-25T11:41:20+00:00",
+   "error": "RuntimeError: Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)",
+   "warnings": [
+    "Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)"
+   ],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
-   "status": "ok",
+   "status": "erreur",
    "last_ok": "2026-12-24T23:02:05+00:00",
-   "failures": 0
+   "failures": 1
   },
   "Île-de-France Mobilités": {
-   "checked_at": "2026-12-24T23:02:05+00:00",
-   "error": "",
-   "warnings": [],
+   "checked_at": "2026-12-25T11:41:20+00:00",
+   "error": "RuntimeError: Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)",
+   "warnings": [
+    "Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)"
+   ],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
-   "status": "ok",
+   "status": "erreur",
    "last_ok": "2026-12-24T23:02:11+00:00",
-   "failures": 0
+   "failures": 1
   },
   "Transdev": {
-   "checked_at": "2026-12-24T23:02:11+00:00",
-   "error": "",
-   "warnings": [],
-   "links_found": 1,
-   "keyword_matches": 1,
+   "checked_at": "2026-12-25T11:41:20+00:00",
+   "error": "RuntimeError: Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)",
+   "warnings": [
+    "Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)"
+   ],
+   "links_found": 0,
+   "keyword_matches": 0,
    "kept_this_run": 0,
-   "status": "ok",
+   "status": "erreur",
    "last_ok": "2026-12-24T23:02:12+00:00",
-   "failures": 0
+   "failures": 1
   },
   "Getlink": {
-   "checked_at": "2026-12-24T23:02:12+00:00",
+   "checked_at": "2026-12-25T11:41:20+00:00",
    "error": "",
    "warnings": [],
    "links_found": 1,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T23:02:21+00:00",
+   "last_ok": "2026-12-25T11:41:28+00:00",
    "failures": 0
   },
   "Sopra Steria": {
-   "checked_at": "2026-12-24T23:02:21+00:00",
+   "checked_at": "2026-12-25T11:41:28+00:00",
    "error": "",
    "warnings": [],
    "links_found": 105,
    "keyword_matches": 105,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T23:02:26+00:00",
+   "last_ok": "2026-12-25T11:41:33+00:00",
    "failures": 0
   },
   "Capgemini (dont Engineering)": {
-   "checked_at": "2026-12-24T23:02:26+00:00",
+   "checked_at": "2026-12-25T11:41:33+00:00",
    "error": "",
    "warnings": [],
    "links_found": 7,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T23:02:49+00:00",
+   "last_ok": "2026-12-25T11:41:55+00:00",
    "failures": 0
   },
   "Akkodis": {
-   "checked_at": "2026-12-24T23:02:49+00:00",
-   "error": "",
-   "warnings": [],
+   "checked_at": "2026-12-25T11:41:55+00:00",
+   "error": "RuntimeError: Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)",
+   "warnings": [
+    "Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)"
+   ],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
-   "status": "ok",
+   "status": "erreur",
    "last_ok": "2026-12-24T23:02:50+00:00",
-   "failures": 0
+   "failures": 1
   },
   "ALTEN": {
-   "checked_at": "2026-12-24T23:02:50+00:00",
+   "checked_at": "2026-12-25T11:41:55+00:00",
    "error": "",
    "warnings": [],
    "links_found": 23,
    "keyword_matches": 23,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-24T23:02:55+00:00",
+   "last_ok": "2026-12-25T11:42:00+00:00",
    "failures": 0
   },
   "Expleo": {
-   "checked_at": "2026-12-24T23:02:55+00:00",
-   "error": "",
-   "warnings": [],
+   "checked_at": "2026-12-25T11:42:00+00:00",
+   "error": "RuntimeError: Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)",
+   "warnings": [
+    "Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)"
+   ],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
-   "status": "ok",
+   "status": "erreur",
    "last_ok": "2026-12-24T23:02:55+00:00",
-   "failures": 0
+   "failures": 1
   },
   "Segula": {
-   "checked_at": "2026-12-24T23:02:55+00:00",
-   "error": "",
-   "warnings": [],
+   "checked_at": "2026-12-25T11:42:00+00:00",
+   "error": "RuntimeError: Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)",
+   "warnings": [
+    "Welcome to the Jungle → RuntimeError: clés Algolia introuvables dans /api/env (le site a changé)"
+   ],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
-   "status": "ok",
+   "status": "erreur",
    "last_ok": "2026-12-24T23:02:58+00:00",
-   "failures": 0
+   "failures": 1
   },
   "SNCF (nouvelles offres)": {
-   "checked_at": "2026-12-24T22:56:50+00:00",
+   "checked_at": "2026-12-25T11:36:19+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
@@ -482,7 +504,7 @@
    "kept_this_run": 0,
    "status": "vide",
    "last_ok": "2026-12-20T10:14:36+00:00",
-   "failures": 18
+   "failures": 19
   }
  }
 }
