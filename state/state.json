@@ -63,7 +63,7 @@
  "sequence": {
   "EDF / Enedis": {
    "last": 190068,
-   "empty_runs": 2
+   "empty_runs": 3
   },
   "SNCF (nouvelles offres)": {
    "last": 905132,
@@ -72,5 +72,10 @@
  },
  "next_company": 0,
  "zones_sig": "Luxembourg,Suisse,Île-de-France",
- "rules_version": 9
+ "rules_version": 9,
+ "alerts": {
+  "Crédit Agricole": "2026-12-28T23:43:58+00:00",
+  "AXA": "2026-12-28T23:47:11+00:00",
+  "Wabtec / Faiveley": "2026-12-28T23:33:47+00:00"
+ }
 }

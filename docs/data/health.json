@@ -1,30 +1,62 @@
 {
- "updated": "2026-12-28T23:14:42+00:00",
+ "updated": "2026-12-28T23:59:22+00:00",
  "companies": {
   "Air France": {
-   "checked_at": "2026-12-28T22:57:32+00:00",
+   "checked_at": "2026-12-28T23:34:44+00:00",
    "error": "",
    "warnings": [],
    "links_found": 21,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T22:57:34+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:34:45+00:00",
+   "failures": 0,
+   "seconds": 2,
+   "hist": [
+    [
+     "2026-12-28T23:34",
+     21,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "recrutement.airfrance.com"
+   }
   },
   "TotalEnergies": {
-   "checked_at": "2026-12-28T22:53:25+00:00",
+   "checked_at": "2026-12-28T23:55:05+00:00",
    "error": "",
    "warnings": [],
    "links_found": 200,
    "keyword_matches": 25,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T22:53:48+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:55:28+00:00",
+   "failures": 0,
+   "seconds": 23,
+   "hist": [
+    [
+     "2026-12-28T23:55",
+     200,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "jobs.totalenergies.com"
+   }
   },
   "Société Générale": {
-   "checked_at": "2026-12-28T23:03:44+00:00",
+   "checked_at": "2026-12-28T23:42:08+00:00",
    "error": "",
    "warnings": [],
    "links_found": 55,
@@ -32,34 +64,81 @@
    "kept_this_run": 0,
    "status": "ok",
    "failures": 0,
-   "last_ok": "2026-12-28T23:05:29+00:00"
+   "last_ok": "2026-12-28T23:43:58+00:00",
+   "seconds": 110,
+   "hist": [
+    [
+     "2026-12-28T23:42",
+     55,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "careers.societegenerale.com"
+   }
   },
   "Crédit Agricole": {
-   "checked_at": "2026-12-28T23:05:29+00:00",
-   "error": "RuntimeError: https://groupecreditagricole.jobs/fr/nos-offres/?keyword=product+builder → TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\nnavigating to \"https://groupecreditagricole.jobs/fr/nos-offres/?keyword=product+builder\", waiting until \"domconte",
-   "warnings": [
-    "https://groupecreditagricole.jobs/fr/nos-offres/?keyword=product+builder → TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\nnavigating to \"https://groupecreditagricole.jobs/fr/nos-offres/?keyword=product+builder\", waiting until \"domconte"
-   ],
+   "checked_at": "2026-12-28T23:43:58+00:00",
+   "error": "",
+   "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
-   "status": "erreur",
+   "status": "vide",
    "last_ok": "2026-12-17T11:02:24+00:00",
-   "failures": 40
+   "failures": 41,
+   "page": "titre « Maintenance | Crédit Agricole Carrières », 1 liens <a>",
+   "seconds": 66,
+   "hist": [
+    [
+     "2026-12-28T23:43",
+     0,
+     "vide"
+    ]
+   ],
+   "diag": {
+    "level": "bad",
+    "code": "change",
+    "title": "La page s'ouvre, mais sans offre lisible",
+    "why": "Le site a sans doute changé sa présentation (page reçue : titre « Maintenance | Crédit Agricole Carrières », 1 liens <a>).",
+    "todo": "Dans GitHub : Actions, « Run workflow », mode diagnose, avec le nom de la source. Envoie ensuite le journal à Claude.",
+    "group": "groupecreditagricole.jobs"
+   }
   },
   "BPCE": {
-   "checked_at": "2026-12-28T23:07:57+00:00",
+   "checked_at": "2026-12-28T23:45:04+00:00",
    "error": "",
    "warnings": [],
    "links_found": 1490,
    "keyword_matches": 122,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:10:11+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:47:11+00:00",
+   "failures": 0,
+   "seconds": 127,
+   "hist": [
+    [
+     "2026-12-28T23:45",
+     1490,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "recrutement.bpce.fr"
+   }
   },
   "AXA": {
-   "checked_at": "2026-12-28T23:10:11+00:00",
+   "checked_at": "2026-12-28T23:47:11+00:00",
    "error": "RuntimeError: https://jobs.axa.com/api/jobs?keywords=data&location=France&page=1&sortBy=posted_date&descending=true → ConnectTimeout: HTTPSConnectionPool(host='jobs.axa.com', port=443): Max retries exceeded with url: /api/jobs?keywords=data&location=France&page=1&sortBy=posted_date&descending=",
    "warnings": [
     "https://jobs.axa.com/api/jobs?keywords=data&location=France&page=1&sortBy=posted_date&descending=true → ConnectTimeout: HTTPSConnectionPool(host='jobs.axa.com', port=443): Max retries exceeded with url: /api/jobs?keywords=data&location=France&page=1&sortBy=posted_date&descending=",
@@ -70,55 +149,136 @@
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "erreur",
-   "failures": 40,
-   "last_ok": "2026-12-17T11:06:05+00:00"
+   "failures": 41,
+   "last_ok": "2026-12-17T11:06:05+00:00",
+   "page": "",
+   "seconds": 271,
+   "hist": [
+    [
+     "2026-12-28T23:47",
+     null,
+     "erreur"
+    ]
+   ],
+   "diag": {
+    "level": "bad",
+    "code": "muet",
+    "title": "Le site ne répond pas",
+    "why": "Les pages mettent trop de temps à répondre : site en panne, ou robot ignoré exprès.",
+    "todo": "Le robot réessaie tout seul deux fois par jour et te prévient si ça repart.",
+    "group": "jobs.axa.com"
+   }
   },
   "SNCF": {
-   "checked_at": "2026-12-28T22:57:34+00:00",
+   "checked_at": "2026-12-28T23:34:45+00:00",
    "error": "",
    "warnings": [],
    "links_found": 194,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T22:57:34+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:34:46+00:00",
+   "failures": 0,
+   "seconds": 0,
+   "hist": [
+    [
+     "2026-12-28T23:34",
+     194,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "emploi.sncf.com"
+   }
   },
   "CFL": {
-   "checked_at": "2026-12-28T23:01:30+00:00",
+   "checked_at": "2026-12-28T23:38:40+00:00",
    "error": "",
    "warnings": [],
    "links_found": 25,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:01:42+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:38:52+00:00",
+   "failures": 0,
+   "seconds": 12,
+   "hist": [
+    [
+     "2026-12-28T23:38",
+     25,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "sncfl.csod.com"
+   }
   },
   "RATP Dev": {
-   "checked_at": "2026-12-28T23:00:36+00:00",
+   "checked_at": "2026-12-28T23:37:47+00:00",
    "error": "",
    "warnings": [],
    "links_found": 20,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:00:47+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:37:59+00:00",
+   "failures": 0,
+   "seconds": 12,
+   "hist": [
+    [
+     "2026-12-28T23:37",
+     20,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "careers.ratpdev.com"
+   }
   },
   "Alstom": {
-   "checked_at": "2026-12-28T23:01:06+00:00",
+   "checked_at": "2026-12-28T23:38:18+00:00",
    "error": "",
    "warnings": [],
    "links_found": 234,
    "keyword_matches": 56,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:01:30+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:38:40+00:00",
+   "failures": 0,
+   "seconds": 23,
+   "hist": [
+    [
+     "2026-12-28T23:38",
+     234,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "jobsearch.alstom.com"
+   }
   },
   "EDF / Enedis": {
-   "checked_at": "2026-12-28T22:50:02+00:00",
+   "checked_at": "2026-12-28T23:51:42+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
@@ -126,10 +286,27 @@
    "kept_this_run": 0,
    "status": "vide",
    "last_ok": "2026-12-25T22:51:31+00:00",
-   "failures": 11
+   "failures": 12,
+   "page": "",
+   "seconds": 203,
+   "hist": [
+    [
+     "2026-12-28T23:51",
+     0,
+     "vide"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "rien",
+    "title": "Aucune nouvelle offre",
+    "why": "Le robot suit les numéros d'offre : rien de neuf depuis son dernier passage.",
+    "todo": "",
+    "group": "edf.fr"
+   }
   },
   "VINCI (dont ETF)": {
-   "checked_at": "2026-12-28T22:53:48+00:00",
+   "checked_at": "2026-12-28T23:55:28+00:00",
    "error": "",
    "warnings": [],
    "links_found": 390,
@@ -137,10 +314,26 @@
    "kept_this_run": 0,
    "status": "ok",
    "failures": 0,
-   "last_ok": "2026-12-28T22:54:11+00:00"
+   "last_ok": "2026-12-28T23:55:51+00:00",
+   "seconds": 23,
+   "hist": [
+    [
+     "2026-12-28T23:55",
+     390,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "jobs.vinci.com"
+   }
   },
   "Eiffage": {
-   "checked_at": "2026-12-28T22:49:33+00:00",
+   "checked_at": "2026-12-28T23:34:15+00:00",
    "error": "Workday a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 20,
@@ -148,21 +341,53 @@
    "kept_this_run": 0,
    "status": "en attente",
    "last_ok": "2026-12-20T10:04:51+00:00",
-   "failures": 0
+   "failures": 0,
+   "seconds": 29,
+   "hist": [
+    [
+     "2026-12-28T23:34",
+     null,
+     "en attente"
+    ]
+   ],
+   "diag": {
+    "level": "warn",
+    "code": "workday",
+    "title": "Pas lue depuis 8 jours",
+    "why": "Workday limite le nombre de lectures depuis les serveurs de GitHub. Les entreprises sont lues à tour de rôle.",
+    "todo": "Regarde ses offres sur son site de temps en temps.",
+    "group": "Workday"
+   }
   },
   "Orange": {
-   "checked_at": "2026-12-28T22:54:11+00:00",
+   "checked_at": "2026-12-28T23:55:51+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 85,
-   "keyword_matches": 40,
+   "links_found": 83,
+   "keyword_matches": 38,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T22:55:13+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:56:55+00:00",
+   "failures": 0,
+   "seconds": 64,
+   "hist": [
+    [
+     "2026-12-28T23:55",
+     83,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "orange.jobs"
+   }
   },
   "L'Oréal": {
-   "checked_at": "2026-12-28T22:55:13+00:00",
+   "checked_at": "2026-12-28T23:56:55+00:00",
    "error": "",
    "warnings": [],
    "links_found": 73,
@@ -170,76 +395,188 @@
    "kept_this_run": 0,
    "status": "ok",
    "failures": 0,
-   "last_ok": "2026-12-28T22:55:23+00:00"
+   "last_ok": "2026-12-28T23:57:06+00:00",
+   "seconds": 11,
+   "hist": [
+    [
+     "2026-12-28T23:56",
+     73,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "careers.loreal.com"
+   }
   },
   "UBS": {
-   "checked_at": "2026-12-28T22:55:23+00:00",
+   "checked_at": "2026-12-28T23:57:06+00:00",
    "error": "",
    "warnings": [],
    "links_found": 10,
    "keyword_matches": 2,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T22:56:29+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:58:20+00:00",
+   "failures": 0,
+   "seconds": 74,
+   "hist": [
+    [
+     "2026-12-28T23:57",
+     10,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "jobs.ubs.com"
+   }
   },
   "SIX Group": {
-   "checked_at": "2026-12-28T22:56:29+00:00",
+   "checked_at": "2026-12-28T23:58:20+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 72,
-   "keyword_matches": 19,
+   "links_found": 73,
+   "keyword_matches": 20,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T22:56:40+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:58:32+00:00",
+   "failures": 0,
+   "seconds": 12,
+   "hist": [
+    [
+     "2026-12-28T23:58",
+     73,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "jobs.six-group.com"
+   }
   },
   "Advanzia Bank": {
-   "checked_at": "2026-12-28T22:56:40+00:00",
+   "checked_at": "2026-12-28T23:58:32+00:00",
    "error": "",
    "warnings": [],
    "links_found": 3,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T22:56:47+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:58:39+00:00",
+   "failures": 0,
+   "seconds": 6,
+   "hist": [
+    [
+     "2026-12-28T23:58",
+     3,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "advanzia.com"
+   }
   },
   "ING": {
-   "checked_at": "2026-12-28T22:56:47+00:00",
+   "checked_at": "2026-12-28T23:58:39+00:00",
    "error": "",
    "warnings": [],
    "links_found": 86,
    "keyword_matches": 51,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T22:57:32+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:59:22+00:00",
+   "failures": 0,
+   "seconds": 44,
+   "hist": [
+    [
+     "2026-12-28T23:58",
+     86,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "careers.ing.com"
+   }
   },
   "Groupe ADP": {
-   "checked_at": "2026-12-28T23:00:47+00:00",
+   "checked_at": "2026-12-28T23:37:59+00:00",
    "error": "",
    "warnings": [],
    "links_found": 72,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:00:55+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:38:07+00:00",
+   "failures": 0,
+   "seconds": 8,
+   "hist": [
+    [
+     "2026-12-28T23:37",
+     72,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "groupeadp-recrute.talent-soft.com"
+   }
   },
   "Disneyland Paris": {
-   "checked_at": "2026-12-28T23:00:55+00:00",
+   "checked_at": "2026-12-28T23:38:07+00:00",
    "error": "",
    "warnings": [],
    "links_found": 18,
    "keyword_matches": 2,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:01:06+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:38:18+00:00",
+   "failures": 0,
+   "seconds": 11,
+   "hist": [
+    [
+     "2026-12-28T23:38",
+     18,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "disneycareers.com"
+   }
   },
   "Accor": {
-   "checked_at": "2026-12-28T23:01:42+00:00",
+   "checked_at": "2026-12-28T23:38:52+00:00",
    "error": "",
    "warnings": [],
    "links_found": 16,
@@ -247,76 +584,188 @@
    "kept_this_run": 0,
    "status": "ok",
    "failures": 0,
-   "last_ok": "2026-12-28T23:01:45+00:00"
+   "last_ok": "2026-12-28T23:38:55+00:00",
+   "seconds": 3,
+   "hist": [
+    [
+     "2026-12-28T23:38",
+     16,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "SmartRecruiters"
+   }
   },
   "SNCF Connect & Tech": {
-   "checked_at": "2026-12-28T23:01:45+00:00",
+   "checked_at": "2026-12-28T23:38:55+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:01:46+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:38:56+00:00",
+   "failures": 0,
+   "seconds": 1,
+   "hist": [
+    [
+     "2026-12-28T23:38",
+     0,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "rien",
+    "title": "Aucune offre pour toi en ce moment",
+    "why": "Le site répond normalement.",
+    "todo": "",
+    "group": "Welcome to the Jungle"
+   }
   },
   "RATP Smart Systems": {
-   "checked_at": "2026-12-28T23:01:46+00:00",
+   "checked_at": "2026-12-28T23:38:56+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:01:47+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:38:57+00:00",
+   "failures": 0,
+   "seconds": 1,
+   "hist": [
+    [
+     "2026-12-28T23:38",
+     0,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "rien",
+    "title": "Aucune offre pour toi en ce moment",
+    "why": "Le site répond normalement.",
+    "todo": "",
+    "group": "Welcome to the Jungle"
+   }
   },
   "Keolis": {
-   "checked_at": "2026-12-28T23:01:47+00:00",
+   "checked_at": "2026-12-28T23:38:57+00:00",
    "error": "",
    "warnings": [],
    "links_found": 2,
    "keyword_matches": 2,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:01:50+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:39:00+00:00",
+   "failures": 0,
+   "seconds": 3,
+   "hist": [
+    [
+     "2026-12-28T23:38",
+     2,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "Welcome to the Jungle"
+   }
   },
   "Geodis": {
-   "checked_at": "2026-12-28T23:01:50+00:00",
+   "checked_at": "2026-12-28T23:39:00+00:00",
    "error": "",
    "warnings": [],
    "links_found": 80,
    "keyword_matches": 2,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:02:01+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:39:11+00:00",
+   "failures": 0,
+   "seconds": 11,
+   "hist": [
+    [
+     "2026-12-28T23:39",
+     80,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "injob.geodis.com"
+   }
   },
   "Eurostar": {
-   "checked_at": "2026-12-28T23:02:01+00:00",
+   "checked_at": "2026-12-28T23:39:11+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:02:01+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:39:11+00:00",
+   "failures": 0,
+   "seconds": 0,
+   "hist": [
+    [
+     "2026-12-28T23:39",
+     0,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "rien",
+    "title": "Aucune offre pour toi en ce moment",
+    "why": "Le site répond normalement.",
+    "todo": "",
+    "group": ""
+   }
   },
   "Siemens Mobility": {
-   "checked_at": "2026-12-28T23:02:01+00:00",
+   "checked_at": "2026-12-28T23:39:11+00:00",
    "error": "",
    "warnings": [],
    "links_found": 4,
    "keyword_matches": 3,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:02:38+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:39:46+00:00",
+   "failures": 0,
+   "seconds": 35,
+   "hist": [
+    [
+     "2026-12-28T23:39",
+     4,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "jobs.siemens.com"
+   }
   },
   "Hitachi Rail": {
-   "checked_at": "2026-12-28T22:50:02+00:00",
+   "checked_at": "2026-12-28T23:34:44+00:00",
    "error": "Workday (wd1) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 50,
@@ -324,163 +773,403 @@
    "kept_this_run": 0,
    "status": "en attente",
    "last_ok": "2026-12-27T00:40:07+00:00",
-   "failures": 0
+   "failures": 0,
+   "seconds": 0,
+   "hist": [
+    [
+     "2026-12-28T23:34",
+     null,
+     "en attente"
+    ]
+   ],
+   "diag": {
+    "level": "info",
+    "code": "workday",
+    "title": "Attend son tour",
+    "why": "Workday limite le nombre de lectures depuis les serveurs de GitHub. Les entreprises sont lues à tour de rôle.",
+    "todo": "",
+    "group": "Workday"
+   }
   },
   "Wabtec / Faiveley": {
-   "checked_at": "2026-12-28T22:49:05+00:00",
+   "checked_at": "2026-12-28T23:33:47+00:00",
    "error": "Workday a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "status": "en attente",
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
-   "failures": 17
+   "failures": 17,
+   "seconds": 28,
+   "hist": [
+    [
+     "2026-12-28T23:33",
+     null,
+     "en attente"
+    ]
+   ],
+   "diag": {
+    "level": "bad",
+    "code": "workday",
+    "title": "Jamais lue",
+    "why": "Workday limite le nombre de lectures depuis les serveurs de GitHub. Les entreprises sont lues à tour de rôle.",
+    "todo": "Rien ne débloquera cette source depuis GitHub : regarde ses offres sur son site, ou retire-la.",
+    "group": "Workday"
+   }
   },
   "Systra": {
-   "checked_at": "2026-12-28T23:02:38+00:00",
+   "checked_at": "2026-12-28T23:39:46+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:02:39+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:40:11+00:00",
+   "failures": 0,
+   "seconds": 24,
+   "hist": [
+    [
+     "2026-12-28T23:39",
+     0,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "rien",
+    "title": "Aucune offre pour toi en ce moment",
+    "why": "Le site répond normalement.",
+    "todo": "",
+    "group": "Welcome to the Jungle"
+   }
   },
   "Egis": {
-   "checked_at": "2026-12-28T23:02:39+00:00",
+   "checked_at": "2026-12-28T23:40:11+00:00",
    "error": "",
    "warnings": [],
    "links_found": 11,
    "keyword_matches": 11,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:02:44+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:40:15+00:00",
+   "failures": 0,
+   "seconds": 5,
+   "hist": [
+    [
+     "2026-12-28T23:40",
+     11,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "SmartRecruiters"
+   }
   },
   "Setec": {
-   "checked_at": "2026-12-28T23:02:44+00:00",
+   "checked_at": "2026-12-28T23:40:15+00:00",
    "error": "",
    "warnings": [],
    "links_found": 2,
    "keyword_matches": 2,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:02:44+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:40:39+00:00",
+   "failures": 0,
+   "seconds": 24,
+   "hist": [
+    [
+     "2026-12-28T23:40",
+     2,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "Welcome to the Jungle"
+   }
   },
   "Société des grands projets": {
-   "checked_at": "2026-12-28T23:02:44+00:00",
+   "checked_at": "2026-12-28T23:40:39+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:02:47+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:41:05+00:00",
+   "failures": 0,
+   "seconds": 26,
+   "hist": [
+    [
+     "2026-12-28T23:40",
+     0,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "rien",
+    "title": "Aucune offre pour toi en ce moment",
+    "why": "Le site répond normalement.",
+    "todo": "",
+    "group": "Welcome to the Jungle"
+   }
   },
   "Île-de-France Mobilités": {
-   "checked_at": "2026-12-28T23:02:47+00:00",
+   "checked_at": "2026-12-28T23:41:05+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:02:53+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:41:22+00:00",
+   "failures": 0,
+   "seconds": 17,
+   "hist": [
+    [
+     "2026-12-28T23:41",
+     0,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "rien",
+    "title": "Aucune offre pour toi en ce moment",
+    "why": "Le site répond normalement.",
+    "todo": "",
+    "group": "Welcome to the Jungle"
+   }
   },
   "Transdev": {
-   "checked_at": "2026-12-28T23:02:53+00:00",
+   "checked_at": "2026-12-28T23:41:22+00:00",
    "error": "",
    "warnings": [],
    "links_found": 1,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:02:54+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:41:23+00:00",
+   "failures": 0,
+   "seconds": 1,
+   "hist": [
+    [
+     "2026-12-28T23:41",
+     1,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "Welcome to the Jungle"
+   }
   },
   "Getlink": {
-   "checked_at": "2026-12-28T23:02:54+00:00",
+   "checked_at": "2026-12-28T23:41:23+00:00",
    "error": "",
    "warnings": [],
    "links_found": 1,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:03:02+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:41:31+00:00",
+   "failures": 0,
+   "seconds": 8,
+   "hist": [
+    [
+     "2026-12-28T23:41",
+     1,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "jobs.getlinkgroup.com"
+   }
   },
   "Sopra Steria": {
-   "checked_at": "2026-12-28T23:03:02+00:00",
+   "checked_at": "2026-12-28T23:41:31+00:00",
    "error": "",
    "warnings": [],
    "links_found": 105,
    "keyword_matches": 105,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:03:07+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:41:36+00:00",
+   "failures": 0,
+   "seconds": 5,
+   "hist": [
+    [
+     "2026-12-28T23:41",
+     105,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "SmartRecruiters"
+   }
   },
   "Capgemini (dont Engineering)": {
-   "checked_at": "2026-12-28T23:03:07+00:00",
+   "checked_at": "2026-12-28T23:41:36+00:00",
    "error": "",
    "warnings": [],
    "links_found": 7,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:03:30+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:41:59+00:00",
+   "failures": 0,
+   "seconds": 23,
+   "hist": [
+    [
+     "2026-12-28T23:41",
+     7,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "careers.capgemini.com"
+   }
   },
   "Akkodis": {
-   "checked_at": "2026-12-28T23:03:30+00:00",
+   "checked_at": "2026-12-28T23:41:59+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:03:32+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:42:00+00:00",
+   "failures": 0,
+   "seconds": 2,
+   "hist": [
+    [
+     "2026-12-28T23:41",
+     0,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "rien",
+    "title": "Aucune offre pour toi en ce moment",
+    "why": "Le site répond normalement.",
+    "todo": "",
+    "group": "Welcome to the Jungle"
+   }
   },
   "ALTEN": {
-   "checked_at": "2026-12-28T23:03:32+00:00",
+   "checked_at": "2026-12-28T23:42:00+00:00",
    "error": "",
    "warnings": [],
    "links_found": 25,
    "keyword_matches": 25,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:03:41+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:42:05+00:00",
+   "failures": 0,
+   "seconds": 5,
+   "hist": [
+    [
+     "2026-12-28T23:42",
+     25,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "SmartRecruiters"
+   }
   },
   "Expleo": {
-   "checked_at": "2026-12-28T23:03:41+00:00",
+   "checked_at": "2026-12-28T23:42:05+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:03:41+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:42:05+00:00",
+   "failures": 0,
+   "seconds": 0,
+   "hist": [
+    [
+     "2026-12-28T23:42",
+     0,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "rien",
+    "title": "Aucune offre pour toi en ce moment",
+    "why": "Le site répond normalement.",
+    "todo": "",
+    "group": "Welcome to the Jungle"
+   }
   },
   "Segula": {
-   "checked_at": "2026-12-28T23:03:41+00:00",
+   "checked_at": "2026-12-28T23:42:05+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T23:03:44+00:00",
-   "failures": 0
+   "last_ok": "2026-12-28T23:42:08+00:00",
+   "failures": 0,
+   "seconds": 3,
+   "hist": [
+    [
+     "2026-12-28T23:42",
+     0,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "rien",
+    "title": "Aucune offre pour toi en ce moment",
+    "why": "Le site répond normalement.",
+    "todo": "",
+    "group": "Welcome to the Jungle"
+   }
   },
   "SNCF (nouvelles offres)": {
-   "checked_at": "2026-12-28T22:57:34+00:00",
+   "checked_at": "2026-12-28T23:34:46+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
@@ -488,7 +1177,24 @@
    "kept_this_run": 0,
    "status": "vide",
    "last_ok": "2026-12-20T10:14:36+00:00",
-   "failures": 32
+   "failures": 33,
+   "page": "",
+   "seconds": 181,
+   "hist": [
+    [
+     "2026-12-28T23:34",
+     0,
+     "vide"
+    ]
+   ],
+   "diag": {
+    "level": "warn",
+    "code": "numeros",
+    "title": "Numéros d'offre perdus",
+    "why": "Aucune nouvelle fiche depuis plusieurs jours : la numérotation a sans doute fait un saut.",
+    "todo": "Dans GitHub : Actions, « Run workflow », mode diagnose, avec le nom de la source. Envoie ensuite le journal à Claude.",
+    "group": "emploi.sncf.com"
+   }
   }
  }
 }
