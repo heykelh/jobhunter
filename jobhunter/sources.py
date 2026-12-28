@@ -170,6 +170,7 @@ def find_date(obj, depth: int = 0) -> str | None:
 # --------------------------------------------------------------------------- fetch
 class Fetcher:
     rendering = expired = False
+    link_rx = None                    # liens d'offres attendus sur la page en cours : dès qu'ils sont là, on n'attend plus
     def __init__(self, delay: float = 1.0):
         self.s = requests.Session()
         self.s.headers.update(HEADERS)
@@ -252,7 +253,7 @@ class Fetcher:
 
         page.on("response", on_response)
         try:
-            resp0 = page.goto(url, wait_until="domcontentloaded", timeout=60000)
+            resp0 = page.goto(url, wait_until="domcontentloaded", timeout=40000)
             self.page_status = resp0.status if resp0 else 0
             # Bandeau cookies : on tente d'accepter pour débloquer la liste
             for label in ("Tout accepter", "Accepter", "Accept all", "Accept", "J'accepte", "Alle akzeptieren"):
@@ -266,14 +267,10 @@ class Fetcher:
             # Si le clic nous a emmenés ailleurs (page "confidentialité"…), on revient à la liste
             try:
                 if urlparse(page.url).path.rstrip("/") != urlparse(url).path.rstrip("/"):
-                    page.goto(url, wait_until="domcontentloaded", timeout=60000)
+                    page.goto(url, wait_until="domcontentloaded", timeout=40000)
             except Exception:
                 pass
-            try:
-                page.wait_for_load_state("networkidle", timeout=15000)
-            except Exception:
-                pass
-            page.wait_for_timeout(wait_ms)
+            self._wait_offers(page, wait_ms)
             for _ in range(scroll):
                 page.mouse.wheel(0, 4000)
                 page.wait_for_timeout(1200)
@@ -292,6 +289,34 @@ class Fetcher:
         finally:
             if not self.expired:
                 page.close()
+
+    def _wait_offers(self, page, wait_ms: int, stable: float = 4.0):
+        """Attend que la liste soit chargée. Beaucoup de sites (mesure d'audience, publicité) ne sont jamais
+        « au calme » : on perdait 15 s + wait_ms par page. Si au moins 5 liens d'offres sont affichés et que leur
+        nombre ne bouge plus pendant 4 s, la liste est là ; sinon, attente complète comme avant."""
+        t0, count, since = time.monotonic(), 0, time.monotonic()
+        while self.link_rx and time.monotonic() - t0 < 15:
+            try:
+                hrefs = page.eval_on_selector_all("a[href]", "els => els.map(e => e.href)")
+            except Exception:
+                hrefs = []
+            n = len({h for h in hrefs if re.search(self.link_rx, h, re.I)})
+            if n != count:
+                count, since = n, time.monotonic()
+            elif n >= 5 and time.monotonic() - since >= stable:
+                return
+            try:                            # page au calme : inutile de guetter plus longtemps
+                page.wait_for_load_state("networkidle", timeout=500)
+                break
+            except Exception:
+                pass
+        else:
+            if not self.link_rx:
+                try:
+                    page.wait_for_load_state("networkidle", timeout=15000)
+                except Exception:
+                    pass
+        page.wait_for_timeout(wait_ms)
 
     def close(self):
         try:
@@ -1559,6 +1584,9 @@ def collect_sequence(comp: dict, fetcher: Fetcher, state: dict) -> tuple[list[Li
             best = scan(front) or front
     if best and best > last:
         st["last"] = best
+    if not out:
+        log.info("  numéros %d et suivants : %d lus, aucune offre%s", last + 1, tried,
+                 f" ({errors[-1][-60:]})" if errors else "")
     st["empty_runs"] = 0 if out else int(st.get("empty_runs", 0)) + 1
     fetcher.diag.append(f"[séquence] départ {last}, {tried} numéros lus, {len(out)} offres, dernier trouvé {best}"
                         + (f" (saut jusqu'à {jumped})" if jumped else ""))
@@ -1635,7 +1663,12 @@ def collect(comp: dict, fetcher: Fetcher, keywords: list[str], keyword_hit,
     tpl = comp.get("url_template")
     link_rx = comp.get("link_pattern")
     blocked = 0                         # refus ou silences d'affilée
-    for url in expand_urls(comp, keywords):
+    urls, t0, shown = expand_urls(comp, keywords), time.monotonic(), time.monotonic()
+    fetcher.link_rx = link_rx
+    for i, url in enumerate(urls):
+        if time.monotonic() - shown > 30:   # source lente : le journal montre qu'elle avance
+            shown = time.monotonic()
+            log.info("  … page %d/%d, %d liens, %d s", i + 1, len(urls), len(listings), shown - t0)
         if blocked >= 3:                # le site refuse ou ne répond plus : inutile d'insister (AXA : 48 pages × 30 s)
             log.warning("  ! 3 refus ou silences de suite : pages suivantes non demandées")
             break
@@ -1692,6 +1725,7 @@ def collect(comp: dict, fetcher: Fetcher, keywords: list[str], keyword_hit,
                 blocked += 1
             errors.append(f"{url} → {type(e).__name__}: {str(e)[:160]}")
             log.warning("  ! %s", errors[-1])
+    fetcher.link_rx = None              # les fiches, elles, se lisent avec l'attente normale
     return list(listings.values()), errors
 
 

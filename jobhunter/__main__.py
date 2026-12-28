@@ -18,7 +18,7 @@ from pathlib import Path
 
 import yaml
 
-from . import cv as cvgen
+from . import cv as cvgen, monitor
 from . import ghost, match
 from .sponsors import SponsorRegister
 from .ai_check import ExperienceAI
@@ -230,8 +230,12 @@ def run(argv=None) -> int:
         pass
 
     def _time_up(*_):
-        raise TimeUp()
+        if not fetcher.expire():
+            raise TimeUp()
 
+    comps = {c["name"]: c for c in cfg.get("companies", [])}
+    t_run, cut = time.monotonic(), False
+    per_source = int(60 * float(cfg.get("max_minutes_per_source", 9)))
     hard = int(60 * (float(cfg.get("time_budget_minutes", 38)) + 6))
     if not args.diagnose and hasattr(signal, "SIGALRM"):
         signal.signal(signal.SIGALRM, _time_up)
@@ -254,8 +258,18 @@ def run(argv=None) -> int:
                                       "failures": 0, "warnings": []}
                 progress.emit(state="company", company=name, i=i + 1, n=len(companies), status="désactivée", links=0, kept=0, error="")
                 continue
-            log.info("▶ %s", name)
             h = store.health.get(name, {})
+            if not args.diagnose and not args.only and monitor.resting(h):
+                log.info("▶ %s : au repos (%s), réessayée deux fois par jour", name, h["diag"]["title"].lower())
+                progress.emit(state="company", company=name, i=i + 1, n=len(companies), status="au repos", links=0, kept=0, error=h["diag"]["title"])
+                continue
+            log.info("▶ %s", name)
+            t0 = time.monotonic()
+            left = hard - (t0 - t_run)
+            if not args.diagnose and hasattr(signal, "SIGALRM"):
+                signal.alarm(max(1, int(min(per_source, left))))
+            fetcher.renew()
+            fetcher.page_info = ""
             h.update({"checked_at": now(), "error": "", "warnings": []})
             fetcher.empty_ok = False
             try:
@@ -295,6 +309,8 @@ def run(argv=None) -> int:
                         diagnose[name]["json_calls"] = calls[:30]
                     continue
 
+                if fetcher.expired and not listings:
+                    raise TimeUp()
                 if not listings and errors:
                     raise RuntimeError(errors[0])
 
@@ -431,6 +447,12 @@ def run(argv=None) -> int:
                     h["failures"] = 0
                 else:
                     h["failures"] = h.get("failures", 0) + 1
+            except TimeUp:
+                if time.monotonic() - t_run >= hard - 1:
+                    raise                             # le passage entier est au bout de son temps
+                h["status"], h["error"] = "erreur", f"le site ne répond plus : lecture coupée après {per_source // 60} min"
+                h["failures"] = h.get("failures", 0) + 1
+                log.error("  ⏱ coupée après %d min, le robot passe à la suivante", per_source // 60)
             except Postponed as e:
                 # le site demande une pause (ex. Workday) : pas une panne, la source sera lue au prochain passage
                 h["status"] = "en attente"
@@ -441,15 +463,22 @@ def run(argv=None) -> int:
                 h["error"] = f"{type(e).__name__}: {str(e)[:300]}"
                 h["failures"] = h.get("failures", 0) + 1
                 log.error("  ERREUR %s", h["error"])
-            if not args.diagnose and h.get("failures") == alert_after:
-                notifier.send(f"⚠ Source {name} en panne",
-                              f"Aucune offre lue depuis {alert_after} passages. Dernière erreur : "
-                              f"{h.get('error') or 'page vide (le site a peut-être changé)'}",
-                              tags=["warning"], priority=3, click=notifier.site_url or None)
+            if h.get("status") in ("erreur", "vide"):
+                h["page"] = fetcher.page_info
+                h["links_found"] = h["keyword_matches"] = 0
+            else:
+                h.pop("page", None)
+            monitor.record(h, time.monotonic() - t0)
+            h["diag"] = monitor.diagnose(comp, h)
+            if time.monotonic() - t0 >= 20:
+                log.info("  (%d s)", time.monotonic() - t0)
+            if h["diag"]["level"] in ("warn", "bad"):
+                log.info("  → %s. %s", h["diag"]["title"], h["diag"]["why"])
             store.health[name] = h
             progress.emit(state="company", company=name, i=i + 1, n=len(companies), status=h.get("status"),
                           links=h.get("links_found", 0), kept=h.get("kept_this_run", 0), error=(h.get("error") or "")[:160])
       except TimeUp:
+        cut = True
         log.error("⏱ %s bloque le passage (plus de %d min au total) : arrêtée, lue en dernier la prochaine fois", name, hard // 60)
         store.health[name] = dict(store.health.get(name, {}), checked_at=now(), status="erreur",
                                   error="le site ne répond plus assez vite : lecture arrêtée pour ne pas bloquer le passage",
@@ -486,6 +515,21 @@ def run(argv=None) -> int:
         old = (json.loads((store.dir / "meta.json").read_text(encoding="utf-8")) if (store.dir / "meta.json").exists() else {}).get("ai")
         if old:
             meta["ai"] = old
+    # Surveillance : diagnostic de chaque source, une seule notification groupée en cas de changement
+    for n, x in store.health.items():
+        x["diag"] = monitor.diagnose(comps.get(n, {}), x)
+    if not args.only:
+        down, up, store.state["alerts"] = monitor.changes(store.health, store.state.get("alerts") or {}, alert_after)
+        link = (notifier.site_url.rstrip("/") + "/?tab=health") if notifier.site_url else None
+        if down:
+            notifier.send(f"⚠ {len(down)} source{'s' if len(down) > 1 else ''} en panne", monitor.alert_text(down, store.health),
+                          tags=["warning"], priority=3, click=link)
+        if up:
+            notifier.send(f"✅ {len(up)} source{'s' if len(up) > 1 else ''} repartie{'s' if len(up) > 1 else ''}", ", ".join(up), priority=2, click=link)
+        lv = [x["diag"]["level"] for x in store.health.values()]
+        monitor.save_run(store.dir / "runs.json", {"start": run_start, "end": now(), "min": round((time.monotonic() - t_run) / 60, 1),
+                                                    "sources": len(lv), "bad": lv.count("bad"), "warn": lv.count("warn"),
+                                                    "new": len(fresh), "cut": cut or bool(store.state.get("next_company"))})
     store.save(meta)
     cvgen.publish_base()
     progress.emit(state="done", fresh=len(fresh), total=len(store.jobs))

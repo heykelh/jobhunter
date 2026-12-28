@@ -413,8 +413,8 @@ companies:
     source: html
     render: true
     urls:
-      - https://groupecreditagricole.jobs/fr/nos-offres/?keyword={q}
       - https://groupecreditagricole.jobs/fr/nos-offres/localisations/208/    # toutes les offres d'Île-de-France
+      - https://groupecreditagricole.jobs/fr/nos-offres/?keyword={q}
     link_pattern: /nos-offres-emploi/
 
   - name: BPCE
