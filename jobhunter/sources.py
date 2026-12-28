@@ -169,6 +169,7 @@ def find_date(obj, depth: int = 0) -> str | None:
 
 # --------------------------------------------------------------------------- fetch
 class Fetcher:
+    rendering = expired = False
     def __init__(self, delay: float = 1.0):
         self.s = requests.Session()
         self.s.headers.update(HEADERS)
@@ -183,6 +184,9 @@ class Fetcher:
         self.dump_dir = None              # --diagnose : dossier où garder le HTML des pages sans offre
         self.empty_ok = False             # la source a répondu correctement mais sans offre (pas une panne)
         self.page_info: str = ""          # titre de page + nb de liens du dernier rendu
+        self.rendering = False            # une page est en cours de lecture dans le navigateur
+        self.expired = False              # temps de la source écoulé : plus aucune lecture jusqu'à la suivante
+        self.page_status = 0              # code HTTP du dernier rendu (403 = robot refusé)
 
     def _polite(self, url: str):
         host = urlparse(url).netloc
@@ -192,6 +196,8 @@ class Fetcher:
         self._last[host] = time.time()
 
     def get(self, url: str, render: bool = False, wait_ms: int = 3000, scroll: int = 0) -> str:
+        if self.expired:
+            raise RuntimeError("timeout : temps de la source écoulé")
         self._polite(url)
         if not render:
             r = self.s.get(url, timeout=30)
@@ -201,10 +207,32 @@ class Fetcher:
             return r.text
         return self._render(url, wait_ms, scroll)
 
+    def expire(self) -> bool:
+        """Temps de la source écoulé. Renvoie True si une page était ouverte dans le navigateur : on ne peut pas
+        interrompre Playwright sans le figer, donc on ferme Chromium et la lecture en cours échoue d'elle-même."""
+        if not self.rendering:
+            return False
+        import subprocess
+        self.expired = True
+        subprocess.run(["pkill", "-KILL", "-f", r"(chrome|headless_shell).*--headless"], check=False)
+        return True
+
+    def renew(self):
+        """Nouvelle source : on oublie le navigateur fermé de force, il sera rouvert au besoin."""
+        if self.expired:
+            self.expired, self._browser, self._ctx = False, None, None
+
     def _render(self, url: str, wait_ms: int, scroll: int) -> str:
+        self.rendering = True
+        try:
+            return self._render_page(url, wait_ms, scroll)
+        finally:
+            self.rendering = False
+
+    def _render_page(self, url: str, wait_ms: int, scroll: int) -> str:
         if self._browser is None:
             from playwright.sync_api import sync_playwright
-            self._pw = sync_playwright().start()
+            self._pw = self._pw or sync_playwright().start()
             self._browser = self._pw.chromium.launch(headless=True)
             self._ctx = self._browser.new_context(user_agent=UA, locale="fr-FR",
                                                   viewport={"width": 1366, "height": 900})
@@ -224,7 +252,8 @@ class Fetcher:
 
         page.on("response", on_response)
         try:
-            page.goto(url, wait_until="domcontentloaded", timeout=60000)
+            resp0 = page.goto(url, wait_until="domcontentloaded", timeout=60000)
+            self.page_status = resp0.status if resp0 else 0
             # Bandeau cookies : on tente d'accepter pour débloquer la liste
             for label in ("Tout accepter", "Accepter", "Accept all", "Accept", "J'accepte", "Alle akzeptieren"):
                 try:
@@ -261,11 +290,12 @@ class Fetcher:
                     pass
             return html
         finally:
-            page.close()
+            if not self.expired:
+                page.close()
 
     def close(self):
         try:
-            if self._browser:
+            if self._browser and not self.expired:
                 self._browser.close()
             if self._pw:
                 self._pw.stop()
@@ -856,36 +886,52 @@ _wttj_env: dict = {}
 
 def _wttj_keys(fetcher: Fetcher) -> tuple[str, str]:
     """Identifiant et clé de recherche Algolia publics du site (ils changent : relus à chaque passage)."""
+    if _wttj_env.get("error"):                                # déjà essayé à ce passage : 11 entreprises partagent cette clé
+        raise RuntimeError(_wttj_env["error"])
+    # Il arrive que la réponse soit vide ou tronquée : 3 essais, puis la page d'accueil qui contient le même script
+    last = ""
+    for i, path in enumerate(("/api/env", "/api/env", "/api/env", "/fr")):
+        if i:
+            time.sleep(4 * i)
+        try:
+            r = fetcher.s.get(WTTJ + path, timeout=30, headers={"Accept": "*/*", "Referer": WTTJ + "/fr"})
+            r.raise_for_status()
+            _wttj_parse_env(r.text or "")
+            break
+        except Exception as e:
+            last = str(e)[:120]
     if not _wttj_env:
-        r = fetcher.s.get(f"{WTTJ}/api/env", timeout=30, headers={"Accept": "*/*", "Referer": WTTJ + "/fr"})
-        r.raise_for_status()
-        body = r.text or ""
-        # La page renvoie un script « window.env = {...} » (pas du JSON pur)
-        env = {}
-        m = re.search(r"window\.env\s*=\s*(\{.*\})\s*;?\s*$", body.strip(), re.S)
-        for cand in ([m.group(1)] if m else []) + [body]:
-            try:
-                env = json.loads(cand)
-                break
-            except Exception:
-                continue
-        if not env:                                           # repli : lecture des paires clé/valeur ALGOLIA
-            env = {k: v for k, v in re.findall(r"['\"]?([A-Z0-9_]*ALGOLIA[A-Z0-9_]*)['\"]?\s*:\s*['\"]([^'\"]+)['\"]", body)}
-        flat = {}
-
-        def walk(d):
-            for k, v in (d.items() if isinstance(d, dict) else []):
-                if isinstance(v, dict):
-                    walk(v)
-                else:
-                    flat[str(k).upper()] = v
-        walk(env)
-        app = next((v for k, v in flat.items() if "ALGOLIA" in k and ("APP" in k)), None)
-        key = next((v for k, v in flat.items() if "ALGOLIA" in k and "KEY" in k and "ADMIN" not in k), None)
-        if not app or not key:
-            raise RuntimeError("clés Algolia introuvables dans /api/env (le site a changé)")
-        _wttj_env.update(app=str(app), key=str(key))
+        _wttj_env["error"] = f"clés Algolia introuvables après 4 essais ({last})"
+        raise RuntimeError(_wttj_env["error"])
     return _wttj_env["app"], _wttj_env["key"]
+
+
+def _wttj_parse_env(body: str) -> None:
+    # La page renvoie un script « window.env = {...} » (pas du JSON pur)
+    env = {}
+    m = re.search(r"window\.env\s*=\s*(\{.*\})\s*;?\s*$", body.strip(), re.S)
+    for cand in ([m.group(1)] if m else []) + [body]:
+        try:
+            env = json.loads(cand)
+            break
+        except Exception:
+            continue
+    if not env:                                           # repli : lecture des paires clé/valeur ALGOLIA
+        env = {k: v for k, v in re.findall(r"['\"]?([A-Z0-9_]*ALGOLIA[A-Z0-9_]*)['\"]?\s*:\s*['\"]([^'\"]+)['\"]", body)}
+    flat = {}
+
+    def walk(d):
+        for k, v in (d.items() if isinstance(d, dict) else []):
+            if isinstance(v, dict):
+                walk(v)
+            else:
+                flat[str(k).upper()] = v
+    walk(env)
+    app = next((v for k, v in flat.items() if "ALGOLIA" in k and ("APP" in k)), None)
+    key = next((v for k, v in flat.items() if "ALGOLIA" in k and "KEY" in k and "ADMIN" not in k), None)
+    if not app or not key:
+        raise RuntimeError(f"réponse de {len(body)} caractères sans clé")
+    _wttj_env.update(app=str(app), key=str(key))
 
 
 def collect_wttj(comp: dict, fetcher: Fetcher, keywords: list[str], keyword_hit=None) -> tuple[list[Listing], list[str]]:
@@ -1478,6 +1524,16 @@ def collect_sequence(comp: dict, fetcher: Fetcher, state: dict) -> tuple[list[Li
 
     # Plusieurs passages de suite sans aucune offre : le curseur a peut-être dépassé le front
     # (numéro isolé trouvé loin devant) : on recule de 400 numéros pour le retrouver.
+    if comp.get("front_url"):
+        # La liste du site montre les offres récentes : son plus grand numéro dit où en est la numérotation
+        try:
+            page = fetcher.get(comp["front_url"])
+            ids = [int(x) for x in re.findall(comp["front_pattern"], page) if last < int(x) < last + 200_000]
+            if ids and max(ids) > last + max_probe:
+                fetcher.diag.append(f"[séquence] saut de numérotation : {last} → {max(ids)}")
+                last, st["empty_runs"] = max(ids) - max_probe // 2, 0
+        except Exception as e:
+            log.info("  front de numérotation non lu (%s)", type(e).__name__)
     if int(st.get("empty_runs", 0)) >= 3:
         last = max(int(comp.get("start", 0)), last - 400)
         st["empty_runs"] = 0
@@ -1578,7 +1634,11 @@ def collect(comp: dict, fetcher: Fetcher, keywords: list[str], keyword_hit,
     fetcher.diag = []
     tpl = comp.get("url_template")
     link_rx = comp.get("link_pattern")
+    blocked = 0                         # refus ou silences d'affilée
     for url in expand_urls(comp, keywords):
+        if blocked >= 3:                # le site refuse ou ne répond plus : inutile d'insister (AXA : 48 pages × 30 s)
+            log.warning("  ! 3 refus ou silences de suite : pages suivantes non demandées")
+            break
         try:
             if src == "rss":
                 items = fetch_rss(fetcher, url)
@@ -1594,6 +1654,8 @@ def collect(comp: dict, fetcher: Fetcher, keywords: list[str], keyword_hit,
                     html = fetcher.get(url, render=render,
                                        wait_ms=comp.get("wait_ms", 3000), scroll=comp.get("scroll", 0))
                     items = harvest_links(html, url, link_rx, keyword_hit)
+                    if render and not items and fetcher.page_status >= 400:
+                        raise RuntimeError(f"HTTP {fetcher.page_status} ({fetcher.page_info})")
                     if not items and fetcher.dump_dir:
                         _dump(fetcher, comp["name"], url, html)
                     payloads = list(fetcher.json_payloads) if render else []
@@ -1624,7 +1686,10 @@ def collect(comp: dict, fetcher: Fetcher, keywords: list[str], keyword_hit,
                     old.published = old.published or it.published
                     if len(it.context) > len(old.context):
                         old.context = it.context
+            blocked = 0
         except Exception as e:  # une URL en panne n'arrête pas les autres
+            if re.search(r"\b(?:401|403|429)\b|timeout|timed out|connection", f"{type(e).__name__} {e}", re.I):
+                blocked += 1
             errors.append(f"{url} → {type(e).__name__}: {str(e)[:160]}")
             log.warning("  ! %s", errors[-1])
     return list(listings.values()), errors

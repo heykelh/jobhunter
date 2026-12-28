@@ -723,3 +723,109 @@ def test_open_to_foreigners_and_route():
     assert not detect_contracts("Canadian citizens and permanent or temporary residents of Canada")
     assert _canada().evaluate("Data Analyst", "Waterloo, Ontario · CDI", "").zone == "Canada"
     assert not _canada().evaluate("Data Analyst", "Paris, France · CDI", "").ok
+
+
+# ------------------------------------------------------------------ surveillance
+def _h(status, days=0.0, **k):
+    from datetime import datetime, timedelta, timezone
+    t = lambda d: (datetime.now(timezone.utc) - timedelta(days=d)).isoformat(timespec="seconds")
+    return {"status": status, "checked_at": t(0), "last_ok": t(days) if days is not None else None, "failures": 0, "error": "", "warnings": [], **k}
+
+
+def test_monitor_explains_each_failure():
+    from jobhunter import monitor
+    hw = {"name": "HelloWork", "source": "html", "urls": ["https://www.hellowork.com/x"]}
+    code = lambda c, h: (lambda d: (d["level"], d["code"]))(monitor.diagnose(c, h))
+    assert code(hw, _h("erreur", 8, failures=9, error="RuntimeError: https://x → HTTPError: 403 Client Error: Forbidden")) == ("bad", "refus")
+    assert code(hw, _h("erreur", 0.2, failures=1, error="HTTPError: 403")) == ("warn", "refus")
+    assert code(hw, _h("vide", 3, failures=4, page="titre « Un instant… », 2 liens <a>")) == ("bad", "refus")
+    assert code(hw, _h("erreur", 3, failures=4, error="ReadTimeout: read timed out")) == ("bad", "muet")
+    assert code(hw, _h("vide", 3, failures=4, page="titre « Nos offres », 80 liens <a>")) == ("bad", "change")
+    assert code({"source": "workday"}, _h("en attente", 1)) == ("info", "workday")
+    assert code({"source": "workday"}, _h("en attente", None)) == ("bad", "workday")
+    assert code({"source": "sequence"}, _h("vide", 1, failures=3)) == ("ok", "rien")
+    assert code({"source": "sequence"}, _h("vide", 8, failures=9)) == ("warn", "numeros")
+    hist = [["", 100, "ok"]] * 6
+    assert code(hw, _h("ok", links_found=12, hist=hist + [["", 12, "ok"]])) == ("warn", "chute")
+    assert code(hw, _h("ok", links_found=90, hist=hist + [["", 90, "ok"]])) == ("ok", "ok")
+
+
+def test_monitor_alerts_once_and_groups():
+    from jobhunter import monitor
+    bad = lambda: _h("erreur", 5, failures=3, diag={"level": "bad", "code": "refus", "title": "Le site refuse le robot", "group": "HelloWork"})
+    health = {"A": bad(), "B": bad(), "C": _h("ok", diag={"level": "ok"})}
+    down, up, state = monitor.changes(health, {})
+    assert down == ["A", "B"] and not up
+    assert monitor.alert_text(down, health) == "• HelloWork (2 sources) : le site refuse le robot"
+    down, up, state = monitor.changes(health, state)
+    assert not down and not up
+    health["A"] = _h("ok", diag={"level": "ok"})
+    down, up, state = monitor.changes(health, state)
+    assert not down and up == ["A"] and list(state) == ["B"]
+    from datetime import datetime, timedelta, timezone
+    h = bad(); h["failures"] = 9
+    assert monitor.resting(h)
+    h["checked_at"] = (datetime.now(timezone.utc) - timedelta(hours=12)).isoformat()
+    assert not monitor.resting(h)
+
+
+def test_watchdog():
+    from datetime import datetime, timedelta, timezone
+    from jobhunter.watchdog import assess
+    now = datetime(2026, 12, 27, 12, tzinfo=timezone.utc)
+    def r(h, concl, dur=0.5, status="completed"):
+        t = lambda x: (now - timedelta(hours=x)).isoformat().replace("+00:00", "Z")
+        return {"status": status, "conclusion": concl, "created_at": t(h), "updated_at": t(h - dur), "html_url": "u", "id": 1}
+    step = lambda run: "Lancer la veille"
+    assert assess("X", 14, [r(1, None, 0, "in_progress"), r(3, "success")], step, now)["level"] == "ok"
+    assert assess("X", 14, [r(3, "failure"), r(6, "success")], step, now)["level"] == "warn"
+    a = assess("X", 14, [r(3, "failure"), r(9, "failure"), r(30, "success")], step, now)
+    assert a["level"] == "bad" and "lecture des sites" in a["why"] and a["url"]
+    assert "temps autorisé" in assess("X", 14, [r(3, "cancelled", 0.95), r(30, "success")], step, now)["why"]
+    assert assess("X", 14, [r(3, "cancelled", 0.01), r(6, "success")], step, now)["level"] == "ok"
+    assert "aucun passage" in assess("X", 14, [r(40, "success")], step, now)["why"]
+
+
+def test_blocked_site_is_not_hammered():
+    import requests
+    from jobhunter.sources import collect
+    calls = []
+    def get(url, timeout=0, **k):
+        calls.append(url)
+        raise requests.exceptions.ReadTimeout("read timed out")
+    ls, errs = collect({"name": "AXA", "source": "json", "urls": ["https://a.test/?q={q}&p={page}"], "pages": [1, 2]}, _fetcher(get=get),
+                       ["a", "b", "c", "d"], lambda t: True)
+    assert not ls and len(calls) == 3 == len(errs)
+
+
+def test_wttj_key_retried_then_shared(monkeypatch):
+    import pytest
+    import jobhunter.sources as src
+    monkeypatch.setattr(src.time, "sleep", lambda *_: None)
+    bodies = ["", "oups", 'window.env = {"PUBLIC_ALGOLIA_APPLICATION_ID":"APP","PUBLIC_ALGOLIA_API_KEY_CLIENT":"KEY"};']
+    f = _fetcher(get=lambda url, **k: _R(text=bodies.pop(0) if len(bodies) > 1 else bodies[0]))
+    src._wttj_env.clear()
+    assert src._wttj_keys(f) == ("APP", "KEY")
+    src._wttj_env.clear()
+    calls = []
+    f = _fetcher(get=lambda url, **k: calls.append(url) or _R(text=""))
+    for _ in range(5):
+        with pytest.raises(RuntimeError):
+            src._wttj_keys(f)
+    assert len(calls) == 4
+    src._wttj_env.clear()
+
+
+def test_sequence_follows_number_jump():
+    from jobhunter.sources import collect
+    def get(url, timeout=0, **k):
+        if url.endswith("/nos-offres"):
+            r = _R(text='{"id":905132},{"id":906791}'); r.encoding = "utf-8"; return r
+        n = int(url.rsplit("/", 1)[1])
+        r = _R(text=f"<h1>Data analyst {n}</h1>" if n in (906791, 906795) else ""); r.encoding = "utf-8"
+        r.status_code = 200 if r.text else 404
+        return r
+    st = {"sequence": {"S": {"last": 905132}}}
+    ls, _ = collect({"name": "S", "source": "sequence", "url_template": "https://s.test/nos-offres/{n}", "start": 1, "max_probe": 120, "max_miss": 80,
+                     "front_url": "https://s.test/nos-offres", "front_pattern": r"(?<!\d)(9\d{5})(?!\d)"}, _fetcher(get=get), [], None, st)
+    assert [l.url[-6:] for l in ls] == ["906791", "906795"] and st["sequence"]["S"]["last"] == 906795

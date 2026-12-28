@@ -1,0 +1,44 @@
+name: Surveillance
+
+on:
+  schedule:
+    # 3 fois par jour : vérifie que les robots tournent et publient (jobhunter/watchdog.py)
+    - cron: "23 6,12,19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: jobhunter-surveillance
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests PyYAML
+      - name: Vérifier les robots
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+          NTFY_SERVER: ${{ vars.NTFY_SERVER }}
+        run: python -m jobhunter.watchdog
+      - name: Enregistrer
+        run: |
+          git config user.name "jobhunter-bot"
+          git config user.email "jobhunter-bot@users.noreply.github.com"
+          git add docs/data/watch.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Surveillance $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for i in 1 2 3 4; do
+            git pull --rebase --autostash && git push && exit 0
+            sleep $((i * 7))
+          done
+          exit 1

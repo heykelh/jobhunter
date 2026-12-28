@@ -50,6 +50,14 @@ Un passage s'arrête de lui-même après 38 minutes (`time_budget_minutes`). Le 
 
 ---
 
+### Surveillance : savoir si tout marche, et sinon pourquoi
+
+Onglet **État du robot** du site (visible depuis chaque page) : état des 3 robots, durée des derniers passages, et pour chaque source en panne la cause et quoi faire. Une notification groupée arrive quand une source tombe en panne (3 passages ratés) ou repart.
+
+- `jobhunter/monitor.py` : traduit les erreurs en causes (robot refusé, site muet, page changée, Workday…).
+- `jobhunter/watchdog.py` et le workflow **Surveillance** (3 fois par jour) : vérifient sur GitHub que les robots tournent et publient ; préviennent si un robot est bloqué.
+- Une source refusée ou muette est mise au repos : essayée deux fois par jour. Une source qui dépasse `max_minutes_per_source` est coupée.
+
 ### Trois listes : sites carrière, sites d'emploi, Canada
 
 | Liste | Sources | Réglages | Robot (GitHub Actions) | Données |

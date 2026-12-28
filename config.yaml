@@ -136,7 +136,8 @@ recheck_per_company: 12          # offres déjà affichées revérifiées par pa
 date_backfill_per_company: 10    # offres déjà affichées sans date : fiches rouvertes par passage pour la trouver
 delay_seconds: 1.5               # pause entre deux requêtes vers un même site (politesse)
 max_details_per_company: 25      # fiches ouvertes par entreprise et par passage
-alert_after_failures: 6          # notif "source en panne" après 6 passages ratés (~3 h)
+alert_after_failures: 3          # une seule notif groupée quand des sources tombent en panne (3 passages ratés) ou repartent
+max_minutes_per_source: 9        # au-delà, la source est coupée et le robot passe à la suivante
 
 # ═══════════════════════════════════════════════════════════════════
 #  ENTREPRISES
@@ -177,6 +178,8 @@ companies:
     source: sequence            # chaque nouvelle fiche SNCF est lue par son numéro (899940, 899941…) :
     url_template: https://emploi.sncf.com/nos-offres/{n}   # aucune offre data publiée ne passe à côté
     start: 899900               # front des nouvelles offres le 04/12/2026 ; mis à jour automatiquement
+    front_url: https://emploi.sncf.com/nos-offres    # la numérotation fait des sauts : on se recale sur la liste du site
+    front_pattern: '(?<!\d)(9\d{5})(?!\d)'
     max_probe: 120
     max_miss: 40
     id_as: SNCF                 # mêmes fiches que la source « SNCF » : une offre vue par les deux n'apparaît qu'une fois
@@ -411,6 +414,7 @@ companies:
     render: true
     urls:
       - https://groupecreditagricole.jobs/fr/nos-offres/?keyword={q}
+      - https://groupecreditagricole.jobs/fr/nos-offres/localisations/208/    # toutes les offres d'Île-de-France
     link_pattern: /nos-offres-emploi/
 
   - name: BPCE

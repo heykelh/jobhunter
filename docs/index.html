@@ -261,6 +261,23 @@
   .ai-box { background: var(--surface); border: 1px solid var(--rule); border-left: 4px solid var(--brand); border-radius: 10px; padding: 12px 16px; margin-bottom: 14px; font-size: 14px; }
   .ai-box.bad { border-left-color: var(--signal); }
   .ai-box .err { color: var(--signal); font-size: 13px; margin-top: 4px; word-break: break-word; }
+  .verdict { font-size: 22px; font-weight: 500; line-height: 1.3; margin: 0 0 4px; text-wrap: balance; }
+  .verdict-sub { color: var(--muted); margin: 0 0 20px; font-size: 14.5px; }
+  .robots { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin-bottom: 26px; }
+  .robot { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 14px 16px; font-size: 14px; }
+  .robot h3 { margin: 0 0 6px; font-size: 16px; font-weight: 500; display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+  .robot p { margin: 3px 0; } .robot .muted { color: var(--muted); }
+  .bars { display: flex; align-items: flex-end; gap: 2px; height: 30px; margin-top: 10px; }
+  .bars i { flex: 1; max-width: 9px; background: var(--brand); border-radius: 2px 2px 0 0; min-height: 3px; }
+  .bars i.cut { background: var(--caution); }
+  .h-sec { font-size: 17px; font-weight: 500; margin: 26px 0 10px; }
+  .issue { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 14px 16px; margin-bottom: 10px; font-size: 14.5px; line-height: 1.5; }
+  .issue h4 { margin: 0 0 4px; font-size: 16px; font-weight: 500; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
+  .issue p { margin: 4px 0; max-width: 80ch; } .issue .muted { color: var(--muted); font-size: 13.5px; }
+  .issue details summary { cursor: pointer; color: var(--muted); font-size: 13.5px; } .issue code { font-size: 12.5px; overflow-wrap: anywhere; }
+  .fine summary { cursor: pointer; }
+  .st.bad { background: var(--signal-soft); color: var(--signal); } .st.warn { background: var(--caution-soft); color: var(--caution); }
+  .st.info { background: #e8eefc; color: #3b5bb5; }
   table.src { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; }
   table.src th, table.src td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--rule); font-size: 14px; vertical-align: top; }
   table.src th { font-weight: 400; color: var(--muted); font-size: 13px; background: #f8fafc; }
@@ -354,7 +371,7 @@
       <button role="tab" data-tab="apps" aria-selected="false">Mes candidatures<span class="count" id="apps-count"></span></button>
       <button role="tab" data-tab="ghosts" aria-selected="false" title="Annonces republiées en boucle ou en ligne depuis des mois">Fantômes<span class="count" id="ghosts-count"></span></button>
       <button role="tab" data-tab="rejected" aria-selected="false">Écartées</button>
-      <button role="tab" data-tab="health" aria-selected="false">Sources</button>
+      <button role="tab" data-tab="health" aria-selected="false">État du robot<span class="count" id="health-count"></span></button>
     </nav>
   </div>
 </section>
@@ -433,7 +450,6 @@
   </section>
 
   <section id="tab-health" hidden>
-    <p class="lead">État de chaque site au dernier passage. Une source « vide » ou « erreur » plusieurs fois de suite a sans doute changé : relance le robot en mode diagnose.</p>
     <div id="health"></div>
   </section>
 </main>
@@ -555,6 +571,18 @@ async function load(name, fallback) {
   catch { return fallback; }
 }
 
+// État des 3 robots : visible en entier depuis n'importe quelle page
+let MON = { lists: {}, watch: {} };
+async function loadMonitor() {
+  const get = (u, d) => fetch(`${u}?t=${Date.now()}`).then(r => r.ok ? r.json() : d).catch(() => d);
+  const [watch, ...ls] = await Promise.all([get("data/watch.json", {}), ...Object.keys(LISTS).map(async l => {
+    const dir = l === "main" ? "data" : "data/" + l;
+    const [h, runs] = await Promise.all([get(`${dir}/health.json`, { companies: {} }), get(`${dir}/runs.json`, [])]);
+    return [l, { updated: h.updated, sources: h.companies || {}, runs }];
+  })]);
+  MON = { watch, lists: Object.fromEntries(ls) };
+}
+
 async function init() {
   const [jobs, rej, health, meta, other] = await Promise.all([
     load("jobs", { jobs: [] }), load("rejected", { items: [] }), load("health", { companies: {} }), load("meta", {}),
@@ -563,6 +591,7 @@ async function init() {
         .then(d => (d.jobs || []).map(j => ({ ...j, list: l })))))
   ]);
   OTHER_JOBS = other.flat().map(j => ({ ...j, title: decode(j.title), company: decode(j.company) }));
+  await loadMonitor();
   DATA = { jobs: jobs.jobs || [], rejected: rej.items || [], health: health.companies || {}, meta };
   for (const j of [...DATA.jobs, ...DATA.rejected]) { j.title = decode(j.title); j.company = decode(j.company); }
   $("#updated").textContent = jobs.updated ? `Mis à jour ${ago(jobs.updated)}` : "Pas encore de données";
@@ -575,6 +604,7 @@ async function init() {
   for (const j of DATA.jobs) if (apps[j.id]) Object.assign(apps[j.id], { title: j.title, company: j.company, url: j.url, country: countryOf(j) });
   saveApps();
   renderAll();
+  if (new URLSearchParams(location.search).get("tab") === "health") showTab("health");      // lien des notifications
 }
 
 function renderAll() { renderBoard(); renderJobs(); renderGhosts(); renderApps(); renderRejected(); renderHealth(); }
@@ -755,17 +785,64 @@ function renderRejected() {
       <div class="why">${esc(r.reason.charAt(0).toUpperCase() + r.reason.slice(1))}</div></div>`).join("")
     : `<div class="empty">Aucune offre écartée pour l'instant.</div>`;
 }
+const LEVEL = { bad: "En panne", warn: "À surveiller", info: "Rien à faire", ok: "Fonctionne" };
+const LATE_H = { main: 14, boards: 14, canada: 16 };      // sans publication depuis plus longtemps : le robot est bloqué
+const plural = (n, w) => `${n} ${w}${n > 1 ? "s" : ""}`;
+// Avant le premier passage avec le nouveau diagnostic, on se contente de l'ancien état
+const diagOf = h => h.diag || { level: { erreur: "bad", vide: "warn", "en attente": "info" }[h.status] || "ok", title: h.status || "?", why: h.error || "", todo: "", group: "" };
 function renderHealth() {
-  const rows = Object.entries(DATA.health).sort((a, b) => a[0].localeCompare(b[0], "fr"));
-  const ai = DATA.meta && DATA.meta.ai;
-  const aiBox = ai ? `<div class="ai-box ${ai.errors && !ai.ok ? "bad" : ""}"><strong>IA Groq (CV et contrôle de l'expérience)</strong> :
-      ${ai.ok ? `${ai.ok} appel${ai.ok > 1 ? "s" : ""} réussi${ai.ok > 1 ? "s" : ""}${ai.model ? ` avec ${esc(ai.model)}` : ""}` : "aucun appel réussi"}${ai.errors ? `, ${ai.errors} échec${ai.errors > 1 ? "s" : ""}` : ""} au dernier passage.
-      ${ai.errors && ai.last_error ? `<div class="err">Dernière erreur : ${esc(ai.last_error)}</div>` : ""}</div>` : "";
-  $("#health").innerHTML = aiBox + (rows.length ? `<table class="src"><thead><tr><th>Source</th><th>État</th><th>Liens / avec mots-clés</th><th>Dernier succès</th></tr></thead><tbody>${
-    rows.map(([name, h]) => `<tr><td><strong>${esc(name)}</strong>${h.error ? `<div class="err">${esc(h.error)}</div>` : ""}</td>
-      <td><span class="st ${esc(h.status)}">${esc(h.status || "?")}</span>${h.failures ? `<div class="err">${h.failures} échec${h.failures > 1 ? "s" : ""} de suite</div>` : ""}</td>
-      <td>${h.links_found ?? "–"} / ${h.keyword_matches ?? "–"}</td><td>${h.last_ok ? ago(h.last_ok) : "jamais"}</td></tr>`).join("")
-  }</tbody></table>` : `<div class="empty">Le robot n'est pas encore passé.</div>`);
+  const issues = {}, fine = [], robots = [];
+  for (const [l, m] of Object.entries(MON.lists)) {
+    const lv = { bad: 0, warn: 0, info: 0, ok: 0 };
+    for (const [name, h] of Object.entries(m.sources)) {
+      const d = diagOf(h); lv[d.level]++;
+      if (d.level === "ok") { fine.push([name, h, d, l]); continue; }
+      const k = [d.level, d.group || name, d.title].join("|");       // une même panne sur 11 sources = une seule carte
+      (issues[k] = issues[k] || { d, items: [] }).items.push([name, h, l]);
+    }
+    const w = (MON.watch.robots || {})[l] || {}, hrs = m.updated ? (Date.now() - new Date(m.updated)) / 36e5 : Infinity;
+    let level = "ok", why = "";
+    if (hrs > LATE_H[l]) { level = "bad"; why = w.level && w.level !== "ok" ? w.why : "Aucun passage publié depuis trop longtemps."; }
+    else if (w.level === "warn" && new Date(MON.watch.updated) > new Date(m.updated)) { level = "warn"; why = w.why; }
+    robots.push({ l, m, lv, level, why, url: level === "ok" ? null : w.url, todo: level === "bad" ? (w.todo || "Lance une recherche depuis cette page. Si rien ne démarre, regarde l'onglet Actions de GitHub.") : "" });
+  }
+  const order = { bad: 0, warn: 1, info: 2 }, list = Object.values(issues).sort((a, b) => order[a.d.level] - order[b.d.level] || b.items.length - a.items.length);
+  const nBad = list.filter(x => x.d.level === "bad").length, dead = robots.filter(r => r.level === "bad");
+  $("#health-count").textContent = nBad + dead.length || "";
+  const verdict = dead.length ? `${plural(dead.length, "robot")} ne publie${dead.length > 1 ? "nt" : ""} plus` : nBad ? `Les robots tournent, ${plural(nBad, "panne")} à connaître` : "Tout fonctionne";
+  const total = fine.length + list.reduce((n, x) => n + x.items.length, 0);
+
+  const robotCard = r => {
+    const runs = (r.m.runs || []).slice(-24), max = Math.max(1, ...runs.map(x => x.min)), last = runs[runs.length - 1];
+    const day = (r.m.runs || []).filter(x => Date.now() - new Date(x.end) < 864e5).length;
+    return `<div class="robot"><h3>${esc(LISTS[r.l])}<span class="st ${r.level}">${{ ok: "Tourne", warn: "À surveiller", bad: "Bloqué" }[r.level]}</span></h3>
+      <p>Dernier passage ${r.m.updated ? ago(r.m.updated) : "jamais"}${last ? `, en ${Math.max(1, Math.round(last.min))} min` : ""}</p>
+      ${last ? `<p class="muted">${plural(day, "passage")} en 24 h${last.cut ? ", le dernier a manqué de temps" : ""}</p>` : ""}
+      <p class="muted">${plural(r.lv.ok + r.lv.info, "source")} sans souci, ${r.lv.bad} en panne${r.lv.warn ? `, ${r.lv.warn} à surveiller` : ""}</p>
+      ${r.why ? `<p><strong>${esc(r.why)}</strong> ${esc(r.todo)}</p>` : ""}${r.url ? `<p><a href="${esc(r.url)}" target="_blank" rel="noopener">Voir le passage en échec</a></p>` : ""}
+      ${runs.length > 2 ? `<div class="bars" role="img" aria-label="Durée des ${runs.length} derniers passages, ${Math.round(max)} minutes au maximum">${runs.map(x =>
+        `<i class="${x.cut ? "cut" : ""}" style="height:${Math.round(100 * x.min / max)}%" title="${esc(new Date(x.end).toLocaleString("fr-FR", { dateStyle: "short", timeStyle: "short" }))} : ${x.min} min, ${x.new + " nouvelle(s) offre(s)"}"></i>`).join("")}</div>` : ""}</div>`;
+  };
+  const issueCard = ({ d, items }) => {
+    const one = items.length === 1, oks = items.map(x => x[1].last_ok).filter(Boolean).sort();
+    const since = !oks.length ? "Jamais lue avec succès" : one ? `Dernière lecture réussie ${ago(oks[0])}` : `Dernière lecture réussie ${ago(oks[oks.length - 1])}`;
+    const tech = items.map(([n, h]) => h.error || (h.warnings || [])[0] ? `<p><strong>${esc(n)}</strong> <code>${esc((h.error || h.warnings[0]).slice(0, 220))}</code></p>` : "").join("");
+    return `<div class="issue"><h4>${esc(one ? items[0][0] : `${d.group} (${items.length} sources)`)} <span class="st ${d.level}">${esc(d.title)}</span></h4>
+      ${d.why ? `<p>${esc(d.why)}</p>` : ""}${d.todo ? `<p><strong>${d.todo.startsWith("Le robot") ? "Ensuite" : "À faire"} :</strong> ${esc(d.todo)}</p>` : ""}
+      <p class="muted">${since}${one ? ` · page ${esc(LISTS[items[0][2]])}` : ` · ${esc(items.map(x => x[0]).join(", "))}`}</p>
+      ${tech ? `<details><summary>Détail technique</summary>${tech}</details>` : ""}</div>`;
+  };
+  const sec = (lvl, title) => { const x = list.filter(i => i.d.level === lvl); return x.length ? `<h3 class="h-sec">${title}</h3>${x.map(issueCard).join("")}` : ""; };
+  const ai = DATA.meta && DATA.meta.ai, aiBad = ai && ai.errors && !ai.ok;
+  $("#health").innerHTML = `<p class="verdict">${verdict}</p>
+    <p class="verdict-sub">${plural(fine.length, "source")} sur ${total} fonctionne${fine.length > 1 ? "nt" : ""} normalement. Tu reçois une notification quand une source tombe en panne ou repart.</p>
+    <div class="robots">${robots.map(robotCard).join("")}</div>
+    ${sec("bad", "En panne")}${sec("warn", "À surveiller")}${sec("info", "Rien à faire")}
+    ${ai ? `<h3 class="h-sec">IA (contrôle de l'expérience et CV)</h3><div class="ai-box ${aiBad ? "bad" : ""}">${aiBad ? "L'IA n'a répondu à aucun appel au dernier passage : les offres à vérifier attendent le suivant." : `Fonctionne : ${plural(ai.ok, "appel")} réussi${ai.ok > 1 ? "s" : ""}${ai.errors ? `, ${ai.errors} raté${ai.errors > 1 ? "s" : ""}` : ""} au dernier passage.`}
+      ${ai.errors && ai.last_error ? `<div class="err">Dernière erreur : ${esc(ai.last_error)}</div>` : ""}</div>` : ""}
+    ${fine.length ? `<details class="fine"><summary class="h-sec">Voir les ${fine.length} sources qui fonctionnent</summary><table class="src"><thead><tr><th>Source</th><th>Page</th><th>Offres lues / avec tes mots-clés</th><th>Dernière lecture</th></tr></thead><tbody>${
+      fine.sort((a, b) => a[0].localeCompare(b[0], "fr")).map(([n, h, d, l]) => `<tr><td><strong>${esc(n)}</strong>${d.code === "rien" ? `<div class="err" style="color:var(--muted)">${esc(d.title)}</div>` : ""}</td>
+        <td>${esc(LISTS[l])}</td><td>${h.links_found ?? 0} / ${h.keyword_matches ?? 0}</td><td>${h.last_ok ? ago(h.last_ok) : "jamais"}</td></tr>`).join("")}</tbody></table></details>` : ""}`;
 }
 
 // ---------------------------------------------------------------- événements
