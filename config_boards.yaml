@@ -46,6 +46,26 @@ companies:
     pages: 2                    # 100 offres par page et par mot-clé
     max_details: 40
 
+  - name: Compagnies aériennes (Welcome to the Jungle)
+    source: wttj                # offres de ces compagnies seulement, cherchées par leur nom ; ajoute un nom pour en suivre une autre
+    aggregator: true
+    published_within_days: 60
+    pages: 1
+    org_names: [Transavia, Corsair, Air Caraïbes, French bee, La Compagnie Boutique, Air Corsica, Air Austral, Air Tahiti Nui, ASL Airlines,
+                Chalair, Twin Jet, Volotea, Vueling, easyJet, Ryanair, Wizz Air, KLM, Lufthansa, Swiss International Air Lines,
+                Luxair, Cargolux, British Airways, TAP Air Portugal, ITA Airways, Brussels Airlines, Turkish Airlines, Pegasus Airlines,
+                Nouvelair, Tunisair, Royal Air Maroc, Air Algérie, Air Sénégal, Emirates, Qatar Airways, Etihad, Saudia,
+                Air Canada, Air Transat, Delta Air Lines, United Airlines, American Airlines, Singapore Airlines, Cathay Pacific,
+                Korean Air, Japan Airlines, Air Mauritius, Ethiopian Airlines]
+
+  - name: Aerocontact (emploi aérien)
+    source: html                # site d'emploi de l'aérien : compagnies, aéroports, constructeurs
+    aggregator: true
+    urls:
+      - https://www.aerocontact.com/emploi-aeronautique/offres-emploi-{q}
+    search_terms: [data, analyst, analyste, pricing, revenue-management, product-builder, ia]
+    link_pattern: /emploi-aeronautique/[^/]+~\d+\.html
+
   - name: HelloWork
     source: html                # chaque fiche contient ses données structurées (employeur, lieu, contrat, date)
     aggregator: true
@@ -95,6 +115,10 @@ companies:
     aggregator: true
     urls:
       - https://www.jobs.ch/fr/offres-emplois/?term={q}&page={page}
+      - https://www.jobs.ch/fr/offres-emplois/?term=Swiss+International+Air+Lines&page={page}    # compagnies aériennes
+      - https://www.jobs.ch/fr/offres-emplois/?term=Edelweiss+Air
+      - https://www.jobs.ch/fr/offres-emplois/?term=easyJet
+      - https://www.jobs.ch/fr/offres-emplois/?term=Helvetic+Airways
     pages: [1, 2]
     link_pattern: /detail/[0-9a-f-]{36}
     url_template: https://www.jobs.ch/fr/offres-emplois/detail/{id}/

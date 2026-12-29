@@ -192,6 +192,7 @@ Tout se règle dans **`config.yaml`**. Tu peux le modifier directement sur GitHu
 | `workday` | sites `*.myworkdayjobs.com` | Eiffage, Julius Baer |
 | `json` | API JSON publique | AXA |
 | `sequence` | fiches à numéro croissant | EDF / Enedis |
+| `wttj` + `org_names` | une ou plusieurs entreprises cherchées par leur nom sur Welcome to the Jungle | Keolis, Compagnies aériennes |
 | `html` | page de résultats ; `render: true` si le site est en JavaScript | SNCF, VINCI, L'Oréal… |
 
 Options utiles pour `html` :

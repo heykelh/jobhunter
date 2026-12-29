@@ -167,6 +167,33 @@ companies:
       - https://recrutement.airfrance.com/handlers/offerRss.ashx?LCID=1036&Rss_Contract=3444
       - https://recrutement.airfrance.com/handlers/offerRss.ashx?LCID=1036&Rss_Contract=3443
 
+  # ─── Compagnies aériennes (29/12/2026) ───
+  # Corsair (candidature par mail) et Nouvelair (aucun poste ouvert) n'ont pas de liste d'offres en ligne :
+  # elles sont cherchées par leur nom dans config_boards.yaml (« Compagnies aériennes »), avec une quarantaine d'autres.
+  - name: Luxair
+    source: html                # page de l'entreprise sur Moovijob : toutes ses offres, une seule page
+    render: true
+    urls:
+      - https://en.moovijob.com/company/luxair
+    link_pattern: moovijob\.com/job-offers/luxair/
+    default_location: luxembourg
+
+  - name: Cargolux
+    source: html                # idem ; le site officiel (Oracle Cloud) publie les mêmes postes
+    render: true
+    urls:
+      - https://en.moovijob.com/company/cargolux-airlines-international-sa
+    link_pattern: moovijob\.com/job-offers/cargolux-airlines-international-sa/
+    default_location: luxembourg
+
+  - name: La Compagnie
+    source: html                # site carrière WeRecruit ; siège à Bagneux (92). Pas de lieu par défaut : elle recrute aussi à Milan
+    render: true
+    urls:
+      - https://careers.werecruit.io/fr/redirectToPage/37549
+      - https://careers.werecruit.io/fr/la-compagnie/offres/candidature-spontanee-46d497    # affiche aussi les offres en cours
+    link_pattern: /la-compagnie/offres/(?!candidature-spontanee)
+
   - name: SNCF
     source: html                # le JSON de la page contient ~215 offres récentes (le même quelle que soit la page :
     urls:                       #  ?page= et les paramètres de recherche sont ignorés, essai du 04/12/2026)

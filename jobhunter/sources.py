@@ -1554,9 +1554,12 @@ def collect_sequence(comp: dict, fetcher: Fetcher, state: dict) -> tuple[list[Li
         try:
             page = fetcher.get(comp["front_url"])
             ids = [int(x) for x in re.findall(comp["front_pattern"], page) if last < int(x) < last + 200_000]
-            if ids and max(ids) > last + max_probe:
-                fetcher.diag.append(f"[séquence] saut de numérotation : {last} → {max(ids)}")
-                last, st["empty_runs"] = max(ids) - max_probe // 2, 0
+            # un nombre isolé (n° de téléphone, identifiant technique) n'est pas une offre : on veut des voisins
+            uniq = sorted(set(ids))
+            front = max((n for n in uniq if len(uniq) < 3 or sum(0 < abs(n - m) <= 1000 for m in uniq) >= 2), default=0)
+            if front > last + max_probe:
+                log.info("  saut de numérotation : %d → %d", last, front)
+                last, st["empty_runs"] = front - max_probe // 2, 0
         except Exception as e:
             log.info("  front de numérotation non lu (%s)", type(e).__name__)
     if int(st.get("empty_runs", 0)) >= 3:
