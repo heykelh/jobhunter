@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:37:56+00:00",
+ "updated": "2026-12-29T21:52:49+00:00",
  "companies": {
   "HelloWork": {
    "checked_at": "2026-12-29T13:36:43+00:00",
@@ -39,16 +39,16 @@
    }
   },
   "jobs.ch": {
-   "checked_at": "2026-12-29T13:36:56+00:00",
+   "checked_at": "2026-12-29T21:51:56+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 261,
+   "links_found": 275,
    "keyword_matches": 121,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-29T13:37:25+00:00",
+   "last_ok": "2026-12-29T21:52:20+00:00",
    "failures": 0,
-   "seconds": 29,
+   "seconds": 24,
    "hist": [
     [
      "2026-12-29T00:13",
@@ -64,6 +64,11 @@
      "2026-12-29T13:36",
      261,
      "ok"
+    ],
+    [
+     "2026-12-29T21:51",
+     275,
+     "ok"
     ]
    ],
    "diag": {
@@ -76,16 +81,16 @@
    }
   },
   "jobup.ch": {
-   "checked_at": "2026-12-29T13:37:25+00:00",
+   "checked_at": "2026-12-29T21:52:20+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 260,
-   "keyword_matches": 114,
+   "links_found": 261,
+   "keyword_matches": 115,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-29T13:37:56+00:00",
+   "last_ok": "2026-12-29T21:52:49+00:00",
    "failures": 0,
-   "seconds": 31,
+   "seconds": 29,
    "hist": [
     [
      "2026-12-29T00:14",
@@ -100,6 +105,11 @@
     [
      "2026-12-29T13:37",
      260,
+     "ok"
+    ],
+    [
+     "2026-12-29T21:52",
+     261,
      "ok"
     ]
    ],
@@ -150,18 +160,16 @@
    }
   },
   "Welcome to the Jungle": {
-   "checked_at": "2026-12-29T13:36:19+00:00",
-   "error": "RuntimeError: Welcome to the Jungle → RuntimeError: clés Algolia introuvables après 4 essais (réponse de 0 caractères sans clé)",
-   "warnings": [
-    "Welcome to the Jungle → RuntimeError: clés Algolia introuvables après 4 essais (réponse de 0 caractères sans clé)"
-   ],
-   "links_found": 0,
-   "keyword_matches": 0,
-   "status": "erreur",
-   "failures": 1,
+   "checked_at": "2026-12-29T21:51:04+00:00",
+   "error": "",
+   "warnings": [],
+   "links_found": 903,
+   "keyword_matches": 903,
+   "status": "ok",
+   "failures": 0,
    "kept_this_run": 0,
-   "last_ok": "2026-12-29T09:16:26+00:00",
-   "seconds": 24,
+   "last_ok": "2026-12-29T21:51:56+00:00",
+   "seconds": 51,
    "hist": [
     [
      "2026-12-29T00:13",
@@ -177,17 +185,21 @@
      "2026-12-29T13:36",
      null,
      "erreur"
+    ],
+    [
+     "2026-12-29T21:51",
+     903,
+     "ok"
     ]
    ],
    "diag": {
-    "level": "warn",
-    "code": "cles",
-    "title": "Clé de recherche non reçue",
-    "why": "Welcome to the Jungle n'a pas donné sa clé de recherche publique à ce passage.",
-    "todo": "Le robot réessaie tout seul au prochain passage.",
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
     "group": "Welcome to the Jungle"
-   },
-   "page": ""
+   }
   },
   "HelloWork (ferroviaire et ingénierie)": {
    "checked_at": "2026-12-29T13:36:47+00:00",
