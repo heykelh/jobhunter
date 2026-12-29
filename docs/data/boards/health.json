@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:15:29+00:00",
+ "updated": "2026-12-29T09:17:29+00:00",
  "companies": {
   "HelloWork": {
    "checked_at": "2026-12-29T00:13:47+00:00",
@@ -34,20 +34,25 @@
    }
   },
   "jobs.ch": {
-   "checked_at": "2026-12-29T00:13:59+00:00",
+   "checked_at": "2026-12-29T09:16:26+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 274,
+   "links_found": 261,
    "keyword_matches": 120,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-29T00:14:55+00:00",
+   "last_ok": "2026-12-29T09:16:52+00:00",
    "failures": 0,
-   "seconds": 56,
+   "seconds": 26,
    "hist": [
     [
      "2026-12-29T00:13",
      274,
+     "ok"
+    ],
+    [
+     "2026-12-29T09:16",
+     261,
      "ok"
     ]
    ],
@@ -61,19 +66,24 @@
    }
   },
   "jobup.ch": {
-   "checked_at": "2026-12-29T00:14:55+00:00",
+   "checked_at": "2026-12-29T09:16:52+00:00",
    "error": "",
    "warnings": [],
    "links_found": 259,
    "keyword_matches": 111,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-29T00:15:29+00:00",
+   "last_ok": "2026-12-29T09:17:29+00:00",
    "failures": 0,
-   "seconds": 34,
+   "seconds": 36,
    "hist": [
     [
      "2026-12-29T00:14",
+     259,
+     "ok"
+    ],
+    [
+     "2026-12-29T09:16",
      259,
      "ok"
     ]
@@ -120,20 +130,25 @@
    }
   },
   "Welcome to the Jungle": {
-   "checked_at": "2026-12-29T00:13:04+00:00",
+   "checked_at": "2026-12-29T09:15:40+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 895,
-   "keyword_matches": 895,
+   "links_found": 901,
+   "keyword_matches": 901,
    "status": "ok",
    "failures": 0,
    "kept_this_run": 0,
-   "last_ok": "2026-12-29T00:13:47+00:00",
-   "seconds": 42,
+   "last_ok": "2026-12-29T09:16:26+00:00",
+   "seconds": 46,
    "hist": [
     [
      "2026-12-29T00:13",
      895,
+     "ok"
+    ],
+    [
+     "2026-12-29T09:15",
+     901,
      "ok"
     ]
    ],
