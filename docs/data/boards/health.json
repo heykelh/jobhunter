@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T22:53:42+00:00",
+ "updated": "2026-12-29T00:15:29+00:00",
  "companies": {
   "HelloWork": {
-   "checked_at": "2026-12-28T22:52:10+00:00",
+   "checked_at": "2026-12-29T00:13:47+00:00",
    "error": "RuntimeError: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=data&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1 → HTTPError: 403 Client Error: Forbidden for url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=data&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1",
    "warnings": [
     "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=data&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1 → HTTPError: 403 Client Error: Forbidden for url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=data&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1",
@@ -14,32 +14,81 @@
    "kept_this_run": 0,
    "status": "erreur",
    "last_ok": "2026-12-19T15:58:38+00:00",
-   "failures": 37
+   "failures": 38,
+   "page": "",
+   "seconds": 3,
+   "hist": [
+    [
+     "2026-12-29T00:13",
+     null,
+     "erreur"
+    ]
+   ],
+   "diag": {
+    "level": "bad",
+    "code": "refus",
+    "title": "Le site refuse le robot",
+    "why": "Le site a repéré un robot et bloque les serveurs de GitHub. Ce n'est pas une erreur du code.",
+    "todo": "Le robot réessaie tout seul deux fois par jour et te prévient si ça repart. En attendant, cherche directement sur le site.",
+    "group": "HelloWork"
+   }
   },
   "jobs.ch": {
-   "checked_at": "2026-12-28T22:52:23+00:00",
+   "checked_at": "2026-12-29T00:13:59+00:00",
+   "error": "",
+   "warnings": [],
+   "links_found": 274,
+   "keyword_matches": 120,
+   "kept_this_run": 0,
+   "status": "ok",
+   "last_ok": "2026-12-29T00:14:55+00:00",
+   "failures": 0,
+   "seconds": 56,
+   "hist": [
+    [
+     "2026-12-29T00:13",
+     274,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "jobs.ch"
+   }
+  },
+  "jobup.ch": {
+   "checked_at": "2026-12-29T00:14:55+00:00",
    "error": "",
    "warnings": [],
    "links_found": 259,
-   "keyword_matches": 119,
+   "keyword_matches": 111,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-28T22:52:55+00:00",
-   "failures": 0
-  },
-  "jobup.ch": {
-   "checked_at": "2026-12-28T22:52:55+00:00",
-   "error": "",
-   "warnings": [],
-   "links_found": 260,
-   "keyword_matches": 113,
-   "kept_this_run": 1,
-   "status": "ok",
-   "last_ok": "2026-12-28T22:53:41+00:00",
-   "failures": 0
+   "last_ok": "2026-12-29T00:15:29+00:00",
+   "failures": 0,
+   "seconds": 34,
+   "hist": [
+    [
+     "2026-12-29T00:14",
+     259,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "jobup.ch"
+   }
   },
   "HelloWork (Transavia, RATP, ADP)": {
-   "checked_at": "2026-12-28T22:52:18+00:00",
+   "checked_at": "2026-12-29T00:13:54+00:00",
    "error": "RuntimeError: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Transavia&c=CDI&c=CDD&p=1 → HTTPError: 403 Client Error: Forbidden for url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Transavia&c=CDI&c=CDD&p=1",
    "warnings": [
     "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Transavia&c=CDI&c=CDD&p=1 → HTTPError: 403 Client Error: Forbidden for url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Transavia&c=CDI&c=CDD&p=1",
@@ -51,21 +100,54 @@
    "kept_this_run": 0,
    "status": "erreur",
    "last_ok": "2026-12-18T22:53:16+00:00",
-   "failures": 40
+   "failures": 41,
+   "page": "",
+   "seconds": 5,
+   "hist": [
+    [
+     "2026-12-29T00:13",
+     null,
+     "erreur"
+    ]
+   ],
+   "diag": {
+    "level": "bad",
+    "code": "refus",
+    "title": "Le site refuse le robot",
+    "why": "Le site a repéré un robot et bloque les serveurs de GitHub. Ce n'est pas une erreur du code.",
+    "todo": "Le robot réessaie tout seul deux fois par jour et te prévient si ça repart. En attendant, cherche directement sur le site.",
+    "group": "HelloWork"
+   }
   },
   "Welcome to the Jungle": {
-   "checked_at": "2026-12-28T22:51:38+00:00",
+   "checked_at": "2026-12-29T00:13:04+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 905,
-   "keyword_matches": 905,
+   "links_found": 895,
+   "keyword_matches": 895,
    "status": "ok",
    "failures": 0,
    "kept_this_run": 0,
-   "last_ok": "2026-12-28T22:52:10+00:00"
+   "last_ok": "2026-12-29T00:13:47+00:00",
+   "seconds": 42,
+   "hist": [
+    [
+     "2026-12-29T00:13",
+     895,
+     "ok"
+    ]
+   ],
+   "diag": {
+    "level": "ok",
+    "code": "ok",
+    "title": "Fonctionne",
+    "why": "",
+    "todo": "",
+    "group": "Welcome to the Jungle"
+   }
   },
   "HelloWork (ferroviaire et ingénierie)": {
-   "checked_at": "2026-12-28T22:52:14+00:00",
+   "checked_at": "2026-12-29T00:13:50+00:00",
    "error": "RuntimeError: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Keolis&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1 → HTTPError: 403 Client Error: Forbidden for url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Keolis&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1",
    "warnings": [
     "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Keolis&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1 → HTTPError: 403 Client Error: Forbidden for url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Keolis&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1",
@@ -77,7 +159,24 @@
    "kept_this_run": 0,
    "status": "erreur",
    "last_ok": "2026-12-19T15:59:03+00:00",
-   "failures": 37
+   "failures": 38,
+   "page": "",
+   "seconds": 4,
+   "hist": [
+    [
+     "2026-12-29T00:13",
+     null,
+     "erreur"
+    ]
+   ],
+   "diag": {
+    "level": "bad",
+    "code": "refus",
+    "title": "Le site refuse le robot",
+    "why": "Le site a repéré un robot et bloque les serveurs de GitHub. Ce n'est pas une erreur du code.",
+    "todo": "Le robot réessaie tout seul deux fois par jour et te prévient si ça repart. En attendant, cherche directement sur le site.",
+    "group": "HelloWork"
+   }
   }
  }
 }
