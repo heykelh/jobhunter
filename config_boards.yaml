@@ -63,7 +63,7 @@ companies:
     aggregator: true
     urls:
       - https://www.aerocontact.com/emploi-aeronautique/offres-emploi-{q}
-    search_terms: [data, analyst, analyste, pricing, revenue-management, product-builder, ia]
+    search_terms: [data, analyst, analyste, pricing, revenue-management, product-builder, ia, bi]
     link_pattern: /emploi-aeronautique/[^/]+~\d+\.html
 
   - name: HelloWork

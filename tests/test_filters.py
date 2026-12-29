@@ -829,3 +829,16 @@ def test_sequence_follows_number_jump():
     ls, _ = collect({"name": "S", "source": "sequence", "url_template": "https://s.test/nos-offres/{n}", "start": 1, "max_probe": 120, "max_miss": 80,
                      "front_url": "https://s.test/nos-offres", "front_pattern": r"(?<!\d)(9\d{5})(?!\d)"}, _fetcher(get=get), [], None, st)
     assert [l.url[-6:] for l in ls] == ["906791", "906795"] and st["sequence"]["S"]["last"] == 906795
+
+
+def test_bi_keywords():
+    """« BI » est un mot entier ; « business intelligence » suffit aussi (30/12/2026)."""
+    import pathlib, yaml
+    from jobhunter.filters import Criteria
+    cfg = yaml.safe_load((pathlib.Path(__file__).parent.parent / "config.yaml").read_text(encoding="utf-8"))
+    c = Criteria.from_config(cfg)
+    for t in ("Specialist BI (Business Intelligence) Technology", "Développeur Power BI H/F", "Consultant·e Business Intelligence"):
+        assert c.title_check(t)[0], t
+    for t in ("Assistant bilingue anglais", "Billing Officer", "Biologiste", "Senior BI Developer", "Stage BI"):
+        assert not c.title_check(t)[0], t
+    assert "business intelligence" not in cfg["search_keywords"] and "bi" in cfg["search_keywords"]

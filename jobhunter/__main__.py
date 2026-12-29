@@ -273,7 +273,7 @@ def run(argv=None) -> int:
             h.update({"checked_at": now(), "error": "", "warnings": []})
             fetcher.empty_ok = False
             try:
-                listings, errors = collect(comp, fetcher, crit.keywords, crit.keyword_hit,
+                listings, errors = collect(comp, fetcher, cfg.get("search_keywords") or crit.keywords, crit.keyword_hit,
                                            None if args.diagnose else store.state)
                 must = [norm(x) for x in comp.get("context_must_contain", [])]
                 if must:

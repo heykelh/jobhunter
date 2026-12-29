@@ -22,6 +22,12 @@ keywords:
   - pricing
   - ai
   - ia
+  - bi                           # mot entier seulement : ne trouve ni "bilingue" ni "billing"
+  - business intelligence
+
+# Mots tapés dans la recherche des sites. "business intelligence" n'y est pas : "bi" et "data" ramènent déjà
+# ces offres, et chaque mot de plus rallonge le passage. Sans cette liste, tous les mots-clés sont utilisés.
+search_keywords: [data, analyst, analyste, product builder, revenue management, pricing, ai, ia, bi]
 
 # Titres écartés d'office (seniorité, stages, alternances…)
 exclude_title:
