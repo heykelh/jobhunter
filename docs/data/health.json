@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-30T12:13:21+00:00",
+ "updated": "2026-12-30T19:48:27+00:00",
  "companies": {
   "Air France": {
-   "checked_at": "2026-12-30T11:48:07+00:00",
+   "checked_at": "2026-12-30T19:27:44+00:00",
    "error": "",
    "warnings": [],
    "links_found": 21,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:48:09+00:00",
+   "last_ok": "2026-12-30T19:27:46+00:00",
    "failures": 0,
    "seconds": 2,
    "hist": [
@@ -47,6 +47,11 @@
      "2026-12-30T11:48",
      21,
      "ok"
+    ],
+    [
+     "2026-12-30T19:27",
+     21,
+     "ok"
     ]
    ],
    "diag": {
@@ -59,16 +64,16 @@
    }
   },
   "TotalEnergies": {
-   "checked_at": "2026-12-30T12:08:33+00:00",
+   "checked_at": "2026-12-30T19:43:42+00:00",
    "error": "",
    "warnings": [],
    "links_found": 200,
-   "keyword_matches": 23,
-   "kept_this_run": 0,
+   "keyword_matches": 24,
+   "kept_this_run": 1,
    "status": "ok",
-   "last_ok": "2026-12-30T12:08:58+00:00",
+   "last_ok": "2026-12-30T19:44:11+00:00",
    "failures": 0,
-   "seconds": 25,
+   "seconds": 29,
    "hist": [
     [
      "2026-12-28T23:55",
@@ -104,6 +109,11 @@
      "2026-12-30T12:08",
      200,
      "ok"
+    ],
+    [
+     "2026-12-30T19:43",
+     200,
+     "ok"
     ]
    ],
    "diag": {
@@ -116,16 +126,16 @@
    }
   },
   "Société Générale": {
-   "checked_at": "2026-12-30T11:54:59+00:00",
+   "checked_at": "2026-12-30T19:34:25+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 61,
-   "keyword_matches": 24,
+   "links_found": 66,
+   "keyword_matches": 28,
    "kept_this_run": 0,
    "status": "ok",
    "failures": 0,
-   "last_ok": "2026-12-30T11:56:57+00:00",
-   "seconds": 118,
+   "last_ok": "2026-12-30T19:36:40+00:00",
+   "seconds": 135,
    "hist": [
     [
      "2026-12-28T23:42",
@@ -161,6 +171,11 @@
      "2026-12-30T11:54",
      61,
      "ok"
+    ],
+    [
+     "2026-12-30T19:34",
+     66,
+     "ok"
     ]
    ],
    "diag": {
@@ -173,7 +188,7 @@
    }
   },
   "Crédit Agricole": {
-   "checked_at": "2026-12-30T11:56:57+00:00",
+   "checked_at": "2026-12-30T19:36:40+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
@@ -181,9 +196,9 @@
    "kept_this_run": 0,
    "status": "vide",
    "last_ok": "2026-12-17T11:02:24+00:00",
-   "failures": 47,
+   "failures": 48,
    "page": "titre « Maintenance | Crédit Agricole Carrières », 1 liens <a>",
-   "seconds": 75,
+   "seconds": 73,
    "hist": [
     [
      "2026-12-28T23:43",
@@ -219,6 +234,11 @@
      "2026-12-30T11:56",
      0,
      "vide"
+    ],
+    [
+     "2026-12-30T19:36",
+     0,
+     "vide"
     ]
    ],
    "diag": {
@@ -231,16 +251,16 @@
    }
   },
   "BPCE": {
-   "checked_at": "2026-12-30T11:58:11+00:00",
+   "checked_at": "2026-12-30T19:37:53+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 1478,
-   "keyword_matches": 119,
+   "links_found": 1486,
+   "keyword_matches": 121,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T12:00:39+00:00",
+   "last_ok": "2026-12-30T19:40:19+00:00",
    "failures": 0,
-   "seconds": 148,
+   "seconds": 146,
    "hist": [
     [
      "2026-12-28T23:45",
@@ -275,6 +295,11 @@
     [
      "2026-12-30T11:58",
      1478,
+     "ok"
+    ],
+    [
+     "2026-12-30T19:37",
+     1486,
      "ok"
     ]
    ],
@@ -335,14 +360,14 @@
    }
   },
   "SNCF": {
-   "checked_at": "2026-12-30T11:48:33+00:00",
+   "checked_at": "2026-12-30T19:28:11+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 198,
+   "links_found": 196,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:48:34+00:00",
+   "last_ok": "2026-12-30T19:28:12+00:00",
    "failures": 0,
    "seconds": 0,
    "hist": [
@@ -380,6 +405,11 @@
      "2026-12-30T11:48",
      198,
      "ok"
+    ],
+    [
+     "2026-12-30T19:28",
+     196,
+     "ok"
     ]
    ],
    "diag": {
@@ -392,14 +422,14 @@
    }
   },
   "CFL": {
-   "checked_at": "2026-12-30T11:52:34+00:00",
+   "checked_at": "2026-12-30T19:32:11+00:00",
    "error": "",
    "warnings": [],
    "links_found": 25,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:52:48+00:00",
+   "last_ok": "2026-12-30T19:32:24+00:00",
    "failures": 0,
    "seconds": 13,
    "hist": [
@@ -437,6 +467,11 @@
      "2026-12-30T11:52",
      25,
      "ok"
+    ],
+    [
+     "2026-12-30T19:32",
+     25,
+     "ok"
     ]
    ],
    "diag": {
@@ -449,14 +484,14 @@
    }
   },
   "RATP Dev": {
-   "checked_at": "2026-12-30T11:51:36+00:00",
+   "checked_at": "2026-12-30T19:31:13+00:00",
    "error": "",
    "warnings": [],
    "links_found": 20,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:51:47+00:00",
+   "last_ok": "2026-12-30T19:31:25+00:00",
    "failures": 0,
    "seconds": 12,
    "hist": [
@@ -494,6 +529,11 @@
      "2026-12-30T11:51",
      20,
      "ok"
+    ],
+    [
+     "2026-12-30T19:31",
+     20,
+     "ok"
     ]
    ],
    "diag": {
@@ -506,14 +546,14 @@
    }
   },
   "Alstom": {
-   "checked_at": "2026-12-30T11:52:08+00:00",
+   "checked_at": "2026-12-30T19:31:45+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 261,
-   "keyword_matches": 63,
+   "links_found": 258,
+   "keyword_matches": 65,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:52:34+00:00",
+   "last_ok": "2026-12-30T19:32:11+00:00",
    "failures": 0,
    "seconds": 26,
    "hist": [
@@ -551,6 +591,11 @@
      "2026-12-30T11:52",
      261,
      "ok"
+    ],
+    [
+     "2026-12-30T19:31",
+     258,
+     "ok"
     ]
    ],
    "diag": {
@@ -563,7 +608,7 @@
    }
   },
   "EDF / Enedis": {
-   "checked_at": "2026-12-30T12:05:10+00:00",
+   "checked_at": "2026-12-30T19:40:19+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
@@ -571,7 +616,7 @@
    "kept_this_run": 0,
    "status": "vide",
    "last_ok": "2026-12-25T22:51:31+00:00",
-   "failures": 18,
+   "failures": 19,
    "page": "",
    "seconds": 203,
    "hist": [
@@ -609,6 +654,11 @@
      "2026-12-30T12:05",
      0,
      "vide"
+    ],
+    [
+     "2026-12-30T19:40",
+     0,
+     "vide"
     ]
    ],
    "diag": {
@@ -621,15 +671,15 @@
    }
   },
   "VINCI (dont ETF)": {
-   "checked_at": "2026-12-30T12:08:58+00:00",
+   "checked_at": "2026-12-30T19:44:11+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 408,
-   "keyword_matches": 42,
+   "links_found": 415,
+   "keyword_matches": 50,
    "kept_this_run": 0,
    "status": "ok",
    "failures": 0,
-   "last_ok": "2026-12-30T12:09:23+00:00",
+   "last_ok": "2026-12-30T19:44:36+00:00",
    "seconds": 26,
    "hist": [
     [
@@ -666,6 +716,11 @@
      "2026-12-30T12:08",
      408,
      "ok"
+    ],
+    [
+     "2026-12-30T19:44",
+     415,
+     "ok"
     ]
    ],
    "diag": {
@@ -678,7 +733,7 @@
    }
   },
   "Eiffage": {
-   "checked_at": "2026-12-30T11:47:33+00:00",
+   "checked_at": "2026-12-30T19:27:15+00:00",
    "error": "Workday a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 20,
@@ -687,7 +742,7 @@
    "status": "en attente",
    "last_ok": "2026-12-20T10:04:51+00:00",
    "failures": 0,
-   "seconds": 34,
+   "seconds": 29,
    "hist": [
     [
      "2026-12-28T23:34",
@@ -723,6 +778,11 @@
      "2026-12-30T11:47",
      null,
      "en attente"
+    ],
+    [
+     "2026-12-30T19:27",
+     null,
+     "en attente"
     ]
    ],
    "diag": {
@@ -735,16 +795,16 @@
    }
   },
   "Orange": {
-   "checked_at": "2026-12-30T12:09:23+00:00",
+   "checked_at": "2026-12-30T19:44:36+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 94,
-   "keyword_matches": 49,
+   "links_found": 93,
+   "keyword_matches": 48,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T12:10:42+00:00",
+   "last_ok": "2026-12-30T19:45:47+00:00",
    "failures": 0,
-   "seconds": 79,
+   "seconds": 70,
    "hist": [
     [
      "2026-12-28T23:55",
@@ -780,6 +840,11 @@
      "2026-12-30T12:09",
      94,
      "ok"
+    ],
+    [
+     "2026-12-30T19:44",
+     93,
+     "ok"
     ]
    ],
    "diag": {
@@ -792,15 +857,15 @@
    }
   },
   "L'Oréal": {
-   "checked_at": "2026-12-30T12:10:42+00:00",
+   "checked_at": "2026-12-30T19:45:47+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 72,
+   "links_found": 67,
    "keyword_matches": 6,
    "kept_this_run": 0,
    "status": "ok",
    "failures": 0,
-   "last_ok": "2026-12-30T12:10:55+00:00",
+   "last_ok": "2026-12-30T19:46:00+00:00",
    "seconds": 13,
    "hist": [
     [
@@ -837,6 +902,11 @@
      "2026-12-30T12:10",
      72,
      "ok"
+    ],
+    [
+     "2026-12-30T19:45",
+     67,
+     "ok"
     ]
    ],
    "diag": {
@@ -849,16 +919,16 @@
    }
   },
   "UBS": {
-   "checked_at": "2026-12-30T12:10:55+00:00",
+   "checked_at": "2026-12-30T19:46:00+00:00",
    "error": "",
    "warnings": [],
    "links_found": 10,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T12:12:10+00:00",
+   "last_ok": "2026-12-30T19:47:14+00:00",
    "failures": 0,
-   "seconds": 75,
+   "seconds": 74,
    "hist": [
     [
      "2026-12-28T23:57",
@@ -894,6 +964,11 @@
      "2026-12-30T12:10",
      10,
      "ok"
+    ],
+    [
+     "2026-12-30T19:46",
+     10,
+     "ok"
     ]
    ],
    "diag": {
@@ -906,16 +981,16 @@
    }
   },
   "SIX Group": {
-   "checked_at": "2026-12-30T12:12:10+00:00",
+   "checked_at": "2026-12-30T19:47:14+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 74,
+   "links_found": 73,
    "keyword_matches": 21,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T12:12:23+00:00",
+   "last_ok": "2026-12-30T19:47:26+00:00",
    "failures": 0,
-   "seconds": 13,
+   "seconds": 12,
    "hist": [
     [
      "2026-12-28T23:58",
@@ -951,6 +1026,11 @@
      "2026-12-30T12:12",
      74,
      "ok"
+    ],
+    [
+     "2026-12-30T19:47",
+     73,
+     "ok"
     ]
    ],
    "diag": {
@@ -963,14 +1043,14 @@
    }
   },
   "Advanzia Bank": {
-   "checked_at": "2026-12-30T12:12:23+00:00",
+   "checked_at": "2026-12-30T19:47:26+00:00",
    "error": "",
    "warnings": [],
    "links_found": 2,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T12:12:31+00:00",
+   "last_ok": "2026-12-30T19:47:34+00:00",
    "failures": 0,
    "seconds": 8,
    "hist": [
@@ -1008,6 +1088,11 @@
      "2026-12-30T12:12",
      2,
      "ok"
+    ],
+    [
+     "2026-12-30T19:47",
+     2,
+     "ok"
     ]
    ],
    "diag": {
@@ -1020,16 +1105,16 @@
    }
   },
   "ING": {
-   "checked_at": "2026-12-30T12:12:31+00:00",
+   "checked_at": "2026-12-30T19:47:34+00:00",
    "error": "",
    "warnings": [],
    "links_found": 99,
-   "keyword_matches": 55,
+   "keyword_matches": 54,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T12:13:20+00:00",
+   "last_ok": "2026-12-30T19:48:26+00:00",
    "failures": 0,
-   "seconds": 50,
+   "seconds": 52,
    "hist": [
     [
      "2026-12-28T23:58",
@@ -1065,6 +1150,11 @@
      "2026-12-30T12:12",
      99,
      "ok"
+    ],
+    [
+     "2026-12-30T19:47",
+     99,
+     "ok"
     ]
    ],
    "diag": {
@@ -1077,16 +1167,16 @@
    }
   },
   "Groupe ADP": {
-   "checked_at": "2026-12-30T11:51:47+00:00",
+   "checked_at": "2026-12-30T19:31:25+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 70,
-   "keyword_matches": 1,
+   "links_found": 69,
+   "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:51:56+00:00",
+   "last_ok": "2026-12-30T19:31:32+00:00",
    "failures": 0,
-   "seconds": 9,
+   "seconds": 8,
    "hist": [
     [
      "2026-12-28T23:37",
@@ -1122,6 +1212,11 @@
      "2026-12-30T11:51",
      70,
      "ok"
+    ],
+    [
+     "2026-12-30T19:31",
+     69,
+     "ok"
     ]
    ],
    "diag": {
@@ -1134,14 +1229,14 @@
    }
   },
   "Disneyland Paris": {
-   "checked_at": "2026-12-30T11:51:56+00:00",
+   "checked_at": "2026-12-30T19:31:32+00:00",
    "error": "",
    "warnings": [],
    "links_found": 18,
    "keyword_matches": 2,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:52:08+00:00",
+   "last_ok": "2026-12-30T19:31:45+00:00",
    "failures": 0,
    "seconds": 13,
    "hist": [
@@ -1179,6 +1274,11 @@
      "2026-12-30T11:51",
      18,
      "ok"
+    ],
+    [
+     "2026-12-30T19:31",
+     18,
+     "ok"
     ]
    ],
    "diag": {
@@ -1191,7 +1291,7 @@
    }
   },
   "Accor": {
-   "checked_at": "2026-12-30T11:52:48+00:00",
+   "checked_at": "2026-12-30T19:32:24+00:00",
    "error": "",
    "warnings": [],
    "links_found": 16,
@@ -1199,7 +1299,7 @@
    "kept_this_run": 0,
    "status": "ok",
    "failures": 0,
-   "last_ok": "2026-12-30T11:52:51+00:00",
+   "last_ok": "2026-12-30T19:32:27+00:00",
    "seconds": 3,
    "hist": [
     [
@@ -1234,6 +1334,11 @@
     ],
     [
      "2026-12-30T11:52",
+     16,
+     "ok"
+    ],
+    [
+     "2026-12-30T19:32",
      16,
      "ok"
     ]
@@ -1248,14 +1353,14 @@
    }
   },
   "SNCF Connect & Tech": {
-   "checked_at": "2026-12-30T11:52:51+00:00",
+   "checked_at": "2026-12-30T19:32:27+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:52:52+00:00",
+   "last_ok": "2026-12-30T19:32:28+00:00",
    "failures": 0,
    "seconds": 1,
    "hist": [
@@ -1291,6 +1396,11 @@
     ],
     [
      "2026-12-30T11:52",
+     0,
+     "ok"
+    ],
+    [
+     "2026-12-30T19:32",
      0,
      "ok"
     ]
@@ -1305,14 +1415,14 @@
    }
   },
   "RATP Smart Systems": {
-   "checked_at": "2026-12-30T11:52:52+00:00",
+   "checked_at": "2026-12-30T19:32:28+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:52:53+00:00",
+   "last_ok": "2026-12-30T19:32:29+00:00",
    "failures": 0,
    "seconds": 1,
    "hist": [
@@ -1350,6 +1460,11 @@
      "2026-12-30T11:52",
      0,
      "ok"
+    ],
+    [
+     "2026-12-30T19:32",
+     0,
+     "ok"
     ]
    ],
    "diag": {
@@ -1362,14 +1477,14 @@
    }
   },
   "Keolis": {
-   "checked_at": "2026-12-30T11:52:53+00:00",
+   "checked_at": "2026-12-30T19:32:29+00:00",
    "error": "",
    "warnings": [],
    "links_found": 2,
    "keyword_matches": 2,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:52:56+00:00",
+   "last_ok": "2026-12-30T19:32:32+00:00",
    "failures": 0,
    "seconds": 3,
    "hist": [
@@ -1407,6 +1522,11 @@
      "2026-12-30T11:52",
      2,
      "ok"
+    ],
+    [
+     "2026-12-30T19:32",
+     2,
+     "ok"
     ]
    ],
    "diag": {
@@ -1419,14 +1539,14 @@
    }
   },
   "Geodis": {
-   "checked_at": "2026-12-30T11:52:56+00:00",
+   "checked_at": "2026-12-30T19:32:32+00:00",
    "error": "",
    "warnings": [],
    "links_found": 80,
    "keyword_matches": 2,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:53:07+00:00",
+   "last_ok": "2026-12-30T19:32:43+00:00",
    "failures": 0,
    "seconds": 11,
    "hist": [
@@ -1464,6 +1584,11 @@
      "2026-12-30T11:52",
      80,
      "ok"
+    ],
+    [
+     "2026-12-30T19:32",
+     80,
+     "ok"
     ]
    ],
    "diag": {
@@ -1476,14 +1601,14 @@
    }
   },
   "Eurostar": {
-   "checked_at": "2026-12-30T11:53:07+00:00",
+   "checked_at": "2026-12-30T19:32:43+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:53:07+00:00",
+   "last_ok": "2026-12-30T19:32:43+00:00",
    "failures": 0,
    "seconds": 0,
    "hist": [
@@ -1521,6 +1646,11 @@
      "2026-12-30T11:53",
      0,
      "ok"
+    ],
+    [
+     "2026-12-30T19:32",
+     0,
+     "ok"
     ]
    ],
    "diag": {
@@ -1533,16 +1663,16 @@
    }
   },
   "Siemens Mobility": {
-   "checked_at": "2026-12-30T11:53:07+00:00",
+   "checked_at": "2026-12-30T19:32:43+00:00",
    "error": "",
    "warnings": [],
    "links_found": 4,
    "keyword_matches": 3,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:53:46+00:00",
+   "last_ok": "2026-12-30T19:33:20+00:00",
    "failures": 0,
-   "seconds": 39,
+   "seconds": 37,
    "hist": [
     [
      "2026-12-28T23:39",
@@ -1578,6 +1708,11 @@
      "2026-12-30T11:53",
      4,
      "ok"
+    ],
+    [
+     "2026-12-30T19:32",
+     4,
+     "ok"
     ]
    ],
    "diag": {
@@ -1590,7 +1725,7 @@
    }
   },
   "Hitachi Rail": {
-   "checked_at": "2026-12-30T11:48:07+00:00",
+   "checked_at": "2026-12-30T19:27:44+00:00",
    "error": "Workday (wd1) a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "links_found": 51,
@@ -1635,6 +1770,11 @@
      "2026-12-30T11:48",
      null,
      "en attente"
+    ],
+    [
+     "2026-12-30T19:27",
+     null,
+     "en attente"
     ]
    ],
    "diag": {
@@ -1647,7 +1787,7 @@
    }
   },
   "Wabtec / Faiveley": {
-   "checked_at": "2026-12-30T11:47:05+00:00",
+   "checked_at": "2026-12-30T19:26:47+00:00",
    "error": "Workday a demandé une pause (trop de requêtes) : lue au prochain passage",
    "warnings": [],
    "status": "en attente",
@@ -1691,6 +1831,11 @@
      "2026-12-30T11:47",
      null,
      "en attente"
+    ],
+    [
+     "2026-12-30T19:26",
+     null,
+     "en attente"
     ]
    ],
    "diag": {
@@ -1703,16 +1848,16 @@
    }
   },
   "Systra": {
-   "checked_at": "2026-12-30T11:53:46+00:00",
+   "checked_at": "2026-12-30T19:33:20+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:53:46+00:00",
+   "last_ok": "2026-12-30T19:33:20+00:00",
    "failures": 0,
-   "seconds": 1,
+   "seconds": 0,
    "hist": [
     [
      "2026-12-28T23:39",
@@ -1748,6 +1893,11 @@
      "2026-12-30T11:53",
      0,
      "ok"
+    ],
+    [
+     "2026-12-30T19:33",
+     0,
+     "ok"
     ]
    ],
    "diag": {
@@ -1760,14 +1910,14 @@
    }
   },
   "Egis": {
-   "checked_at": "2026-12-30T11:53:46+00:00",
+   "checked_at": "2026-12-30T19:33:20+00:00",
    "error": "",
    "warnings": [],
    "links_found": 10,
    "keyword_matches": 10,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:53:51+00:00",
+   "last_ok": "2026-12-30T19:33:25+00:00",
    "failures": 0,
    "seconds": 5,
    "hist": [
@@ -1805,6 +1955,11 @@
      "2026-12-30T11:53",
      10,
      "ok"
+    ],
+    [
+     "2026-12-30T19:33",
+     10,
+     "ok"
     ]
    ],
    "diag": {
@@ -1817,14 +1972,14 @@
    }
   },
   "Setec": {
-   "checked_at": "2026-12-30T11:53:51+00:00",
+   "checked_at": "2026-12-30T19:33:25+00:00",
    "error": "",
    "warnings": [],
    "links_found": 2,
    "keyword_matches": 2,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:53:52+00:00",
+   "last_ok": "2026-12-30T19:33:25+00:00",
    "failures": 0,
    "seconds": 0,
    "hist": [
@@ -1862,6 +2017,11 @@
      "2026-12-30T11:53",
      2,
      "ok"
+    ],
+    [
+     "2026-12-30T19:33",
+     2,
+     "ok"
     ]
    ],
    "diag": {
@@ -1874,14 +2034,14 @@
    }
   },
   "Société des grands projets": {
-   "checked_at": "2026-12-30T11:53:52+00:00",
+   "checked_at": "2026-12-30T19:33:25+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:53:55+00:00",
+   "last_ok": "2026-12-30T19:33:28+00:00",
    "failures": 0,
    "seconds": 3,
    "hist": [
@@ -1919,6 +2079,11 @@
      "2026-12-30T11:53",
      0,
      "ok"
+    ],
+    [
+     "2026-12-30T19:33",
+     0,
+     "ok"
     ]
    ],
    "diag": {
@@ -1931,14 +2096,14 @@
    }
   },
   "Île-de-France Mobilités": {
-   "checked_at": "2026-12-30T11:53:55+00:00",
+   "checked_at": "2026-12-30T19:33:28+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:54:01+00:00",
+   "last_ok": "2026-12-30T19:33:34+00:00",
    "failures": 0,
    "seconds": 6,
    "hist": [
@@ -1976,6 +2141,11 @@
      "2026-12-30T11:53",
      0,
      "ok"
+    ],
+    [
+     "2026-12-30T19:33",
+     0,
+     "ok"
     ]
    ],
    "diag": {
@@ -1988,16 +2158,16 @@
    }
   },
   "Transdev": {
-   "checked_at": "2026-12-30T11:54:01+00:00",
+   "checked_at": "2026-12-30T19:33:34+00:00",
    "error": "",
    "warnings": [],
    "links_found": 1,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:54:02+00:00",
+   "last_ok": "2026-12-30T19:33:36+00:00",
    "failures": 0,
-   "seconds": 1,
+   "seconds": 2,
    "hist": [
     [
      "2026-12-28T23:41",
@@ -2031,6 +2201,11 @@
     ],
     [
      "2026-12-30T11:54",
+     1,
+     "ok"
+    ],
+    [
+     "2026-12-30T19:33",
      1,
      "ok"
     ]
@@ -2045,16 +2220,16 @@
    }
   },
   "Getlink": {
-   "checked_at": "2026-12-30T11:54:02+00:00",
+   "checked_at": "2026-12-30T19:33:36+00:00",
    "error": "",
    "warnings": [],
    "links_found": 1,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:54:11+00:00",
+   "last_ok": "2026-12-30T19:33:44+00:00",
    "failures": 0,
-   "seconds": 9,
+   "seconds": 8,
    "hist": [
     [
      "2026-12-28T23:41",
@@ -2090,6 +2265,11 @@
      "2026-12-30T11:54",
      1,
      "ok"
+    ],
+    [
+     "2026-12-30T19:33",
+     1,
+     "ok"
     ]
    ],
    "diag": {
@@ -2102,16 +2282,16 @@
    }
   },
   "Sopra Steria": {
-   "checked_at": "2026-12-30T11:54:11+00:00",
+   "checked_at": "2026-12-30T19:33:44+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 106,
-   "keyword_matches": 106,
+   "links_found": 108,
+   "keyword_matches": 108,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:54:23+00:00",
+   "last_ok": "2026-12-30T19:33:49+00:00",
    "failures": 0,
-   "seconds": 12,
+   "seconds": 5,
    "hist": [
     [
      "2026-12-28T23:41",
@@ -2147,6 +2327,11 @@
      "2026-12-30T11:54",
      106,
      "ok"
+    ],
+    [
+     "2026-12-30T19:33",
+     108,
+     "ok"
     ]
    ],
    "diag": {
@@ -2159,14 +2344,14 @@
    }
   },
   "Capgemini (dont Engineering)": {
-   "checked_at": "2026-12-30T11:54:23+00:00",
+   "checked_at": "2026-12-30T19:33:49+00:00",
    "error": "",
    "warnings": [],
    "links_found": 7,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:54:49+00:00",
+   "last_ok": "2026-12-30T19:34:15+00:00",
    "failures": 0,
    "seconds": 26,
    "hist": [
@@ -2204,6 +2389,11 @@
      "2026-12-30T11:54",
      7,
      "ok"
+    ],
+    [
+     "2026-12-30T19:33",
+     7,
+     "ok"
     ]
    ],
    "diag": {
@@ -2216,14 +2406,14 @@
    }
   },
   "Akkodis": {
-   "checked_at": "2026-12-30T11:54:49+00:00",
+   "checked_at": "2026-12-30T19:34:15+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:54:51+00:00",
+   "last_ok": "2026-12-30T19:34:16+00:00",
    "failures": 0,
    "seconds": 2,
    "hist": [
@@ -2261,6 +2451,11 @@
      "2026-12-30T11:54",
      0,
      "ok"
+    ],
+    [
+     "2026-12-30T19:34",
+     0,
+     "ok"
     ]
    ],
    "diag": {
@@ -2273,14 +2468,14 @@
    }
   },
   "ALTEN": {
-   "checked_at": "2026-12-30T11:54:51+00:00",
+   "checked_at": "2026-12-30T19:34:16+00:00",
    "error": "",
    "warnings": [],
    "links_found": 25,
    "keyword_matches": 25,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:54:56+00:00",
+   "last_ok": "2026-12-30T19:34:21+00:00",
    "failures": 0,
    "seconds": 5,
    "hist": [
@@ -2318,6 +2513,11 @@
      "2026-12-30T11:54",
      25,
      "ok"
+    ],
+    [
+     "2026-12-30T19:34",
+     25,
+     "ok"
     ]
    ],
    "diag": {
@@ -2330,14 +2530,14 @@
    }
   },
   "Expleo": {
-   "checked_at": "2026-12-30T11:54:56+00:00",
+   "checked_at": "2026-12-30T19:34:21+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:54:56+00:00",
+   "last_ok": "2026-12-30T19:34:22+00:00",
    "failures": 0,
    "seconds": 0,
    "hist": [
@@ -2375,6 +2575,11 @@
      "2026-12-30T11:54",
      0,
      "ok"
+    ],
+    [
+     "2026-12-30T19:34",
+     0,
+     "ok"
     ]
    ],
    "diag": {
@@ -2387,14 +2592,14 @@
    }
   },
   "Segula": {
-   "checked_at": "2026-12-30T11:54:56+00:00",
+   "checked_at": "2026-12-30T19:34:22+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:54:59+00:00",
+   "last_ok": "2026-12-30T19:34:25+00:00",
    "failures": 0,
    "seconds": 3,
    "hist": [
@@ -2432,6 +2637,11 @@
      "2026-12-30T11:54",
      0,
      "ok"
+    ],
+    [
+     "2026-12-30T19:34",
+     0,
+     "ok"
     ]
    ],
    "diag": {
@@ -2444,7 +2654,7 @@
    }
   },
   "SNCF (nouvelles offres)": {
-   "checked_at": "2026-12-30T11:48:34+00:00",
+   "checked_at": "2026-12-30T19:28:12+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
@@ -2452,9 +2662,9 @@
    "kept_this_run": 0,
    "status": "vide",
    "last_ok": "2026-12-20T10:14:36+00:00",
-   "failures": 39,
+   "failures": 40,
    "page": "",
-   "seconds": 182,
+   "seconds": 181,
    "hist": [
     [
      "2026-12-28T23:34",
@@ -2490,6 +2700,11 @@
      "2026-12-30T11:48",
      0,
      "vide"
+    ],
+    [
+     "2026-12-30T19:28",
+     0,
+     "vide"
     ]
    ],
    "diag": {
@@ -2502,7 +2717,7 @@
    }
   },
   "Luxair": {
-   "checked_at": "2026-12-30T11:48:09+00:00",
+   "checked_at": "2026-12-30T19:27:46+00:00",
    "error": "RuntimeError: https://en.moovijob.com/company/luxair → RuntimeError: HTTP 403 (titre « Un instant… », 2 liens <a>)",
    "warnings": [
     "https://en.moovijob.com/company/luxair → RuntimeError: HTTP 403 (titre « Un instant… », 2 liens <a>)"
@@ -2510,7 +2725,7 @@
    "links_found": 0,
    "keyword_matches": 0,
    "status": "erreur",
-   "failures": 3,
+   "failures": 4,
    "page": "titre « Un instant… », 2 liens <a>",
    "seconds": 6,
    "hist": [
@@ -2528,6 +2743,11 @@
      "2026-12-30T11:48",
      null,
      "erreur"
+    ],
+    [
+     "2026-12-30T19:27",
+     null,
+     "erreur"
     ]
    ],
    "diag": {
@@ -2540,7 +2760,7 @@
    }
   },
   "Cargolux": {
-   "checked_at": "2026-12-30T11:48:14+00:00",
+   "checked_at": "2026-12-30T19:27:52+00:00",
    "error": "RuntimeError: https://en.moovijob.com/company/cargolux-airlines-international-sa → RuntimeError: HTTP 403 (titre « Un instant… », 2 liens <a>)",
    "warnings": [
     "https://en.moovijob.com/company/cargolux-airlines-international-sa → RuntimeError: HTTP 403 (titre « Un instant… », 2 liens <a>)"
@@ -2548,9 +2768,9 @@
    "links_found": 0,
    "keyword_matches": 0,
    "status": "erreur",
-   "failures": 3,
+   "failures": 4,
    "page": "titre « Un instant… », 2 liens <a>",
-   "seconds": 6,
+   "seconds": 5,
    "hist": [
     [
      "2026-12-29T23:40",
@@ -2566,6 +2786,11 @@
      "2026-12-30T11:48",
      null,
      "erreur"
+    ],
+    [
+     "2026-12-30T19:27",
+     null,
+     "erreur"
     ]
    ],
    "diag": {
@@ -2578,14 +2803,14 @@
    }
   },
   "La Compagnie": {
-   "checked_at": "2026-12-30T11:48:20+00:00",
+   "checked_at": "2026-12-30T19:27:58+00:00",
    "error": "",
    "warnings": [],
    "links_found": 6,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T11:48:33+00:00",
+   "last_ok": "2026-12-30T19:28:11+00:00",
    "failures": 0,
    "seconds": 13,
    "hist": [
@@ -2601,6 +2826,11 @@
     ],
     [
      "2026-12-30T11:48",
+     6,
+     "ok"
+    ],
+    [
+     "2026-12-30T19:27",
      6,
      "ok"
     ]
