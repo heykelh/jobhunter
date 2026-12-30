@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:52:49+00:00",
+ "updated": "2026-12-30T12:59:18+00:00",
  "keywords": [
   "data",
   "analyst",
@@ -8,7 +8,9 @@
   "revenue management",
   "pricing",
   "ai",
-  "ia"
+  "ia",
+  "bi",
+  "business intelligence"
  ],
  "contracts": [
   "CDI",
@@ -22,6 +24,8 @@
  "max_experience_years": 2,
  "companies": [
   "Welcome to the Jungle",
+  "Compagnies aériennes (Welcome to the Jungle)",
+  "Aerocontact (emploi aérien)",
   "HelloWork",
   "HelloWork (ferroviaire et ingénierie)",
   "HelloWork (Transavia, RATP, ADP)",
@@ -29,10 +33,11 @@
   "jobup.ch"
  ],
  "ai": {
-  "ok": 5,
+  "ok": 18,
   "errors": 0,
   "last_error": "",
   "model": "openai/gpt-oss-120b",
-  "at": "2026-12-29T21:52:49+00:00"
+  "waits": 3,
+  "at": "2026-12-30T12:59:18+00:00"
  }
 }
