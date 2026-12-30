@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-29T21:14:24+00:00",
+ "updated": "2026-12-30T09:19:49+00:00",
  "companies": {
   "Guichet-Emplois": {
-   "checked_at": "2026-12-29T21:11:48+00:00",
+   "checked_at": "2026-12-30T09:18:46+00:00",
    "error": "",
    "warnings": [],
    "links_found": 24,
    "keyword_matches": 24,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-29T21:13:57+00:00",
+   "last_ok": "2026-12-30T09:19:23+00:00",
    "failures": 0,
-   "seconds": 129,
+   "seconds": 37,
    "hist": [
     [
      "2026-12-28T23:48",
@@ -27,6 +27,11 @@
      "2026-12-29T21:11",
      24,
      "ok"
+    ],
+    [
+     "2026-12-30T09:18",
+     24,
+     "ok"
     ]
    ],
    "diag": {
@@ -39,16 +44,16 @@
    }
   },
   "Welcome to the Jungle (Canada)": {
-   "checked_at": "2026-12-29T21:13:57+00:00",
+   "checked_at": "2026-12-30T09:19:23+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 56,
-   "keyword_matches": 56,
+   "links_found": 53,
+   "keyword_matches": 53,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-29T21:14:04+00:00",
+   "last_ok": "2026-12-30T09:19:30+00:00",
    "failures": 0,
-   "seconds": 7,
+   "seconds": 6,
    "hist": [
     [
      "2026-12-28T23:49",
@@ -64,6 +69,11 @@
      "2026-12-29T21:13",
      56,
      "ok"
+    ],
+    [
+     "2026-12-30T09:19",
+     53,
+     "ok"
     ]
    ],
    "diag": {
@@ -76,14 +86,14 @@
    }
   },
   "Sopra Steria Canada": {
-   "checked_at": "2026-12-29T21:14:04+00:00",
+   "checked_at": "2026-12-30T09:19:30+00:00",
    "error": "",
    "warnings": [],
    "links_found": 7,
    "keyword_matches": 7,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-29T21:14:04+00:00",
+   "last_ok": "2026-12-30T09:19:30+00:00",
    "failures": 0,
    "seconds": 0,
    "hist": [
@@ -99,6 +109,11 @@
     ],
     [
      "2026-12-29T21:14",
+     7,
+     "ok"
+    ],
+    [
+     "2026-12-30T09:19",
      7,
      "ok"
     ]
@@ -113,14 +128,14 @@
    }
   },
   "ALTEN Canada": {
-   "checked_at": "2026-12-29T21:14:04+00:00",
+   "checked_at": "2026-12-30T09:19:30+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-29T21:14:05+00:00",
+   "last_ok": "2026-12-30T09:19:31+00:00",
    "failures": 0,
    "seconds": 1,
    "hist": [
@@ -136,6 +151,11 @@
     ],
     [
      "2026-12-29T21:14",
+     0,
+     "ok"
+    ],
+    [
+     "2026-12-30T09:19",
      0,
      "ok"
     ]
@@ -150,14 +170,14 @@
    }
   },
   "Egis Canada": {
-   "checked_at": "2026-12-29T21:14:05+00:00",
+   "checked_at": "2026-12-30T09:19:31+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-29T21:14:08+00:00",
+   "last_ok": "2026-12-30T09:19:34+00:00",
    "failures": 0,
    "seconds": 3,
    "hist": [
@@ -173,6 +193,11 @@
     ],
     [
      "2026-12-29T21:14",
+     0,
+     "ok"
+    ],
+    [
+     "2026-12-30T09:19",
      0,
      "ok"
     ]
@@ -187,14 +212,14 @@
    }
   },
   "Accor Canada": {
-   "checked_at": "2026-12-29T21:14:08+00:00",
+   "checked_at": "2026-12-30T09:19:34+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-29T21:14:10+00:00",
+   "last_ok": "2026-12-30T09:19:36+00:00",
    "failures": 0,
    "seconds": 1,
    "hist": [
@@ -210,6 +235,11 @@
     ],
     [
      "2026-12-29T21:14",
+     0,
+     "ok"
+    ],
+    [
+     "2026-12-30T09:19",
      0,
      "ok"
     ]
@@ -224,14 +254,14 @@
    }
   },
   "Databricks": {
-   "checked_at": "2026-12-29T21:14:10+00:00",
+   "checked_at": "2026-12-30T09:19:36+00:00",
    "error": "",
    "warnings": [],
    "links_found": 1,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-29T21:14:11+00:00",
+   "last_ok": "2026-12-30T09:19:37+00:00",
    "failures": 0,
    "seconds": 1,
    "hist": [
@@ -247,6 +277,11 @@
     ],
     [
      "2026-12-29T21:14",
+     1,
+     "ok"
+    ],
+    [
+     "2026-12-30T09:19",
      1,
      "ok"
     ]
@@ -261,14 +296,14 @@
    }
   },
   "Stripe": {
-   "checked_at": "2026-12-29T21:14:11+00:00",
+   "checked_at": "2026-12-30T09:19:37+00:00",
    "error": "",
    "warnings": [],
    "links_found": 12,
    "keyword_matches": 12,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-29T21:14:12+00:00",
+   "last_ok": "2026-12-30T09:19:38+00:00",
    "failures": 0,
    "seconds": 1,
    "hist": [
@@ -284,6 +319,11 @@
     ],
     [
      "2026-12-29T21:14",
+     12,
+     "ok"
+    ],
+    [
+     "2026-12-30T09:19",
      12,
      "ok"
     ]
@@ -298,14 +338,14 @@
    }
   },
   "Datadog": {
-   "checked_at": "2026-12-29T21:14:12+00:00",
+   "checked_at": "2026-12-30T09:19:38+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-29T21:14:14+00:00",
+   "last_ok": "2026-12-30T09:19:39+00:00",
    "failures": 0,
    "seconds": 1,
    "hist": [
@@ -321,6 +361,11 @@
     ],
     [
      "2026-12-29T21:14",
+     0,
+     "ok"
+    ],
+    [
+     "2026-12-30T09:19",
      0,
      "ok"
     ]
@@ -335,16 +380,16 @@
    }
   },
   "MongoDB": {
-   "checked_at": "2026-12-29T21:14:14+00:00",
+   "checked_at": "2026-12-30T09:19:39+00:00",
    "error": "",
    "warnings": [],
    "links_found": 1,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-29T21:14:15+00:00",
+   "last_ok": "2026-12-30T09:19:41+00:00",
    "failures": 0,
-   "seconds": 1,
+   "seconds": 2,
    "hist": [
     [
      "2026-12-28T23:49",
@@ -358,6 +403,11 @@
     ],
     [
      "2026-12-29T21:14",
+     1,
+     "ok"
+    ],
+    [
+     "2026-12-30T09:19",
      1,
      "ok"
     ]
@@ -372,14 +422,14 @@
    }
   },
   "Cloudflare": {
-   "checked_at": "2026-12-29T21:14:15+00:00",
+   "checked_at": "2026-12-30T09:19:41+00:00",
    "error": "",
    "warnings": [],
    "links_found": 2,
    "keyword_matches": 2,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-29T21:14:17+00:00",
+   "last_ok": "2026-12-30T09:19:43+00:00",
    "failures": 0,
    "seconds": 2,
    "hist": [
@@ -395,6 +445,11 @@
     ],
     [
      "2026-12-29T21:14",
+     2,
+     "ok"
+    ],
+    [
+     "2026-12-30T09:19",
      2,
      "ok"
     ]
@@ -409,14 +464,14 @@
    }
   },
   "Okta": {
-   "checked_at": "2026-12-29T21:14:17+00:00",
+   "checked_at": "2026-12-30T09:19:43+00:00",
    "error": "",
    "warnings": [],
    "links_found": 5,
    "keyword_matches": 5,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-29T21:14:18+00:00",
+   "last_ok": "2026-12-30T09:19:44+00:00",
    "failures": 0,
    "seconds": 1,
    "hist": [
@@ -434,6 +489,11 @@
      "2026-12-29T21:14",
      5,
      "ok"
+    ],
+    [
+     "2026-12-30T09:19",
+     5,
+     "ok"
     ]
    ],
    "diag": {
@@ -446,14 +506,14 @@
    }
   },
   "Elastic": {
-   "checked_at": "2026-12-29T21:14:18+00:00",
+   "checked_at": "2026-12-30T09:19:44+00:00",
    "error": "",
    "warnings": [],
    "links_found": 4,
    "keyword_matches": 4,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-29T21:14:20+00:00",
+   "last_ok": "2026-12-30T09:19:45+00:00",
    "failures": 0,
    "seconds": 2,
    "hist": [
@@ -471,6 +531,11 @@
      "2026-12-29T21:14",
      4,
      "ok"
+    ],
+    [
+     "2026-12-30T09:19",
+     4,
+     "ok"
     ]
    ],
    "diag": {
@@ -483,14 +548,14 @@
    }
   },
   "Pinterest": {
-   "checked_at": "2026-12-29T21:14:20+00:00",
+   "checked_at": "2026-12-30T09:19:45+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-29T21:14:21+00:00",
+   "last_ok": "2026-12-30T09:19:46+00:00",
    "failures": 0,
    "seconds": 1,
    "hist": [
@@ -508,6 +573,11 @@
      "2026-12-29T21:14",
      0,
      "ok"
+    ],
+    [
+     "2026-12-30T09:19",
+     0,
+     "ok"
     ]
    ],
    "diag": {
@@ -520,14 +590,14 @@
    }
   },
   "Anthropic": {
-   "checked_at": "2026-12-29T21:14:21+00:00",
+   "checked_at": "2026-12-30T09:19:46+00:00",
    "error": "",
    "warnings": [],
    "links_found": 1,
    "keyword_matches": 1,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-29T21:14:23+00:00",
+   "last_ok": "2026-12-30T09:19:49+00:00",
    "failures": 0,
    "seconds": 3,
    "hist": [
@@ -545,6 +615,11 @@
      "2026-12-29T21:14",
      1,
      "ok"
+    ],
+    [
+     "2026-12-30T09:19",
+     1,
+     "ok"
     ]
    ],
    "diag": {
@@ -557,14 +632,14 @@
    }
   },
   "Notion": {
-   "checked_at": "2026-12-29T21:14:23+00:00",
+   "checked_at": "2026-12-30T09:19:49+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-29T21:14:24+00:00",
+   "last_ok": "2026-12-30T09:19:49+00:00",
    "failures": 0,
    "seconds": 0,
    "hist": [
@@ -580,6 +655,11 @@
     ],
     [
      "2026-12-29T21:14",
+     0,
+     "ok"
+    ],
+    [
+     "2026-12-30T09:19",
      0,
      "ok"
     ]
