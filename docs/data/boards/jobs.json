@@ -1,6 +1,113 @@
 {
- "updated": "2026-12-30T20:23:00+00:00",
+ "updated": "2026-12-31T01:50:13+00:00",
  "jobs": [
+  {
+   "id": "4882036dabfb",
+   "company": "Groupe Covéa (MAAF, MMA, GMF)",
+   "title": "Business Analyst - Réassurance F/H",
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-covea/jobs/business-analyst-reassurance-f-h_paris",
+   "via": "Welcome to the Jungle",
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "débutant accepté",
+   "junior": true,
+   "published": "2026-12-31T00:04:58+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 100,
+    "have": [
+     "gouvernance",
+     "tableaux de bord",
+     "pilotage",
+     "spécifications",
+     "business analyst"
+    ],
+    "missing": []
+   },
+   "salary": null,
+   "first_seen": "2026-12-31T01:45:45+00:00",
+   "last_seen": "2026-12-31T01:45:45+00:00"
+  },
+  {
+   "id": "cf86b9e0f041",
+   "company": "Orakl Oncology",
+   "title": "Data Engineer, Omics",
+   "url": "https://www.welcometothejungle.com/fr/companies/orakl-oncology/jobs/senior-data-engineer_villejuif_OO_J5ZeK4R",
+   "via": "Welcome to the Jungle",
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "2 ans min.",
+   "junior": false,
+   "published": "2026-12-31T00:25:20+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 62,
+    "have": [
+     "python",
+     "sql",
+     "aws",
+     "docker",
+     "postgresql"
+    ],
+    "missing": [
+     "airflow",
+     "terraform",
+     "git"
+    ]
+   },
+   "salary": null,
+   "first_seen": "2026-12-31T01:45:12+00:00",
+   "last_seen": "2026-12-31T01:45:12+00:00"
+  },
+  {
+   "id": "0eb8c9ae185e",
+   "company": "Mirakl",
+   "title": "Data Platform Engineer",
+   "url": "https://www.welcometothejungle.com/fr/companies/mirakl/jobs/data-platform-engineer_paris",
+   "via": "Welcome to the Jungle",
+   "zone": "Île-de-France",
+   "country": "France",
+   "contract": "CDI",
+   "experience": "2 ans min.",
+   "junior": false,
+   "published": "2026-12-31T00:23:55+00:00",
+   "seed": false,
+   "rv": 9,
+   "match": {
+    "score": 56,
+    "have": [
+     "python",
+     "aws",
+     "docker",
+     "llm",
+     "postgresql"
+    ],
+    "missing": [
+     "databricks",
+     "gcp",
+     "kubernetes",
+     "terraform"
+    ]
+   },
+   "salary": null,
+   "ghost_text": [
+    "pool:to consider your profile for future opportunities. you can exercise your data p"
+   ],
+   "first_seen": "2026-12-31T01:45:06+00:00",
+   "last_seen": "2026-12-31T01:45:06+00:00",
+   "ghost": {
+    "score": 2,
+    "reasons": [
+     "annonce de vivier « to consider your profile for future opportunities. you can exercise your data p »"
+    ],
+    "reposts": 0,
+    "since": "2026-12-31"
+   }
+  },
   {
    "id": "78dd2c10a490",
    "company": "The Information Lab",
@@ -30,7 +137,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-30T20:17:53+00:00",
-   "last_seen": "2026-12-30T20:17:53+00:00"
+   "last_seen": "2026-12-31T01:45:00+00:00"
   },
   {
    "id": "2af146211e0f",
@@ -62,7 +169,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-30T20:17:51+00:00",
-   "last_seen": "2026-12-30T20:17:51+00:00"
+   "last_seen": "2026-12-31T01:45:00+00:00"
   },
   {
    "id": "73406ccb177f",
@@ -109,7 +216,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-28T14:25:25+00:00",
-   "last_seen": "2026-12-30T20:17:58+00:00"
+   "last_seen": "2026-12-31T01:45:55+00:00"
   },
   {
    "id": "be7bce2dd7ce",
@@ -143,7 +250,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-28T14:25:14+00:00",
-   "last_seen": "2026-12-30T20:17:53+00:00"
+   "last_seen": "2026-12-31T01:45:29+00:00"
   },
   {
    "id": "56241974bd81",
@@ -230,7 +337,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-24T19:33:57+00:00",
-   "last_seen": "2026-12-30T20:18:47+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "aaa8329f70db",
@@ -265,7 +372,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-24T19:33:53+00:00",
-   "last_seen": "2026-12-30T20:18:47+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "4a147ecc1198",
@@ -354,7 +461,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-24T01:31:10+00:00",
-   "last_seen": "2026-12-30T20:18:07+00:00"
+   "last_seen": "2026-12-31T01:45:58+00:00"
   },
   {
    "id": "e1330630dbe2",
@@ -416,7 +523,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-23T12:24:08+00:00",
-   "last_seen": "2026-12-30T20:18:47+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "e26b66105ff5",
@@ -471,7 +578,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-23T12:23:30+00:00",
-   "last_seen": "2026-12-30T20:17:54+00:00"
+   "last_seen": "2026-12-31T01:45:31+00:00"
   },
   {
    "id": "42e0391abf40",
@@ -504,7 +611,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-23T12:23:28+00:00",
-   "last_seen": "2026-12-30T20:17:54+00:00"
+   "last_seen": "2026-12-31T01:45:29+00:00"
   },
   {
    "id": "e1558c3f21fd",
@@ -536,7 +643,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-22T23:59:05+00:00",
-   "last_seen": "2026-12-30T20:17:54+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "973431f93ad6",
@@ -638,7 +745,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-22T19:57:34+00:00",
-   "last_seen": "2026-12-30T20:18:47+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "d14ec5f20958",
@@ -741,7 +848,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-22T12:46:27+00:00",
-   "last_seen": "2026-12-30T20:18:30+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "21d2d1623607",
@@ -808,7 +915,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-21T21:42:32+00:00",
-   "last_seen": "2026-12-30T20:18:48+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "a4b062ef7ff3",
@@ -877,7 +984,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-21T21:42:11+00:00",
-   "last_seen": "2026-12-29T21:51:27+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "1932daf541a6",
@@ -994,7 +1101,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-21T00:26:47+00:00",
-   "last_seen": "2026-12-30T20:18:47+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "0c7fa80e48bc",
@@ -1072,7 +1179,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-19T15:57:19+00:00",
-   "last_seen": "2026-12-30T20:18:47+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "837bd3f17060",
@@ -1145,7 +1252,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-19T14:16:02+00:00",
-   "last_seen": "2026-12-30T20:18:47+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "72e780673b95",
@@ -1203,7 +1310,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-18T22:51:28+00:00",
-   "last_seen": "2026-12-30T20:18:34+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "05ffdbb9d181",
@@ -1338,7 +1445,7 @@
     "pool:ill work with you to identify future opportunities, projects, and career paths a"
    ],
    "first_seen": "2026-12-17T18:29:24+00:00",
-   "last_seen": "2026-12-30T20:17:59+00:00",
+   "last_seen": "2026-12-31T01:45:45+00:00",
    "ghost": {
     "score": 2,
     "reasons": [
@@ -1365,7 +1472,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-17T18:29:21+00:00",
-   "last_seen": "2026-12-30T20:18:40+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "5fac56582c97",
@@ -1509,7 +1616,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-17T11:45:10+00:00",
-   "last_seen": "2026-12-30T20:18:07+00:00"
+   "last_seen": "2026-12-31T01:45:56+00:00"
   },
   {
    "id": "b1af1120cd16",
@@ -1797,7 +1904,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-15T13:01:39+00:00",
-   "last_seen": "2026-12-30T20:17:58+00:00"
+   "last_seen": "2026-12-31T01:45:45+00:00"
   },
   {
    "id": "861a493445d9",
@@ -1825,7 +1932,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-15T13:01:35+00:00",
-   "last_seen": "2026-12-30T20:18:40+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "d102229940cc",
@@ -1982,7 +2089,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-14T12:53:57+00:00",
-   "last_seen": "2026-12-30T20:18:40+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "d378052c4976",
@@ -2890,7 +2997,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-09T12:47:59+00:00",
-   "last_seen": "2026-12-30T20:18:02+00:00"
+   "last_seen": "2026-12-31T01:45:56+00:00"
   },
   {
    "id": "6aaac51f1f7a",
@@ -3081,7 +3188,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-08T19:46:18+00:00",
-   "last_seen": "2026-12-30T20:18:47+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "be1bb9017b30",
@@ -3108,7 +3215,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-08T19:46:10+00:00",
-   "last_seen": "2026-12-30T20:17:53+00:00"
+   "last_seen": "2026-12-31T01:45:12+00:00"
   },
   {
    "id": "bbe2ff126a35",
@@ -3225,7 +3332,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-08T13:56:43+00:00",
-   "last_seen": "2026-12-30T20:17:53+00:00"
+   "last_seen": "2026-12-31T01:45:29+00:00"
   },
   {
    "id": "71b5829e295f",
@@ -3422,7 +3529,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-07T16:35:11+00:00",
-   "last_seen": "2026-12-30T20:17:53+00:00"
+   "last_seen": "2026-12-31T01:45:09+00:00"
   },
   {
    "id": "7b5e3a2b58d0",
@@ -3612,7 +3719,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-07T09:36:00+00:00",
-   "last_seen": "2026-12-30T20:18:47+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "34f52eb53faf",
@@ -3631,7 +3738,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-07T09:35:29+00:00",
-   "last_seen": "2026-12-30T20:18:47+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "e7d9ad0bc7b3",
@@ -3864,7 +3971,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-05T22:21:24+00:00",
-   "last_seen": "2026-12-30T20:18:47+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "d9f26f66a822",
@@ -3912,7 +4019,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-05T14:26:31+00:00",
-   "last_seen": "2026-12-30T20:18:47+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "77f1ff6b10b1",
@@ -4028,7 +4135,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-04T23:57:44+00:00",
-   "last_seen": "2026-12-30T20:18:47+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "91cc8598b280",
@@ -4056,7 +4163,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-04T23:57:42+00:00",
-   "last_seen": "2026-12-30T20:18:47+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "24eefd0200f5",
@@ -4281,7 +4388,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-04T16:00:53+00:00",
-   "last_seen": "2026-12-30T20:18:47+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "5a8347ea5509",
@@ -4573,7 +4680,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T18:08:21+00:00",
-   "last_seen": "2026-12-30T20:18:40+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "9c86e4a76b37",
@@ -4602,7 +4709,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T18:08:19+00:00",
-   "last_seen": "2026-12-30T20:18:40+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "cbf046973b0b",
@@ -4629,7 +4736,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T12:06:41+00:00",
-   "last_seen": "2026-12-30T20:18:40+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "4ecaab024cb3",
@@ -4704,7 +4811,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T12:06:29+00:00",
-   "last_seen": "2026-12-30T20:18:23+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "2df90c8004d3",
@@ -4765,7 +4872,7 @@
    },
    "salary": null,
    "first_seen": "2026-12-03T12:06:04+00:00",
-   "last_seen": "2026-12-30T20:17:54+00:00"
+   "last_seen": "2026-12-31T01:45:56+00:00"
   },
   {
    "id": "358ebeda2510",
@@ -4842,7 +4949,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-03T09:08:14+00:00",
-   "last_seen": "2026-12-30T20:17:53+00:00"
+   "last_seen": "2026-12-31T01:45:29+00:00"
   },
   {
    "id": "faba6b9796f1",
@@ -5092,7 +5199,7 @@
    "match": null,
    "salary": null,
    "first_seen": "2026-12-03T08:17:06+00:00",
-   "last_seen": "2026-12-30T20:18:47+00:00"
+   "last_seen": "2026-12-31T01:45:59+00:00"
   },
   {
    "id": "030d75da7062",
@@ -9637,35 +9744,6 @@
    "last_seen": "2026-12-03T18:09:05+00:00"
   },
   {
-   "id": "40d90c8a1f93",
-   "company": "WeFiit",
-   "title": "QA Analyst - Testeur Agile H/F WeFiit",
-   "url": "https://www.hellowork.com/fr-fr/emplois/84142860.html",
-   "via": "HelloWork",
-   "zone": "Île-de-France",
-   "country": "France",
-   "contract": "CDI",
-   "experience": "1 an min. · junior",
-   "junior": true,
-   "published": "2026-10-06T16:41:16+00:00",
-   "seed": true,
-   "rv": 3,
-   "match": {
-    "score": 50,
-    "have": [
-     "recette",
-     "anglais"
-    ],
-    "missing": [
-     "agile",
-     "jira"
-    ]
-   },
-   "salary": null,
-   "first_seen": "2026-10-30T19:03:57+00:00",
-   "last_seen": "2026-10-31T20:28:30+00:00"
-  },
-  {
    "id": "849da40b493c",
    "company": "Safran",
    "title": "Vie - Quality Assurance & Process Improvement Analyst H/F Safran",
@@ -9810,35 +9888,6 @@
    "salary": null,
    "first_seen": "2026-10-30T19:02:07+00:00",
    "last_seen": "2026-11-12T02:18:58+00:00"
-  },
-  {
-   "id": "e41464344282",
-   "company": "Vygon",
-   "title": "Ingénieur Méthodes & Data Industrielles H/F Vygon",
-   "url": "https://www.hellowork.com/fr-fr/emplois/79301676.html",
-   "via": "HelloWork",
-   "zone": "Île-de-France",
-   "country": "France",
-   "contract": "CDI",
-   "experience": "junior / débutant",
-   "junior": true,
-   "published": "2026-10-22T00:22:24+00:00",
-   "seed": true,
-   "rv": 3,
-   "match": {
-    "score": 75,
-    "have": [
-     "qualité des données",
-     "pilotage",
-     "anglais"
-    ],
-    "missing": [
-     "sap"
-    ]
-   },
-   "salary": null,
-   "first_seen": "2026-10-30T19:01:50+00:00",
-   "last_seen": "2026-10-31T20:28:30+00:00"
   },
   {
    "id": "7acadae4eec3",

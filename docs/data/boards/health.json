@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T20:23:00+00:00",
+ "updated": "2026-12-31T01:50:13+00:00",
  "companies": {
   "HelloWork": {
-   "checked_at": "2026-12-30T12:56:21+00:00",
+   "checked_at": "2026-12-31T01:47:12+00:00",
    "error": "RuntimeError: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=data&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1 → HTTPError: 403 Client Error: Forbidden for url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=data&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1",
    "warnings": [
     "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=data&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1 → HTTPError: 403 Client Error: Forbidden for url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=data&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1",
@@ -14,7 +14,7 @@
    "kept_this_run": 0,
    "status": "erreur",
    "last_ok": "2026-12-19T15:58:38+00:00",
-   "failures": 40,
+   "failures": 41,
    "page": "",
    "seconds": 3,
    "hist": [
@@ -32,6 +32,11 @@
      "2026-12-30T12:56",
      null,
      "erreur"
+    ],
+    [
+     "2026-12-31T01:47",
+     null,
+     "erreur"
     ]
    ],
    "diag": {
@@ -44,16 +49,16 @@
    }
   },
   "jobs.ch": {
-   "checked_at": "2026-12-30T20:20:00+00:00",
+   "checked_at": "2026-12-31T01:47:24+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 472,
-   "keyword_matches": 207,
+   "links_found": 471,
+   "keyword_matches": 206,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T20:21:32+00:00",
+   "last_ok": "2026-12-31T01:48:43+00:00",
    "failures": 0,
-   "seconds": 92,
+   "seconds": 78,
    "hist": [
     [
      "2026-12-29T00:13",
@@ -84,6 +89,11 @@
      "2026-12-30T20:20",
      472,
      "ok"
+    ],
+    [
+     "2026-12-31T01:47",
+     471,
+     "ok"
     ]
    ],
    "diag": {
@@ -96,16 +106,16 @@
    }
   },
   "jobup.ch": {
-   "checked_at": "2026-12-30T20:21:32+00:00",
+   "checked_at": "2026-12-31T01:48:43+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 353,
-   "keyword_matches": 159,
+   "links_found": 349,
+   "keyword_matches": 162,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T20:22:59+00:00",
+   "last_ok": "2026-12-31T01:50:12+00:00",
    "failures": 0,
-   "seconds": 88,
+   "seconds": 90,
    "hist": [
     [
      "2026-12-29T00:14",
@@ -136,6 +146,11 @@
      "2026-12-30T20:21",
      353,
      "ok"
+    ],
+    [
+     "2026-12-31T01:48",
+     349,
+     "ok"
     ]
    ],
    "diag": {
@@ -148,7 +163,7 @@
    }
   },
   "HelloWork (Transavia, RATP, ADP)": {
-   "checked_at": "2026-12-30T12:56:29+00:00",
+   "checked_at": "2026-12-31T01:47:20+00:00",
    "error": "RuntimeError: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Transavia&c=CDI&c=CDD&p=1 → HTTPError: 403 Client Error: Forbidden for url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Transavia&c=CDI&c=CDD&p=1",
    "warnings": [
     "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Transavia&c=CDI&c=CDD&p=1 → HTTPError: 403 Client Error: Forbidden for url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Transavia&c=CDI&c=CDD&p=1",
@@ -160,9 +175,9 @@
    "kept_this_run": 0,
    "status": "erreur",
    "last_ok": "2026-12-18T22:53:16+00:00",
-   "failures": 43,
+   "failures": 44,
    "page": "",
-   "seconds": 5,
+   "seconds": 4,
    "hist": [
     [
      "2026-12-29T00:13",
@@ -178,6 +193,11 @@
      "2026-12-30T12:56",
      null,
      "erreur"
+    ],
+    [
+     "2026-12-31T01:47",
+     null,
+     "erreur"
     ]
    ],
    "diag": {
@@ -190,15 +210,15 @@
    }
   },
   "Welcome to the Jungle": {
-   "checked_at": "2026-12-30T20:17:23+00:00",
+   "checked_at": "2026-12-31T01:44:34+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 934,
-   "keyword_matches": 934,
+   "links_found": 924,
+   "keyword_matches": 924,
    "status": "ok",
    "failures": 0,
-   "kept_this_run": 2,
-   "last_ok": "2026-12-30T20:18:48+00:00",
+   "kept_this_run": 3,
+   "last_ok": "2026-12-31T01:45:59+00:00",
    "seconds": 85,
    "hist": [
     [
@@ -230,6 +250,11 @@
      "2026-12-30T20:17",
      934,
      "ok"
+    ],
+    [
+     "2026-12-31T01:44",
+     924,
+     "ok"
     ]
    ],
    "diag": {
@@ -242,7 +267,7 @@
    }
   },
   "HelloWork (ferroviaire et ingénierie)": {
-   "checked_at": "2026-12-30T12:56:24+00:00",
+   "checked_at": "2026-12-31T01:47:15+00:00",
    "error": "RuntimeError: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Keolis&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1 → HTTPError: 403 Client Error: Forbidden for url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Keolis&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1",
    "warnings": [
     "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Keolis&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1 → HTTPError: 403 Client Error: Forbidden for url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Keolis&l=%C3%8Ele-de-France&c=CDI&c=CDD&p=1",
@@ -254,9 +279,9 @@
    "kept_this_run": 0,
    "status": "erreur",
    "last_ok": "2026-12-19T15:59:03+00:00",
-   "failures": 40,
+   "failures": 41,
    "page": "",
-   "seconds": 4,
+   "seconds": 5,
    "hist": [
     [
      "2026-12-29T00:13",
@@ -272,6 +297,11 @@
      "2026-12-30T12:56",
      null,
      "erreur"
+    ],
+    [
+     "2026-12-31T01:47",
+     null,
+     "erreur"
     ]
    ],
    "diag": {
@@ -284,16 +314,16 @@
    }
   },
   "Compagnies aériennes (Welcome to the Jungle)": {
-   "checked_at": "2026-12-30T20:18:48+00:00",
+   "checked_at": "2026-12-31T01:45:59+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2026-12-30T20:19:57+00:00",
+   "last_ok": "2026-12-31T01:47:09+00:00",
    "failures": 0,
-   "seconds": 69,
+   "seconds": 70,
    "hist": [
     [
      "2026-12-30T12:55",
@@ -302,6 +332,11 @@
     ],
     [
      "2026-12-30T20:18",
+     0,
+     "ok"
+    ],
+    [
+     "2026-12-31T01:45",
      0,
      "ok"
     ]
@@ -316,7 +351,7 @@
    }
   },
   "Aerocontact (emploi aérien)": {
-   "checked_at": "2026-12-30T20:19:57+00:00",
+   "checked_at": "2026-12-31T01:47:09+00:00",
    "error": "RuntimeError: https://www.aerocontact.com/emploi-aeronautique/offres-emploi-data → HTTPError: 403 Client Error: Forbidden for url: https://www.aerocontact.com/emploi-aeronautique/offres-emploi-data",
    "warnings": [
     "https://www.aerocontact.com/emploi-aeronautique/offres-emploi-data → HTTPError: 403 Client Error: Forbidden for url: https://www.aerocontact.com/emploi-aeronautique/offres-emploi-data",
@@ -326,7 +361,7 @@
    "links_found": 0,
    "keyword_matches": 0,
    "status": "erreur",
-   "failures": 2,
+   "failures": 3,
    "page": "",
    "seconds": 3,
    "hist": [
@@ -339,14 +374,19 @@
      "2026-12-30T20:19",
      null,
      "erreur"
+    ],
+    [
+     "2026-12-31T01:47",
+     null,
+     "erreur"
     ]
    ],
    "diag": {
-    "level": "warn",
+    "level": "bad",
     "code": "refus",
     "title": "Le site refuse le robot",
     "why": "Le site a repéré un robot et bloque les serveurs de GitHub. Ce n'est pas une erreur du code.",
-    "todo": "Le robot réessaie tout seul au prochain passage.",
+    "todo": "Le robot réessaie tout seul deux fois par jour et te prévient si ça repart. En attendant, cherche directement sur le site.",
     "group": "aerocontact.com"
    }
   }
