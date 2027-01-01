@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:48:43+00:00",
+ "updated": "2027-01-01T21:48:54+00:00",
  "companies": {
   "HelloWork": {
    "checked_at": "2027-01-01T13:45:51+00:00",
@@ -64,16 +64,16 @@
    }
   },
   "jobs.ch": {
-   "checked_at": "2027-01-01T13:46:04+00:00",
+   "checked_at": "2027-01-01T21:46:07+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 480,
-   "keyword_matches": 209,
+   "links_found": 448,
+   "keyword_matches": 196,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2027-01-01T13:47:26+00:00",
+   "last_ok": "2027-01-01T21:47:25+00:00",
    "failures": 0,
-   "seconds": 83,
+   "seconds": 78,
    "hist": [
     [
      "2026-12-29T00:13",
@@ -129,6 +129,11 @@
      "2027-01-01T13:46",
      480,
      "ok"
+    ],
+    [
+     "2027-01-01T21:46",
+     448,
+     "ok"
     ]
    ],
    "diag": {
@@ -141,16 +146,16 @@
    }
   },
   "jobup.ch": {
-   "checked_at": "2027-01-01T13:47:26+00:00",
+   "checked_at": "2027-01-01T21:47:25+00:00",
    "error": "",
    "warnings": [],
    "links_found": 357,
-   "keyword_matches": 163,
+   "keyword_matches": 164,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2027-01-01T13:48:43+00:00",
+   "last_ok": "2027-01-01T21:48:53+00:00",
    "failures": 0,
-   "seconds": 77,
+   "seconds": 88,
    "hist": [
     [
      "2026-12-29T00:14",
@@ -204,6 +209,11 @@
     ],
     [
      "2027-01-01T13:47",
+     357,
+     "ok"
+    ],
+    [
+     "2027-01-01T21:47",
      357,
      "ok"
     ]
@@ -280,15 +290,15 @@
    }
   },
   "Welcome to the Jungle": {
-   "checked_at": "2027-01-01T13:43:14+00:00",
+   "checked_at": "2027-01-01T21:43:32+00:00",
    "error": "",
    "warnings": [],
-   "links_found": 926,
-   "keyword_matches": 926,
+   "links_found": 922,
+   "keyword_matches": 922,
    "status": "ok",
    "failures": 0,
    "kept_this_run": 0,
-   "last_ok": "2027-01-01T13:44:39+00:00",
+   "last_ok": "2027-01-01T21:44:58+00:00",
    "seconds": 85,
    "hist": [
     [
@@ -344,6 +354,11 @@
     [
      "2027-01-01T13:43",
      926,
+     "ok"
+    ],
+    [
+     "2027-01-01T21:43",
+     922,
      "ok"
     ]
    ],
@@ -419,14 +434,14 @@
    }
   },
   "Compagnies aériennes (Welcome to the Jungle)": {
-   "checked_at": "2027-01-01T13:44:39+00:00",
+   "checked_at": "2027-01-01T21:44:58+00:00",
    "error": "",
    "warnings": [],
    "links_found": 0,
    "keyword_matches": 0,
    "kept_this_run": 0,
    "status": "ok",
-   "last_ok": "2027-01-01T13:45:48+00:00",
+   "last_ok": "2027-01-01T21:46:07+00:00",
    "failures": 0,
    "seconds": 69,
    "hist": [
@@ -462,6 +477,11 @@
     ],
     [
      "2027-01-01T13:44",
+     0,
+     "ok"
+    ],
+    [
+     "2027-01-01T21:44",
      0,
      "ok"
     ]
