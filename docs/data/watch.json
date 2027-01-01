@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T14:39:56+00:00",
+ "updated": "2027-01-01T00:45:54+00:00",
  "robots": {
   "main": {
    "label": "Sites carrière",
    "level": "ok",
-   "last_ok": "2026-12-31T12:37:22Z",
-   "runs_24h": 3,
+   "last_ok": "2026-12-31T20:34:26Z",
+   "runs_24h": 2,
    "failed_24h": 0,
    "why": "",
    "todo": "",
@@ -14,7 +14,7 @@
   "boards": {
    "label": "Sites d'emploi",
    "level": "ok",
-   "last_ok": "2026-12-31T13:16:56Z",
+   "last_ok": "2026-12-31T20:40:19Z",
    "runs_24h": 3,
    "failed_24h": 0,
    "why": "",
@@ -24,7 +24,7 @@
   "canada": {
    "label": "Canada",
    "level": "ok",
-   "last_ok": "2026-12-31T09:24:58Z",
+   "last_ok": "2026-12-31T20:56:23Z",
    "runs_24h": 2,
    "failed_24h": 0,
    "why": "",
