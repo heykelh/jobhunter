@@ -64,7 +64,7 @@
  "sequence": {
   "EDF / Enedis": {
    "last": 190068,
-   "empty_runs": 3
+   "empty_runs": 1
   },
   "SNCF (nouvelles offres)": {
    "last": 905132,
@@ -77,6 +77,7 @@
  "alerts": {
   "Crédit Agricole": "2026-12-28T23:43:58+00:00",
   "AXA": "2026-12-28T23:47:11+00:00",
+  "EDF / Enedis": "2027-01-01T21:02:49+00:00",
   "Wabtec / Faiveley": "2026-12-28T23:33:47+00:00",
   "Luxair": "2026-12-30T11:48:09+00:00",
   "Cargolux": "2026-12-30T11:48:14+00:00"
